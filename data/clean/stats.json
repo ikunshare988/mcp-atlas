@@ -1,0 +1,289 @@
+{
+  "generatedAt": "2026-11-27T20:50:46.616Z",
+  "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
+  "rawRows": 297868,
+  "uniqueServers": 76237,
+  "activeServers": 75091,
+  "rejects": {
+    "noName": 0,
+    "badJson": 0,
+    "deleted": 0,
+    "superseded": 221631
+  },
+  "fields": {
+    "withDescription": 76237,
+    "withTitleBesidesName": 56709,
+    "withRepository": 48109,
+    "withWebsite": 50507,
+    "withIcon": 15737,
+    "requiresSecrets": 18570
+  },
+  "byStatus": [
+    [
+      "active",
+      75091
+    ],
+    [
+      "deprecated",
+      1146
+    ]
+  ],
+  "byRegistryType": [
+    [
+      "(none)",
+      47367
+    ],
+    [
+      "npm",
+      19913
+    ],
+    [
+      "pypi",
+      5362
+    ],
+    [
+      "mcpb",
+      1980
+    ],
+    [
+      "oci",
+      1269
+    ],
+    [
+      "cargo",
+      175
+    ],
+    [
+      "nuget",
+      171
+    ]
+  ],
+  "byTransport": [
+    [
+      "streamable-http",
+      45900
+    ],
+    [
+      "stdio",
+      28444
+    ],
+    [
+      "sse",
+      1166
+    ],
+    [
+      "(none)",
+      727
+    ]
+  ],
+  "shape": {
+    "remoteOnly": 46640,
+    "packageOnly": 23768,
+    "both": 5102,
+    "neither": 727
+  },
+  "topVendors": [
+    [
+      "github.mrfentmen",
+      4295
+    ],
+    [
+      "github.sadri-dridi",
+      2366
+    ],
+    [
+      "github.pipeworx-io",
+      1936
+    ],
+    [
+      "usefulapi",
+      1506
+    ],
+    [
+      "github.mcp-dir",
+      1120
+    ],
+    [
+      "github.CloudCorpRecords",
+      607
+    ],
+    [
+      "cotlet",
+      462
+    ],
+    [
+      "github.theluckystrike",
+      433
+    ],
+    [
+      "github.Evozim",
+      375
+    ],
+    [
+      "github.CSOAI-ORG",
+      354
+    ],
+    [
+      "smithery",
+      213
+    ],
+    [
+      "mambabuilt",
+      173
+    ],
+    [
+      "github.cyanheads",
+      160
+    ],
+    [
+      "github.jmshinhwa",
+      155
+    ],
+    [
+      "aimlds",
+      147
+    ],
+    [
+      "software.brainiac",
+      147
+    ],
+    [
+      "github.CYAN-ECLIPSE-TECHNOLOGIES-LLC",
+      143
+    ],
+    [
+      "a2awire",
+      136
+    ],
+    [
+      "textforagents",
+      135
+    ],
+    [
+      "github.codespar",
+      127
+    ],
+    [
+      "wishpool",
+      125
+    ],
+    [
+      "github.Servosity",
+      108
+    ],
+    [
+      "eliteaiempire",
+      107
+    ],
+    [
+      "github.Nero-Engine",
+      104
+    ],
+    [
+      "github.Br0ski777",
+      101
+    ],
+    [
+      "github.GeminiGeorge22",
+      100
+    ],
+    [
+      "github.sepehr071",
+      96
+    ],
+    [
+      "getvda",
+      95
+    ],
+    [
+      "github.donniertf-hub",
+      95
+    ],
+    [
+      "github.WYRE-AI",
+      90
+    ]
+  ],
+  "topRegistryBaseNamespaces": [
+    [
+      "io.github.mrfentmen",
+      4295
+    ],
+    [
+      "io.github.sadri-dridi",
+      2366
+    ],
+    [
+      "io.github.pipeworx-io",
+      1936
+    ],
+    [
+      "io.usefulapi",
+      1506
+    ],
+    [
+      "io.github.mcp-dir",
+      1120
+    ],
+    [
+      "io.github.CloudCorpRecords",
+      607
+    ],
+    [
+      "dev.cotlet",
+      462
+    ],
+    [
+      "io.github.theluckystrike",
+      433
+    ],
+    [
+      "io.github.Evozim",
+      375
+    ],
+    [
+      "io.github.CSOAI-ORG",
+      354
+    ],
+    [
+      "ai.smithery",
+      213
+    ],
+    [
+      "com.mambabuilt",
+      173
+    ],
+    [
+      "io.github.cyanheads",
+      160
+    ],
+    [
+      "io.github.jmshinhwa",
+      155
+    ],
+    [
+      "org.aimlds",
+      147
+    ],
+    [
+      "software.brainiac",
+      147
+    ],
+    [
+      "io.github.CYAN-ECLIPSE-TECHNOLOGIES-LLC",
+      143
+    ],
+    [
+      "com.a2awire",
+      136
+    ],
+    [
+      "com.textforagents",
+      135
+    ],
+    [
+      "io.github.codespar",
+      127
+    ]
+  ]
+}

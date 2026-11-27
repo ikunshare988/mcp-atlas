@@ -1,0 +1,2010 @@
+{
+  "generatedAt": "2026-11-27T20:50:50.699Z",
+  "total": 76237,
+  "unclassified": 34005,
+  "byTier": {
+    "remote-nosecret": 38723,
+    "needs-cred": 18570,
+    "pkg-nosecret": 18217,
+    "meta-only": 727
+  },
+  "domains": [
+    {
+      "id": "web-search",
+      "name": "联网搜索",
+      "family": "网页与信息获取",
+      "count": 7779,
+      "tierMix": {
+        "remote-nosecret": 4366,
+        "needs-cred": 1743,
+        "pkg-nosecret": 1625,
+        "meta-only": 45
+      },
+      "topVendors": [
+        [
+          "github.mrfentmen",
+          224
+        ],
+        [
+          "github.CloudCorpRecords",
+          124
+        ],
+        [
+          "github.pipeworx-io",
+          99
+        ],
+        [
+          "usefulapi",
+          78
+        ],
+        [
+          "github.cyanheads",
+          66
+        ],
+        [
+          "uk.crash-slots",
+          53
+        ],
+        [
+          "eu.ansvar",
+          48
+        ],
+        [
+          "github.sepehr071",
+          39
+        ],
+        [
+          "cotlet",
+          36
+        ],
+        [
+          "github.mohammad-abbasi-sh",
+          22
+        ]
+      ]
+    },
+    {
+      "id": "utility-general",
+      "name": "通用工具",
+      "family": "工具平台",
+      "count": 5539,
+      "tierMix": {
+        "pkg-nosecret": 2941,
+        "remote-nosecret": 1861,
+        "needs-cred": 702,
+        "meta-only": 35
+      },
+      "topVendors": [
+        [
+          "github.mrfentmen",
+          2241
+        ],
+        [
+          "github.sadri-dridi",
+          330
+        ],
+        [
+          "usefulapi",
+          73
+        ],
+        [
+          "github.theluckystrike",
+          56
+        ],
+        [
+          "github.pipeworx-io",
+          48
+        ],
+        [
+          "github.CloudCorpRecords",
+          39
+        ],
+        [
+          "github.Br0ski777",
+          23
+        ],
+        [
+          "github.Dave-London",
+          19
+        ],
+        [
+          "github.Nero-Engine",
+          19
+        ],
+        [
+          "nl.nltaxcalculator",
+          19
+        ]
+      ]
+    },
+    {
+      "id": "ai-ml",
+      "name": "AI 与模型服务",
+      "family": "AI 与知识",
+      "count": 3216,
+      "tierMix": {
+        "remote-nosecret": 1293,
+        "pkg-nosecret": 1004,
+        "needs-cred": 861,
+        "meta-only": 58
+      },
+      "topVendors": [
+        [
+          "github.chrischall",
+          43
+        ],
+        [
+          "getvda",
+          40
+        ],
+        [
+          "modevc",
+          22
+        ],
+        [
+          "github.alphaparkinc",
+          20
+        ],
+        [
+          "github.CloudCorpRecords",
+          14
+        ],
+        [
+          "smithery",
+          13
+        ],
+        [
+          "superagnt",
+          13
+        ],
+        [
+          "insightfulpipe",
+          12
+        ],
+        [
+          "github.mrfentmen",
+          12
+        ],
+        [
+          "github.Evozim",
+          11
+        ]
+      ]
+    },
+    {
+      "id": "finance-payment",
+      "name": "金融与支付",
+      "family": "业务行业",
+      "count": 3083,
+      "tierMix": {
+        "remote-nosecret": 1764,
+        "needs-cred": 910,
+        "pkg-nosecret": 384,
+        "meta-only": 25
+      },
+      "topVendors": [
+        [
+          "usefulapi",
+          257
+        ],
+        [
+          "wishpool",
+          112
+        ],
+        [
+          "cotlet",
+          65
+        ],
+        [
+          "github.theluckystrike",
+          64
+        ],
+        [
+          "github.Br0ski777",
+          49
+        ],
+        [
+          "github.codespar",
+          41
+        ],
+        [
+          "github.mrfentmen",
+          26
+        ],
+        [
+          "github.mcp-dir",
+          17
+        ],
+        [
+          "github.pipeworx-io",
+          15
+        ],
+        [
+          "github.CloudCorpRecords",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "media-av",
+      "name": "音视频与多媒体",
+      "family": "内容创作",
+      "count": 2957,
+      "tierMix": {
+        "remote-nosecret": 1375,
+        "needs-cred": 1095,
+        "pkg-nosecret": 456,
+        "meta-only": 31
+      },
+      "topVendors": [
+        [
+          "github.mrfentmen",
+          75
+        ],
+        [
+          "usefulapi",
+          24
+        ],
+        [
+          "github.CloudCorpRecords",
+          16
+        ],
+        [
+          "github.pipeworx-io",
+          15
+        ],
+        [
+          "mambabuilt",
+          12
+        ],
+        [
+          "github.AceDataCloud",
+          12
+        ],
+        [
+          "github.mcp-dir",
+          12
+        ],
+        [
+          "smithery",
+          11
+        ],
+        [
+          "github.flashdata-dev",
+          11
+        ],
+        [
+          "cotlet",
+          10
+        ]
+      ]
+    },
+    {
+      "id": "maps-location",
+      "name": "地图与位置",
+      "family": "业务行业",
+      "count": 2008,
+      "tierMix": {
+        "remote-nosecret": 1135,
+        "needs-cred": 500,
+        "pkg-nosecret": 359,
+        "meta-only": 14
+      },
+      "topVendors": [
+        [
+          "github.mrfentmen",
+          64
+        ],
+        [
+          "github.pipeworx-io",
+          44
+        ],
+        [
+          "github.CloudCorpRecords",
+          25
+        ],
+        [
+          "wondel",
+          10
+        ],
+        [
+          "usefulapi",
+          10
+        ],
+        [
+          "cotlet",
+          9
+        ],
+        [
+          "github.sepehr071",
+          9
+        ],
+        [
+          "github.ChanghuLiu",
+          7
+        ],
+        [
+          "github.cyanheads",
+          7
+        ],
+        [
+          "smithery",
+          6
+        ]
+      ]
+    },
+    {
+      "id": "regulated-domain",
+      "name": "医疗法律政务",
+      "family": "AI 与知识",
+      "count": 2006,
+      "tierMix": {
+        "remote-nosecret": 1069,
+        "needs-cred": 532,
+        "pkg-nosecret": 391,
+        "meta-only": 14
+      },
+      "topVendors": [
+        [
+          "github.pipeworx-io",
+          135
+        ],
+        [
+          "github.mcp-dir",
+          66
+        ],
+        [
+          "eu.ansvar",
+          57
+        ],
+        [
+          "github.mrfentmen",
+          47
+        ],
+        [
+          "usefulapi",
+          29
+        ],
+        [
+          "github.CloudCorpRecords",
+          21
+        ],
+        [
+          "github.matematicsolutions",
+          18
+        ],
+        [
+          "github.CSOAI-ORG",
+          14
+        ],
+        [
+          "github.donniertf-hub",
+          13
+        ],
+        [
+          "github.Evozim",
+          13
+        ]
+      ]
+    },
+    {
+      "id": "mcp-platform",
+      "name": "MCP 平台与聚合",
+      "family": "工具平台",
+      "count": 1992,
+      "tierMix": {
+        "remote-nosecret": 1064,
+        "needs-cred": 506,
+        "pkg-nosecret": 393,
+        "meta-only": 29
+      },
+      "topVendors": [
+        [
+          "github.pipeworx-io",
+          44
+        ],
+        [
+          "cotlet",
+          21
+        ],
+        [
+          "github.mrfentmen",
+          17
+        ],
+        [
+          "github.TheCompanyAtlas",
+          16
+        ],
+        [
+          "github.mcp-dir",
+          15
+        ],
+        [
+          "github.Evozim",
+          12
+        ],
+        [
+          "eu.ansvar",
+          11
+        ],
+        [
+          "github.codespar",
+          11
+        ],
+        [
+          "github.CYAN-ECLIPSE-TECHNOLOGIES-LLC",
+          10
+        ],
+        [
+          "usefulapi",
+          9
+        ]
+      ]
+    },
+    {
+      "id": "email",
+      "name": "邮件",
+      "family": "协作办公",
+      "count": 1695,
+      "tierMix": {
+        "remote-nosecret": 873,
+        "needs-cred": 646,
+        "pkg-nosecret": 168,
+        "meta-only": 8
+      },
+      "topVendors": [
+        [
+          "usefulapi",
+          46
+        ],
+        [
+          "github.pipeworx-io",
+          18
+        ],
+        [
+          "github.mrfentmen",
+          11
+        ],
+        [
+          "mambabuilt",
+          10
+        ],
+        [
+          "cotlet",
+          10
+        ],
+        [
+          "workers.cybermax-tools.cybermax",
+          8
+        ],
+        [
+          "github.Br0ski777",
+          7
+        ],
+        [
+          "github.CloudCorpRecords",
+          7
+        ],
+        [
+          "mcparmory",
+          6
+        ],
+        [
+          "mailkite",
+          6
+        ]
+      ]
+    },
+    {
+      "id": "security",
+      "name": "安全与合规",
+      "family": "云与运维",
+      "count": 1682,
+      "tierMix": {
+        "remote-nosecret": 756,
+        "pkg-nosecret": 470,
+        "needs-cred": 438,
+        "meta-only": 18
+      },
+      "topVendors": [
+        [
+          "github.CSOAI-ORG",
+          51
+        ],
+        [
+          "software.brainiac",
+          20
+        ],
+        [
+          "github.pipeworx-io",
+          19
+        ],
+        [
+          "github.mrfentmen",
+          16
+        ],
+        [
+          "github.WYRE-AI",
+          16
+        ],
+        [
+          "a2awire",
+          14
+        ],
+        [
+          "github.mcp-dir",
+          14
+        ],
+        [
+          "github.Evozim",
+          13
+        ],
+        [
+          "github.CloudCorpRecords",
+          10
+        ],
+        [
+          "github.wyre-technology",
+          10
+        ]
+      ]
+    },
+    {
+      "id": "blockchain-web3",
+      "name": "区块链与 Web3",
+      "family": "系统与设备",
+      "count": 1458,
+      "tierMix": {
+        "remote-nosecret": 761,
+        "needs-cred": 392,
+        "pkg-nosecret": 282,
+        "meta-only": 23
+      },
+      "topVendors": [
+        [
+          "github.mrfentmen",
+          26
+        ],
+        [
+          "github.nirholas",
+          25
+        ],
+        [
+          "github.Br0ski777",
+          17
+        ],
+        [
+          "github.pipeworx-io",
+          14
+        ],
+        [
+          "work.agentexchange",
+          14
+        ],
+        [
+          "github.CryptoAPIs-io",
+          12
+        ],
+        [
+          "github.f-tiger",
+          11
+        ],
+        [
+          "usefulapi",
+          8
+        ],
+        [
+          "github.codespar",
+          7
+        ],
+        [
+          "github.Evozim",
+          7
+        ]
+      ]
+    },
+    {
+      "id": "commerce-crm",
+      "name": "电商与 CRM",
+      "family": "业务行业",
+      "count": 1329,
+      "tierMix": {
+        "remote-nosecret": 827,
+        "needs-cred": 394,
+        "pkg-nosecret": 99,
+        "meta-only": 9
+      },
+      "topVendors": [
+        [
+          "usefulapi",
+          38
+        ],
+        [
+          "cotlet",
+          36
+        ],
+        [
+          "github.pipeworx-io",
+          16
+        ],
+        [
+          "superagnt",
+          14
+        ],
+        [
+          "sprites",
+          9
+        ],
+        [
+          "smithery",
+          8
+        ],
+        [
+          "github.CloudCorpRecords",
+          8
+        ],
+        [
+          "mambabuilt",
+          6
+        ],
+        [
+          "github.mcp-dir",
+          6
+        ],
+        [
+          "insightfulpipe",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "code-analysis",
+      "name": "代码分析与质量",
+      "family": "代码与研发",
+      "count": 1256,
+      "tierMix": {
+        "pkg-nosecret": 999,
+        "remote-nosecret": 159,
+        "needs-cred": 92,
+        "meta-only": 6
+      },
+      "topVendors": [
+        [
+          "github.mrfentmen",
+          696
+        ],
+        [
+          "github.jmshinhwa",
+          106
+        ],
+        [
+          "github.alphaparkinc",
+          5
+        ],
+        [
+          "github.Servosity",
+          4
+        ],
+        [
+          "github.SuresoftTechnologies",
+          4
+        ],
+        [
+          "im.starport",
+          3
+        ],
+        [
+          "github.CloudCorpRecords",
+          3
+        ],
+        [
+          "github.cyanheads",
+          3
+        ],
+        [
+          "github.lukasgolino",
+          3
+        ],
+        [
+          "github.rog0x",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "calendar-time",
+      "name": "日历与时间",
+      "family": "协作办公",
+      "count": 1226,
+      "tierMix": {
+        "remote-nosecret": 779,
+        "needs-cred": 263,
+        "pkg-nosecret": 179,
+        "meta-only": 5
+      },
+      "topVendors": [
+        [
+          "github.sadri-dridi",
+          249
+        ],
+        [
+          "usefulapi",
+          72
+        ],
+        [
+          "cotlet",
+          39
+        ],
+        [
+          "github.mrfentmen",
+          17
+        ],
+        [
+          "github.theluckystrike",
+          16
+        ],
+        [
+          "smithery",
+          10
+        ],
+        [
+          "github.CloudCorpRecords",
+          9
+        ],
+        [
+          "github.pipeworx-io",
+          9
+        ],
+        [
+          "github.chrischall",
+          8
+        ],
+        [
+          "github.donniertf-hub",
+          6
+        ]
+      ]
+    },
+    {
+      "id": "docs-knowledge",
+      "name": "文档与知识库",
+      "family": "协作办公",
+      "count": 1218,
+      "tierMix": {
+        "remote-nosecret": 502,
+        "pkg-nosecret": 378,
+        "needs-cred": 326,
+        "meta-only": 12
+      },
+      "topVendors": [
+        [
+          "github.doc2mcp",
+          24
+        ],
+        [
+          "github.CloudCorpRecords",
+          18
+        ],
+        [
+          "github.mrfentmen",
+          12
+        ],
+        [
+          "smithery",
+          8
+        ],
+        [
+          "github.pipeworx-io",
+          7
+        ],
+        [
+          "github.sadri-dridi",
+          6
+        ],
+        [
+          "github.jmshinhwa",
+          5
+        ],
+        [
+          "github.onetrueclaude-creator",
+          5
+        ],
+        [
+          "github.BiteFoundry",
+          4
+        ],
+        [
+          "github.Br0ski777",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "office-files",
+      "name": "办公文件",
+      "family": "协作办公",
+      "count": 1100,
+      "tierMix": {
+        "remote-nosecret": 424,
+        "needs-cred": 377,
+        "pkg-nosecret": 294,
+        "meta-only": 5
+      },
+      "topVendors": [
+        [
+          "github.theluckystrike",
+          77
+        ],
+        [
+          "github.CloudCorpRecords",
+          12
+        ],
+        [
+          "tanod",
+          7
+        ],
+        [
+          "pagespool",
+          6
+        ],
+        [
+          "github.bepolabs",
+          6
+        ],
+        [
+          "github.chrisyau83",
+          6
+        ],
+        [
+          "usefulapi",
+          6
+        ],
+        [
+          "stagenth",
+          5
+        ],
+        [
+          "workers.cybermax-tools.cybermax",
+          5
+        ],
+        [
+          "github.mcp-dir",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "data-analytics",
+      "name": "数据分析与 BI",
+      "family": "数据与存储",
+      "count": 1099,
+      "tierMix": {
+        "remote-nosecret": 563,
+        "needs-cred": 371,
+        "pkg-nosecret": 161,
+        "meta-only": 4
+      },
+      "topVendors": [
+        [
+          "usefulapi",
+          28
+        ],
+        [
+          "github.mrfentmen",
+          12
+        ],
+        [
+          "github.Servosity",
+          9
+        ],
+        [
+          "github.pipeworx-io",
+          8
+        ],
+        [
+          "mcparmory",
+          6
+        ],
+        [
+          "getvda",
+          5
+        ],
+        [
+          "cotlet",
+          5
+        ],
+        [
+          "github.conorbronsdon",
+          5
+        ],
+        [
+          "github.junct-bot",
+          5
+        ],
+        [
+          "software.brainiac",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "memory-knowledge",
+      "name": "记忆与知识图谱",
+      "family": "AI 与知识",
+      "count": 1094,
+      "tierMix": {
+        "remote-nosecret": 458,
+        "pkg-nosecret": 336,
+        "needs-cred": 286,
+        "meta-only": 14
+      },
+      "topVendors": [
+        [
+          "github.CloudCorpRecords",
+          14
+        ],
+        [
+          "github.pipeworx-io",
+          11
+        ],
+        [
+          "dropwatchhq",
+          9
+        ],
+        [
+          "github.donniertf-hub",
+          8
+        ],
+        [
+          "github.mrfentmen",
+          8
+        ],
+        [
+          "github.CSOAI-ORG",
+          7
+        ],
+        [
+          "github.CYAN-ECLIPSE-TECHNOLOGIES-LLC",
+          6
+        ],
+        [
+          "textforagents",
+          5
+        ],
+        [
+          "github.mcp-dir",
+          5
+        ],
+        [
+          "github.sadri-dridi",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "observability",
+      "name": "监控日志与可观测",
+      "family": "云与运维",
+      "count": 1087,
+      "tierMix": {
+        "remote-nosecret": 511,
+        "needs-cred": 355,
+        "pkg-nosecret": 208,
+        "meta-only": 13
+      },
+      "topVendors": [
+        [
+          "usefulapi",
+          31
+        ],
+        [
+          "getvda",
+          17
+        ],
+        [
+          "github.CloudCorpRecords",
+          15
+        ],
+        [
+          "github.mrfentmen",
+          13
+        ],
+        [
+          "github.WYRE-AI",
+          13
+        ],
+        [
+          "tidybutton",
+          12
+        ],
+        [
+          "github.Nero-Engine",
+          12
+        ],
+        [
+          "github.wyre-technology",
+          11
+        ],
+        [
+          "github.donniertf-hub",
+          10
+        ],
+        [
+          "github.pipeworx-io",
+          8
+        ]
+      ]
+    },
+    {
+      "id": "web-scraping",
+      "name": "网页抓取解析",
+      "family": "网页与信息获取",
+      "count": 913,
+      "tierMix": {
+        "needs-cred": 499,
+        "remote-nosecret": 303,
+        "pkg-nosecret": 108,
+        "meta-only": 3
+      },
+      "topVendors": [
+        [
+          "github.Monkeydscraping",
+          37
+        ],
+        [
+          "ranovam",
+          30
+        ],
+        [
+          "github.bepolabs",
+          28
+        ],
+        [
+          "github.sumitrmardy",
+          27
+        ],
+        [
+          "github.AnshumanAtrey",
+          26
+        ],
+        [
+          "github.datadmon",
+          20
+        ],
+        [
+          "github.memeanalyst",
+          19
+        ],
+        [
+          "mambabuilt",
+          17
+        ],
+        [
+          "reapx",
+          16
+        ],
+        [
+          "workers.pomlabs.pom-data-api",
+          15
+        ]
+      ]
+    },
+    {
+      "id": "vcs-code",
+      "name": "代码托管与版本控制",
+      "family": "代码与研发",
+      "count": 867,
+      "tierMix": {
+        "pkg-nosecret": 351,
+        "remote-nosecret": 272,
+        "needs-cred": 225,
+        "meta-only": 19
+      },
+      "topVendors": [
+        [
+          "github.CloudCorpRecords",
+          17
+        ],
+        [
+          "github.mrfentmen",
+          17
+        ],
+        [
+          "github.sadri-dridi",
+          17
+        ],
+        [
+          "github.pipeworx-io",
+          14
+        ],
+        [
+          "github.jmshinhwa",
+          6
+        ],
+        [
+          "smithery",
+          5
+        ],
+        [
+          "usefulapi",
+          5
+        ],
+        [
+          "github.Dave-London",
+          4
+        ],
+        [
+          "a2awire",
+          3
+        ],
+        [
+          "mambabuilt",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "cicd-devops",
+      "name": "CI/CD 与部署",
+      "family": "代码与研发",
+      "count": 810,
+      "tierMix": {
+        "remote-nosecret": 380,
+        "needs-cred": 260,
+        "pkg-nosecret": 156,
+        "meta-only": 14
+      },
+      "topVendors": [
+        [
+          "usefulapi",
+          27
+        ],
+        [
+          "github.CloudCorpRecords",
+          6
+        ],
+        [
+          "github.jmshinhwa",
+          6
+        ],
+        [
+          "es.argohub.www",
+          5
+        ],
+        [
+          "chipp",
+          4
+        ],
+        [
+          "mcparmory",
+          4
+        ],
+        [
+          "github.CYAN-ECLIPSE-TECHNOLOGIES-LLC",
+          4
+        ],
+        [
+          "aimlds",
+          4
+        ],
+        [
+          "smithery",
+          3
+        ],
+        [
+          "eliteaiempire",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "browser-automation",
+      "name": "浏览器自动化",
+      "family": "网页与信息获取",
+      "count": 805,
+      "tierMix": {
+        "pkg-nosecret": 364,
+        "remote-nosecret": 244,
+        "needs-cred": 176,
+        "meta-only": 21
+      },
+      "topVendors": [
+        [
+          "github.6mickswagger9",
+          16
+        ],
+        [
+          "github.pipeworx-io",
+          10
+        ],
+        [
+          "github.mrfentmen",
+          8
+        ],
+        [
+          "github.rocnubie",
+          5
+        ],
+        [
+          "github.vola-trebla",
+          5
+        ],
+        [
+          "civai.nova",
+          4
+        ],
+        [
+          "pulsemcp",
+          3
+        ],
+        [
+          "textforagents",
+          3
+        ],
+        [
+          "github.chrischall",
+          3
+        ],
+        [
+          "github.CloudCorpRecords",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "database-relational",
+      "name": "关系型数据库",
+      "family": "数据与存储",
+      "count": 779,
+      "tierMix": {
+        "pkg-nosecret": 321,
+        "needs-cred": 272,
+        "remote-nosecret": 175,
+        "meta-only": 11
+      },
+      "topVendors": [
+        [
+          "github.Servosity",
+          23
+        ],
+        [
+          "getvda",
+          18
+        ],
+        [
+          "github.sadri-dridi",
+          13
+        ],
+        [
+          "github.mrfentmen",
+          9
+        ],
+        [
+          "github.CloudCorpRecords",
+          5
+        ],
+        [
+          "devart",
+          4
+        ],
+        [
+          "insightfulpipe",
+          4
+        ],
+        [
+          "github.arifulislamat",
+          4
+        ],
+        [
+          "github.BiteFoundry",
+          4
+        ],
+        [
+          "github.daedalus",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "communication-im",
+      "name": "即时通讯",
+      "family": "协作办公",
+      "count": 707,
+      "tierMix": {
+        "remote-nosecret": 324,
+        "needs-cred": 266,
+        "pkg-nosecret": 108,
+        "meta-only": 9
+      },
+      "topVendors": [
+        [
+          "usefulapi",
+          9
+        ],
+        [
+          "github.CloudCorpRecords",
+          8
+        ],
+        [
+          "github.codespar",
+          6
+        ],
+        [
+          "github.mrfentmen",
+          6
+        ],
+        [
+          "github.sadri-dridi",
+          6
+        ],
+        [
+          "smithery",
+          4
+        ],
+        [
+          "civai.nova",
+          4
+        ],
+        [
+          "github.kizukidata",
+          4
+        ],
+        [
+          "github.mcp-dir",
+          4
+        ],
+        [
+          "waystation",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "terminal-shell",
+      "name": "终端与系统命令",
+      "family": "系统与设备",
+      "count": 681,
+      "tierMix": {
+        "pkg-nosecret": 270,
+        "remote-nosecret": 252,
+        "needs-cred": 141,
+        "meta-only": 18
+      },
+      "topVendors": [
+        [
+          "github.mcp-dir",
+          64
+        ],
+        [
+          "github.mrfentmen",
+          14
+        ],
+        [
+          "github.sadri-dridi",
+          10
+        ],
+        [
+          "github.Servosity",
+          8
+        ],
+        [
+          "github.CloudCorpRecords",
+          5
+        ],
+        [
+          "github.Br0ski777",
+          3
+        ],
+        [
+          "github.lazymac2x",
+          3
+        ],
+        [
+          "github.Nero-Engine",
+          3
+        ],
+        [
+          "github.ryudi84",
+          3
+        ],
+        [
+          "usefulapi",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "research-academic",
+      "name": "学术与科研",
+      "family": "AI 与知识",
+      "count": 673,
+      "tierMix": {
+        "remote-nosecret": 303,
+        "needs-cred": 225,
+        "pkg-nosecret": 138,
+        "meta-only": 7
+      },
+      "topVendors": [
+        [
+          "github.pipeworx-io",
+          59
+        ],
+        [
+          "github.matematicsolutions",
+          28
+        ],
+        [
+          "github.mrfentmen",
+          9
+        ],
+        [
+          "github.cyanheads",
+          6
+        ],
+        [
+          "smithery",
+          5
+        ],
+        [
+          "github.CloudCorpRecords",
+          5
+        ],
+        [
+          "github.sadri-dridi",
+          5
+        ],
+        [
+          "openkrill",
+          3
+        ],
+        [
+          "advancelabs",
+          3
+        ],
+        [
+          "github.AutomateLab-tech",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "design-graphics",
+      "name": "设计图形",
+      "family": "内容创作",
+      "count": 563,
+      "tierMix": {
+        "pkg-nosecret": 214,
+        "remote-nosecret": 213,
+        "needs-cred": 132,
+        "meta-only": 4
+      },
+      "topVendors": [
+        [
+          "github.theluckystrike",
+          11
+        ],
+        [
+          "github.mrfentmen",
+          5
+        ],
+        [
+          "mcparmory",
+          4
+        ],
+        [
+          "github.CloudCorpRecords",
+          4
+        ],
+        [
+          "github.sadri-dridi",
+          4
+        ],
+        [
+          "usefulapi",
+          3
+        ],
+        [
+          "smithery",
+          2
+        ],
+        [
+          "sketchxflow",
+          2
+        ],
+        [
+          "design.brilliant",
+          2
+        ],
+        [
+          "noddle",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "cloud-infra",
+      "name": "云平台与基础设施",
+      "family": "云与运维",
+      "count": 558,
+      "tierMix": {
+        "pkg-nosecret": 203,
+        "remote-nosecret": 190,
+        "needs-cred": 158,
+        "meta-only": 7
+      },
+      "topVendors": [
+        [
+          "github.lazymac2x",
+          54
+        ],
+        [
+          "github.CloudCorpRecords",
+          16
+        ],
+        [
+          "github.mrfentmen",
+          7
+        ],
+        [
+          "pulsemcp",
+          6
+        ],
+        [
+          "github.dockndevai",
+          6
+        ],
+        [
+          "github.Evozim",
+          5
+        ],
+        [
+          "github.jmshinhwa",
+          5
+        ],
+        [
+          "github.pipeworx-io",
+          5
+        ],
+        [
+          "github.sadri-dridi",
+          4
+        ],
+        [
+          "github.UnbearableDev",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "education",
+      "name": "教育",
+      "family": "AI 与知识",
+      "count": 558,
+      "tierMix": {
+        "remote-nosecret": 355,
+        "pkg-nosecret": 130,
+        "needs-cred": 71,
+        "meta-only": 2
+      },
+      "topVendors": [
+        [
+          "github.mrfentmen",
+          48
+        ],
+        [
+          "usefulapi",
+          28
+        ],
+        [
+          "github.theluckystrike",
+          13
+        ],
+        [
+          "github.AnonymousOnyx22",
+          9
+        ],
+        [
+          "cotlet",
+          7
+        ],
+        [
+          "github.chrischall",
+          5
+        ],
+        [
+          "github.CloudCorpRecords",
+          5
+        ],
+        [
+          "github.pipeworx-io",
+          4
+        ],
+        [
+          "smithery",
+          3
+        ],
+        [
+          "slxd",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "screen-desktop",
+      "name": "屏幕与桌面控制",
+      "family": "系统与设备",
+      "count": 523,
+      "tierMix": {
+        "pkg-nosecret": 203,
+        "needs-cred": 169,
+        "remote-nosecret": 136,
+        "meta-only": 15
+      },
+      "topVendors": [
+        [
+          "github.mrfentmen",
+          9
+        ],
+        [
+          "github.CloudCorpRecords",
+          6
+        ],
+        [
+          "github.pironjulien",
+          5
+        ],
+        [
+          "zennolab",
+          2
+        ],
+        [
+          "workers.cybermax-tools.cybermax",
+          2
+        ],
+        [
+          "github.acertijosapps",
+          2
+        ],
+        [
+          "github.BuilderIO",
+          2
+        ],
+        [
+          "github.christurtleday-hue",
+          2
+        ],
+        [
+          "github.faithdrivencreator",
+          2
+        ],
+        [
+          "github.GeminiGeorge22",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "package-registry",
+      "name": "包管理",
+      "family": "代码与研发",
+      "count": 492,
+      "tierMix": {
+        "pkg-nosecret": 199,
+        "remote-nosecret": 172,
+        "needs-cred": 114,
+        "meta-only": 7
+      },
+      "topVendors": [
+        [
+          "github.mrfentmen",
+          23
+        ],
+        [
+          "github.CloudCorpRecords",
+          16
+        ],
+        [
+          "llmotions.farm",
+          9
+        ],
+        [
+          "github.pipeworx-io",
+          9
+        ],
+        [
+          "github.alphaparkinc",
+          7
+        ],
+        [
+          "github.sadri-dridi",
+          7
+        ],
+        [
+          "a2awire",
+          4
+        ],
+        [
+          "textforagents",
+          3
+        ],
+        [
+          "github.4hmetuyar",
+          3
+        ],
+        [
+          "github.CSOAI-ORG",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "iot-hardware",
+      "name": "IoT 与硬件",
+      "family": "系统与设备",
+      "count": 359,
+      "tierMix": {
+        "remote-nosecret": 173,
+        "pkg-nosecret": 101,
+        "needs-cred": 83,
+        "meta-only": 2
+      },
+      "topVendors": [
+        [
+          "github.mrfentmen",
+          11
+        ],
+        [
+          "github.sadri-dridi",
+          8
+        ],
+        [
+          "github.CloudCorpRecords",
+          4
+        ],
+        [
+          "github.ctrlpi",
+          4
+        ],
+        [
+          "github.nagarjunr",
+          4
+        ],
+        [
+          "github.wygogogo19",
+          4
+        ],
+        [
+          "usefulapi",
+          4
+        ],
+        [
+          "github.CSOAI-ORG",
+          3
+        ],
+        [
+          "github.K-Dense-AI",
+          3
+        ],
+        [
+          "actablesite",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "project-mgmt",
+      "name": "项目与任务管理",
+      "family": "协作办公",
+      "count": 235,
+      "tierMix": {
+        "needs-cred": 101,
+        "remote-nosecret": 77,
+        "pkg-nosecret": 54,
+        "meta-only": 3
+      },
+      "topVendors": [
+        [
+          "github.pipeworx-io",
+          6
+        ],
+        [
+          "github.sadri-dridi",
+          5
+        ],
+        [
+          "waystation",
+          4
+        ],
+        [
+          "github.CloudCorpRecords",
+          4
+        ],
+        [
+          "smithery",
+          3
+        ],
+        [
+          "mcparmory",
+          3
+        ],
+        [
+          "github.mrfentmen",
+          3
+        ],
+        [
+          "github.theluckystrike",
+          3
+        ],
+        [
+          "usefulapi",
+          3
+        ],
+        [
+          "github.magurelabs",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "filesystem-storage",
+      "name": "文件与对象存储",
+      "family": "数据与存储",
+      "count": 188,
+      "tierMix": {
+        "pkg-nosecret": 80,
+        "needs-cred": 62,
+        "remote-nosecret": 46
+      },
+      "topVendors": [
+        [
+          "getvda",
+          7
+        ],
+        [
+          "github.stufently",
+          7
+        ],
+        [
+          "github.pipeworx-io",
+          3
+        ],
+        [
+          "smithery",
+          2
+        ],
+        [
+          "pulsemcp",
+          2
+        ],
+        [
+          "github.CloudCorpRecords",
+          2
+        ],
+        [
+          "github.domdomegg",
+          2
+        ],
+        [
+          "github.infoinlet-marketplace",
+          2
+        ],
+        [
+          "github.mindstone",
+          2
+        ],
+        [
+          "github.mrfentmen",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "database-nosql",
+      "name": "非关系型数据库",
+      "family": "数据与存储",
+      "count": 88,
+      "tierMix": {
+        "remote-nosecret": 32,
+        "needs-cred": 32,
+        "pkg-nosecret": 24
+      },
+      "topVendors": [
+        [
+          "getvda",
+          20
+        ],
+        [
+          "github.neo4j-contrib",
+          5
+        ],
+        [
+          "github.sadri-dridi",
+          3
+        ],
+        [
+          "github.CloudCorpRecords",
+          2
+        ],
+        [
+          "github.infoinlet-marketplace",
+          2
+        ],
+        [
+          "github.upstash",
+          2
+        ],
+        [
+          "knowall",
+          1
+        ],
+        [
+          "smithery",
+          1
+        ],
+        [
+          "cloud.briq",
+          1
+        ],
+        [
+          "adona-robot",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "vector-db",
+      "name": "向量库与检索存储",
+      "family": "数据与存储",
+      "count": 42,
+      "tierMix": {
+        "needs-cred": 20,
+        "pkg-nosecret": 16,
+        "remote-nosecret": 6
+      },
+      "topVendors": [
+        [
+          "github.brajendrak00068",
+          2
+        ],
+        [
+          "github.CloudCorpRecords",
+          2
+        ],
+        [
+          "github.iamvirul",
+          2
+        ],
+        [
+          "github.mrfentmen",
+          2
+        ],
+        [
+          "achromat",
+          1
+        ],
+        [
+          "genomicintelligence",
+          1
+        ],
+        [
+          "helix-db",
+          1
+        ],
+        [
+          "mcparmory",
+          1
+        ],
+        [
+          "de.fidonis",
+          1
+        ],
+        [
+          "github.4hmetuyar",
+          1
+        ]
+      ]
+    }
+  ],
+  "cloneGroups": 97,
+  "emptyDescCount": 535
+}
