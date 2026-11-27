@@ -1,0 +1,658 @@
+{
+  "version": 1,
+  "domains": [
+    {
+      "id": "browser-automation",
+      "name": "浏览器自动化",
+      "family": "网页与信息获取",
+      "keywords": [
+        { "w": "playwright", "weight": 3 },
+        { "w": "puppeteer", "weight": 3 },
+        { "w": "selenium", "weight": 3 },
+        { "w": "webdriver", "weight": 3 },
+        { "w": "chromium", "weight": 2 },
+        { "w": "chrome", "weight": 1 },
+        { "w": "firefox", "weight": 1 },
+        { "w": "headless browser", "weight": 3 },
+        { "w": "devtools", "weight": 2 },
+        { "w": "cdp", "weight": 2 },
+        { "w": "browser", "weight": 1 }
+      ]
+    },
+    {
+      "id": "web-search",
+      "name": "联网搜索",
+      "family": "网页与信息获取",
+      "keywords": [
+        { "w": "web search", "weight": 3 },
+        { "w": "search engine", "weight": 3 },
+        { "w": "brave search", "weight": 3 },
+        { "w": "exa", "weight": 2 },
+        { "w": "tavily", "weight": 2 },
+        { "w": "perplexity", "weight": 2 },
+        { "w": "kagi", "weight": 2 },
+        { "w": "serp", "weight": 3 },
+        { "w": "google search", "weight": 3 },
+        { "w": "bing", "weight": 2 },
+        { "w": "duckduckgo", "weight": 2 },
+        { "w": "searxng", "weight": 3 },
+        { "w": "search", "weight": 1 }
+      ]
+    },
+    {
+      "id": "web-scraping",
+      "name": "网页抓取解析",
+      "family": "网页与信息获取",
+      "keywords": [
+        { "w": "firecrawl", "weight": 3 },
+        { "w": "scrape", "weight": 2 },
+        { "w": "scraper", "weight": 3 },
+        { "w": "crawl", "weight": 2 },
+        { "w": "spider", "weight": 2 },
+        { "w": "readability", "weight": 2 },
+        { "w": "parse html", "weight": 2 },
+        { "w": "extract html", "weight": 2 },
+        { "w": "cheerio", "weight": 2 },
+        { "w": "jina reader", "weight": 3 }
+      ]
+    },
+    {
+      "id": "vcs-code",
+      "name": "代码托管与版本控制",
+      "family": "代码与研发",
+      "keywords": [
+        { "w": "github", "weight": 2 },
+        { "w": "gitlab", "weight": 3 },
+        { "w": "bitbucket", "weight": 3 },
+        { "w": "gitea", "weight": 3 },
+        { "w": "forgejo", "weight": 3 },
+        { "w": "gist", "weight": 2 },
+        { "w": "pull request", "weight": 3 },
+        { "w": "code review", "weight": 2 },
+        { "w": "repository", "weight": 1 },
+        { "w": "git", "weight": 2 }
+      ]
+    },
+    {
+      "id": "code-analysis",
+      "name": "代码分析与质量",
+      "family": "代码与研发",
+      "keywords": [
+        { "w": "lint", "weight": 2 },
+        { "w": "static analysis", "weight": 3 },
+        { "w": "ast", "weight": 2 },
+        { "w": "semgrep", "weight": 3 },
+        { "w": "sonarqube", "weight": 3 },
+        { "w": "coverage", "weight": 2 },
+        { "w": "refactor", "weight": 2 },
+        { "w": "tree-sitter", "weight": 3 },
+        { "w": "code quality", "weight": 3 }
+      ]
+    },
+    {
+      "id": "cicd-devops",
+      "name": "CI/CD 与部署",
+      "family": "代码与研发",
+      "keywords": [
+        { "w": "jenkins", "weight": 3 },
+        { "w": "github actions", "weight": 3 },
+        { "w": "buildkite", "weight": 3 },
+        { "w": "circleci", "weight": 3 },
+        { "w": "argo", "weight": 2 },
+        { "w": "pipeline", "weight": 2 },
+        { "w": "ci cd", "weight": 3 },
+        { "w": "deploy", "weight": 2 }
+      ]
+    },
+    {
+      "id": "package-registry",
+      "name": "包管理",
+      "family": "代码与研发",
+      "keywords": [
+        { "w": "npm", "weight": 2 },
+        { "w": "pypi", "weight": 2 },
+        { "w": "crates", "weight": 2 },
+        { "w": "maven", "weight": 2 },
+        { "w": "nuget", "weight": 2 },
+        { "w": "artifact", "weight": 1 },
+        { "w": "dependency", "weight": 2 },
+        { "w": "dependabot", "weight": 2 }
+      ]
+    },
+    {
+      "id": "database-relational",
+      "name": "关系型数据库",
+      "family": "数据与存储",
+      "keywords": [
+        { "w": "postgres", "weight": 3 },
+        { "w": "postgresql", "weight": 3 },
+        { "w": "mysql", "weight": 3 },
+        { "w": "mariadb", "weight": 3 },
+        { "w": "sqlite", "weight": 3 },
+        { "w": "mssql", "weight": 2 },
+        { "w": "duckdb", "weight": 3 },
+        { "w": "snowflake", "weight": 3 },
+        { "w": "bigquery", "weight": 3 },
+        { "w": "redshift", "weight": 3 },
+        { "w": "sql", "weight": 2 }
+      ]
+    },
+    {
+      "id": "database-nosql",
+      "name": "非关系型数据库",
+      "family": "数据与存储",
+      "keywords": [
+        { "w": "mongodb", "weight": 3 },
+        { "w": "redis", "weight": 3 },
+        { "w": "cassandra", "weight": 3 },
+        { "w": "dynamodb", "weight": 3 },
+        { "w": "couchdb", "weight": 3 },
+        { "w": "neo4j", "weight": 3 },
+        { "w": "memcached", "weight": 3 },
+        { "w": "key value store", "weight": 2 }
+      ]
+    },
+    {
+      "id": "vector-db",
+      "name": "向量库与检索存储",
+      "family": "数据与存储",
+      "keywords": [
+        { "w": "pinecone", "weight": 3 },
+        { "w": "qdrant", "weight": 3 },
+        { "w": "chroma", "weight": 2 },
+        { "w": "weaviate", "weight": 3 },
+        { "w": "milvus", "weight": 3 },
+        { "w": "pgvector", "weight": 3 },
+        { "w": "faiss", "weight": 3 },
+        { "w": "vector database", "weight": 3 }
+      ]
+    },
+    {
+      "id": "data-analytics",
+      "name": "数据分析与 BI",
+      "family": "数据与存储",
+      "keywords": [
+        { "w": "analytics", "weight": 2 },
+        { "w": "business intelligence", "weight": 3 },
+        { "w": "tableau", "weight": 3 },
+        { "w": "power bi", "weight": 3 },
+        { "w": "looker", "weight": 3 },
+        { "w": "metabase", "weight": 3 },
+        { "w": "dbt", "weight": 3 },
+        { "w": "spark", "weight": 2 },
+        { "w": "etl", "weight": 3 },
+        { "w": "data warehouse", "weight": 3 },
+        { "w": "kafka", "weight": 2 },
+        { "w": "airflow", "weight": 3 },
+        { "w": "data pipeline", "weight": 3 }
+      ]
+    },
+    {
+      "id": "filesystem-storage",
+      "name": "文件与对象存储",
+      "family": "数据与存储",
+      "keywords": [
+        { "w": "filesystem", "weight": 3 },
+        { "w": "file system", "weight": 3 },
+        { "w": "local files", "weight": 3 },
+        { "w": "google drive", "weight": 3 },
+        { "w": "dropbox", "weight": 3 },
+        { "w": "onedrive", "weight": 3 },
+        { "w": "s3", "weight": 2 },
+        { "w": "object storage", "weight": 3 },
+        { "w": "minio", "weight": 3 },
+        { "w": "ftp", "weight": 2 },
+        { "w": "sftp", "weight": 2 }
+      ]
+    },
+    {
+      "id": "cloud-infra",
+      "name": "云平台与基础设施",
+      "family": "云与运维",
+      "keywords": [
+        { "w": "aws", "weight": 2 },
+        { "w": "amazon web services", "weight": 3 },
+        { "w": "azure", "weight": 3 },
+        { "w": "google cloud", "weight": 3 },
+        { "w": "aliyun", "weight": 3 },
+        { "w": "kubernetes", "weight": 3 },
+        { "w": "k8s", "weight": 3 },
+        { "w": "docker", "weight": 3 },
+        { "w": "terraform", "weight": 3 },
+        { "w": "pulumi", "weight": 3 },
+        { "w": "cloudflare", "weight": 3 },
+        { "w": "vercel", "weight": 3 },
+        { "w": "netlify", "weight": 3 },
+        { "w": "heroku", "weight": 3 },
+        { "w": "ec2", "weight": 3 },
+        { "w": "lambda", "weight": 1 }
+      ]
+    },
+    {
+      "id": "observability",
+      "name": "监控日志与可观测",
+      "family": "云与运维",
+      "keywords": [
+        { "w": "sentry", "weight": 3 },
+        { "w": "grafana", "weight": 3 },
+        { "w": "prometheus", "weight": 3 },
+        { "w": "datadog", "weight": 3 },
+        { "w": "new relic", "weight": 3 },
+        { "w": "loki", "weight": 3 },
+        { "w": "jaeger", "weight": 3 },
+        { "w": "opentelemetry", "weight": 3 },
+        { "w": "logging", "weight": 2 },
+        { "w": "trace", "weight": 2 },
+        { "w": "metrics", "weight": 2 },
+        { "w": "alert", "weight": 1 },
+        { "w": "pagerduty", "weight": 3 },
+        { "w": "kibana", "weight": 3 }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "安全与合规",
+      "family": "云与运维",
+      "keywords": [
+        { "w": "vulnerability", "weight": 3 },
+        { "w": "cve", "weight": 3 },
+        { "w": "snyk", "weight": 3 },
+        { "w": "trivy", "weight": 3 },
+        { "w": "grype", "weight": 3 },
+        { "w": "siem", "weight": 3 },
+        { "w": "threat", "weight": 2 },
+        { "w": "pentest", "weight": 3 },
+        { "w": "malware", "weight": 3 },
+        { "w": "firewall", "weight": 2 },
+        { "w": "secret scanning", "weight": 3 },
+        { "w": "compliance", "weight": 2 },
+        { "w": "gdpr", "weight": 3 },
+        { "w": "security", "weight": 1 }
+      ]
+    },
+    {
+      "id": "communication-im",
+      "name": "即时通讯",
+      "family": "协作办公",
+      "keywords": [
+        { "w": "slack", "weight": 3 },
+        { "w": "discord", "weight": 3 },
+        { "w": "telegram", "weight": 3 },
+        { "w": "whatsapp", "weight": 3 },
+        { "w": "wechat", "weight": 3 },
+        { "w": "微信", "weight": 3 },
+        { "w": "microsoft teams", "weight": 3 },
+        { "w": "mattermost", "weight": 3 },
+        { "w": "matrix", "weight": 2 },
+        { "w": "rocket chat", "weight": 3 },
+        { "w": "zulip", "weight": 3 },
+        { "w": "twilio", "weight": 3 },
+        { "w": "instant messaging", "weight": 3 }
+      ]
+    },
+    {
+      "id": "email",
+      "name": "邮件",
+      "family": "协作办公",
+      "keywords": [
+        { "w": "gmail", "weight": 3 },
+        { "w": "imap", "weight": 3 },
+        { "w": "smtp", "weight": 3 },
+        { "w": "outlook mail", "weight": 3 },
+        { "w": "mailchimp", "weight": 3 },
+        { "w": "sendgrid", "weight": 3 },
+        { "w": "resend", "weight": 3 },
+        { "w": "postmark", "weight": 3 },
+        { "w": "email", "weight": 2 }
+      ]
+    },
+    {
+      "id": "project-mgmt",
+      "name": "项目与任务管理",
+      "family": "协作办公",
+      "keywords": [
+        { "w": "jira", "weight": 3 },
+        { "w": "linear", "weight": 2 },
+        { "w": "asana", "weight": 3 },
+        { "w": "trello", "weight": 3 },
+        { "w": "clickup", "weight": 3 },
+        { "w": "monday", "weight": 2 },
+        { "w": "todoist", "weight": 3 },
+        { "w": "wrike", "weight": 3 },
+        { "w": "basecamp", "weight": 3 },
+        { "w": "kanban", "weight": 3 },
+        { "w": "issue tracker", "weight": 3 },
+        { "w": "task management", "weight": 3 }
+      ]
+    },
+    {
+      "id": "docs-knowledge",
+      "name": "文档与知识库",
+      "family": "协作办公",
+      "keywords": [
+        { "w": "confluence", "weight": 3 },
+        { "w": "notion", "weight": 3 },
+        { "w": "obsidian", "weight": 3 },
+        { "w": "wiki", "weight": 3 },
+        { "w": "onenote", "weight": 3 },
+        { "w": "evernote", "weight": 3 },
+        { "w": "knowledge base", "weight": 3 },
+        { "w": "documentation", "weight": 1 },
+        { "w": "logseq", "weight": 3 },
+        { "w": "gitbook", "weight": 3 },
+        { "w": "markdown", "weight": 1 }
+      ]
+    },
+    {
+      "id": "calendar-time",
+      "name": "日历与时间",
+      "family": "协作办公",
+      "keywords": [
+        { "w": "calendar", "weight": 2 },
+        { "w": "google calendar", "weight": 3 },
+        { "w": "outlook calendar", "weight": 3 },
+        { "w": "scheduling", "weight": 2 },
+        { "w": "appointment", "weight": 2 },
+        { "w": "timezone", "weight": 3 },
+        { "w": "clock", "weight": 2 },
+        { "w": "日历", "weight": 3 }
+      ]
+    },
+    {
+      "id": "office-files",
+      "name": "办公文件",
+      "family": "协作办公",
+      "keywords": [
+        { "w": "docx", "weight": 3 },
+        { "w": "xlsx", "weight": 3 },
+        { "w": "pptx", "weight": 3 },
+        { "w": "spreadsheet", "weight": 3 },
+        { "w": "powerpoint", "weight": 3 },
+        { "w": "office 365", "weight": 3 },
+        { "w": "libreoffice", "weight": 3 },
+        { "w": "pandoc", "weight": 3 },
+        { "w": "pdf", "weight": 2 }
+      ]
+    },
+    {
+      "id": "design-graphics",
+      "name": "设计图形",
+      "family": "内容创作",
+      "keywords": [
+        { "w": "figma", "weight": 3 },
+        { "w": "canva", "weight": 3 },
+        { "w": "sketch", "weight": 1 },
+        { "w": "illustrator", "weight": 3 },
+        { "w": "photoshop", "weight": 3 },
+        { "w": "svg", "weight": 2 },
+        { "w": "vector graphics", "weight": 3 },
+        { "w": "diagram", "weight": 2 },
+        { "w": "mermaid", "weight": 3 },
+        { "w": "draw io", "weight": 3 },
+        { "w": "ux design", "weight": 2 }
+      ]
+    },
+    {
+      "id": "media-av",
+      "name": "音视频与多媒体",
+      "family": "内容创作",
+      "keywords": [
+        { "w": "video", "weight": 2 },
+        { "w": "audio", "weight": 1 },
+        { "w": "ffmpeg", "weight": 3 },
+        { "w": "youtube", "weight": 3 },
+        { "w": "vimeo", "weight": 3 },
+        { "w": "spotify", "weight": 3 },
+        { "w": "podcast", "weight": 3 },
+        { "w": "transcription", "weight": 3 },
+        { "w": "speech to text", "weight": 3 },
+        { "w": "text to speech", "weight": 3 },
+        { "w": "tts", "weight": 2 },
+        { "w": "ocr", "weight": 3 },
+        { "w": "视频", "weight": 2 },
+        { "w": "音频", "weight": 2 }
+      ]
+    },
+    {
+      "id": "finance-payment",
+      "name": "金融与支付",
+      "family": "业务行业",
+      "keywords": [
+        { "w": "stripe", "weight": 3 },
+        { "w": "paypal", "weight": 3 },
+        { "w": "plaid", "weight": 3 },
+        { "w": "payment", "weight": 2 },
+        { "w": "invoice", "weight": 3 },
+        { "w": "billing", "weight": 2 },
+        { "w": "accounting", "weight": 3 },
+        { "w": "quickbooks", "weight": 3 },
+        { "w": "banking", "weight": 3 },
+        { "w": "trading", "weight": 3 },
+        { "w": "stock market", "weight": 3 },
+        { "w": "支付", "weight": 3 },
+        { "w": "财务", "weight": 3 }
+      ]
+    },
+    {
+      "id": "commerce-crm",
+      "name": "电商与 CRM",
+      "family": "业务行业",
+      "keywords": [
+        { "w": "shopify", "weight": 3 },
+        { "w": "woocommerce", "weight": 3 },
+        { "w": "magento", "weight": 3 },
+        { "w": "salesforce", "weight": 3 },
+        { "w": "hubspot", "weight": 3 },
+        { "w": "crm", "weight": 3 },
+        { "w": "ecommerce", "weight": 3 },
+        { "w": "marketing", "weight": 2 },
+        { "w": "google ads", "weight": 3 }
+      ]
+    },
+    {
+      "id": "maps-location",
+      "name": "地图与位置",
+      "family": "业务行业",
+      "keywords": [
+        { "w": "google maps", "weight": 3 },
+        { "w": "mapbox", "weight": 3 },
+        { "w": "openstreetmap", "weight": 3 },
+        { "w": "geocoding", "weight": 3 },
+        { "w": "geo", "weight": 1 },
+        { "w": "weather", "weight": 3 },
+        { "w": "routing", "weight": 2 },
+        { "w": "travel", "weight": 2 },
+        { "w": "flight", "weight": 2 },
+        { "w": "hotel", "weight": 2 },
+        { "w": "地图", "weight": 3 },
+        { "w": "天气", "weight": 3 }
+      ]
+    },
+    {
+      "id": "screen-desktop",
+      "name": "屏幕与桌面控制",
+      "family": "系统与设备",
+      "keywords": [
+        { "w": "screenshot", "weight": 3 },
+        { "w": "screen capture", "weight": 3 },
+        { "w": "screen recording", "weight": 3 },
+        { "w": "desktop control", "weight": 3 },
+        { "w": "window management", "weight": 3 },
+        { "w": "gui automation", "weight": 3 },
+        { "w": "computer use", "weight": 3 },
+        { "w": "mouse", "weight": 2 },
+        { "w": "keyboard", "weight": 2 },
+        { "w": "截图", "weight": 3 },
+        { "w": "屏幕", "weight": 2 }
+      ]
+    },
+    {
+      "id": "terminal-shell",
+      "name": "终端与系统命令",
+      "family": "系统与设备",
+      "keywords": [
+        { "w": "terminal", "weight": 2 },
+        { "w": "shell", "weight": 2 },
+        { "w": "bash", "weight": 3 },
+        { "w": "zsh", "weight": 3 },
+        { "w": "powershell", "weight": 3 },
+        { "w": "command execution", "weight": 3 },
+        { "w": "ssh", "weight": 2 },
+        { "w": "process", "weight": 1 },
+        { "w": "system information", "weight": 2 },
+        { "w": "cron", "weight": 2 },
+        { "w": "终端", "weight": 3 }
+      ]
+    },
+    {
+      "id": "iot-hardware",
+      "name": "IoT 与硬件",
+      "family": "系统与设备",
+      "keywords": [
+        { "w": "home assistant", "weight": 3 },
+        { "w": "iot", "weight": 3 },
+        { "w": "mqtt", "weight": 3 },
+        { "w": "zigbee", "weight": 3 },
+        { "w": "arduino", "weight": 3 },
+        { "w": "raspberry pi", "weight": 3 },
+        { "w": "serial port", "weight": 3 },
+        { "w": "sensor", "weight": 2 },
+        { "w": "robot", "weight": 2 },
+        { "w": "smart home", "weight": 3 },
+        { "w": "硬件", "weight": 2 }
+      ]
+    },
+    {
+      "id": "blockchain-web3",
+      "name": "区块链与 Web3",
+      "family": "系统与设备",
+      "keywords": [
+        { "w": "solana", "weight": 3 },
+        { "w": "ethereum", "weight": 3 },
+        { "w": "bitcoin", "weight": 3 },
+        { "w": "web3", "weight": 3 },
+        { "w": "blockchain", "weight": 3 },
+        { "w": "nft", "weight": 3 },
+        { "w": "wallet", "weight": 2 },
+        { "w": "defi", "weight": 3 },
+        { "w": "smart contract", "weight": 3 },
+        { "w": "区块链", "weight": 3 }
+      ]
+    },
+    {
+      "id": "ai-ml",
+      "name": "AI 与模型服务",
+      "family": "AI 与知识",
+      "keywords": [
+        { "w": "openai", "weight": 3 },
+        { "w": "anthropic", "weight": 3 },
+        { "w": "claude", "weight": 1 },
+        { "w": "llm", "weight": 2 },
+        { "w": "gpt", "weight": 2 },
+        { "w": "huggingface", "weight": 3 },
+        { "w": "replicate", "weight": 3 },
+        { "w": "ollama", "weight": 3 },
+        { "w": "embeddings", "weight": 2 },
+        { "w": "rag", "weight": 3 },
+        { "w": "prompt", "weight": 2 },
+        { "w": "fine tune", "weight": 3 },
+        { "w": "model inference", "weight": 3 }
+      ]
+    },
+    {
+      "id": "memory-knowledge",
+      "name": "记忆与知识图谱",
+      "family": "AI 与知识",
+      "keywords": [
+        { "w": "long term memory", "weight": 3 },
+        { "w": "knowledge graph", "weight": 3 },
+        { "w": "entity", "weight": 1 },
+        { "w": "fact", "weight": 1 },
+        { "w": "recall", "weight": 2 },
+        { "w": "记忆", "weight": 3 },
+        { "w": "知识图谱", "weight": 3 }
+      ]
+    },
+    {
+      "id": "research-academic",
+      "name": "学术与科研",
+      "family": "AI 与知识",
+      "keywords": [
+        { "w": "arxiv", "weight": 3 },
+        { "w": "pubmed", "weight": 3 },
+        { "w": "semantic scholar", "weight": 3 },
+        { "w": "citation", "weight": 2 },
+        { "w": "research paper", "weight": 3 },
+        { "w": "论文", "weight": 3 },
+        { "w": "学术", "weight": 3 }
+      ]
+    },
+    {
+      "id": "education",
+      "name": "教育",
+      "family": "AI 与知识",
+      "keywords": [
+        { "w": "course", "weight": 2 },
+        { "w": "learning", "weight": 1 },
+        { "w": "quiz", "weight": 2 },
+        { "w": "tutor", "weight": 3 },
+        { "w": "exam", "weight": 2 },
+        { "w": "student", "weight": 2 },
+        { "w": "教育", "weight": 3 },
+        { "w": "课程", "weight": 2 }
+      ]
+    },
+    {
+      "id": "regulated-domain",
+      "name": "医疗法律政务",
+      "family": "AI 与知识",
+      "keywords": [
+        { "w": "medical", "weight": 3 },
+        { "w": "health", "weight": 1 },
+        { "w": "patient", "weight": 3 },
+        { "w": "clinical", "weight": 3 },
+        { "w": "legal", "weight": 3 },
+        { "w": "law", "weight": 1 },
+        { "w": "court", "weight": 2 },
+        { "w": "government", "weight": 2 },
+        { "w": "医疗", "weight": 3 },
+        { "w": "法律", "weight": 3 },
+        { "w": "政务", "weight": 3 }
+      ]
+    },
+    {
+      "id": "utility-general",
+      "name": "通用工具",
+      "family": "工具平台",
+      "keywords": [
+        { "w": "time", "weight": 1 },
+        { "w": "uuid", "weight": 3 },
+        { "w": "calculator", "weight": 3 },
+        { "w": "regex", "weight": 3 },
+        { "w": "encoding", "weight": 3 },
+        { "w": "base64", "weight": 3 },
+        { "w": "hash", "weight": 2 },
+        { "w": "random", "weight": 2 },
+        { "w": "convert", "weight": 2 },
+        { "w": "json", "weight": 1 },
+        { "w": "yaml", "weight": 2 }
+      ]
+    },
+    {
+      "id": "mcp-platform",
+      "name": "MCP 平台与聚合",
+      "family": "工具平台",
+      "keywords": [
+        { "w": "gateway", "weight": 3 },
+        { "w": "aggregator", "weight": 3 },
+        { "w": "proxy", "weight": 2 },
+        { "w": "registry", "weight": 2 },
+        { "w": "awesome", "weight": 3 },
+        { "w": "toolbox", "weight": 2 },
+        { "w": "marketplace", "weight": 3 },
+        { "w": "server manager", "weight": 3 },
+        { "w": "meta mcp", "weight": 3 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+name: refresh
+
+# 触发方式：
+#   - 手动触发（workflow_dispatch），可勾选 skip_fetch 只重跑 clean+tag
+#   - 定时：每 6 小时一次
+#
+# 费用说明：公有仓库的 GitHub 托管 runner 免费不限量，但工作流跑得太频会触发滥用限制，
+# 因此这里默认“手动 + 每 6 小时一次”，不做更密的轮询。
+on:
+  workflow_dispatch:
+    inputs:
+      skip_fetch:
+        description: "跳过 fetch，仅重跑 clean+tag（需要仓库里已存在 data/servers.raw.jsonl）"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "0 */6 * * *"
+
+# 防重入：同一时刻只跑一个 refresh，前一个不取消，后一个排队等待
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Fetch raw snapshot
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.skip_fetch != true }}
+        run: node tools/fetch.js
+
+      - name: Clean (dedupe + normalize)
+        run: node tools/clean.js
+
+      - name: Tag (classify + rank)
+        run: node tools/tag.js
+
+      - name: Row counts
+        run: |
+          echo "== line counts =="
+          for f in data/servers.raw.jsonl data/clean/servers.clean.jsonl data/clean/servers.tagged.jsonl; do
+            if [ -f "$f" ]; then echo "$(wc -l < "$f")  $f"; else echo "(missing)  $f"; fi
+          done
+          echo "== artifact sizes =="
+          ls -lh dist/mcp-domains.json data/clean/domains.stats.json data/clean/stats.json 2>/dev/null || true
+
+      - name: Commit small artifacts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add dist/mcp-domains.json data/clean/domains.stats.json data/clean/stats.json
+          if git diff --cached --quiet; then
+            echo "no changes to commit"
+          else
+            git commit -m "chore: refresh MCP registry data [skip ci]"
+            git push
+          fi

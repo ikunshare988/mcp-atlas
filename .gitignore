@@ -1,0 +1,9 @@
+# 忽略依赖（本仓库实际零依赖，纯 Node 内置模块）
+node_modules/
+
+# 大文件：原始快照与清洗后的 jsonl 不入库（几十到几百 MB）
+data/servers.raw.jsonl
+data/clean/*.jsonl
+
+# 系统噪音
+.DS_Store
