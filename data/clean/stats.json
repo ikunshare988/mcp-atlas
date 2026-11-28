@@ -1,86 +1,86 @@
 {
-  "generatedAt": "2026-11-28T06:45:32.653Z",
+  "generatedAt": "2026-11-28T19:41:32.711Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 298809,
-  "uniqueServers": 76464,
-  "activeServers": 75316,
+  "rawRows": 300106,
+  "uniqueServers": 76857,
+  "activeServers": 75704,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 222345
+    "superseded": 223249
   },
   "fields": {
-    "withDescription": 76464,
-    "withTitleBesidesName": 56902,
-    "withRepository": 48221,
-    "withWebsite": 50697,
-    "withIcon": 15856,
-    "requiresSecrets": 18608
+    "withDescription": 76857,
+    "withTitleBesidesName": 57272,
+    "withRepository": 48418,
+    "withWebsite": 51036,
+    "withIcon": 16011,
+    "requiresSecrets": 18704
   },
   "byStatus": [
     [
       "active",
-      75316
+      75704
     ],
     [
       "deprecated",
-      1148
+      1153
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      47548
+      47847
     ],
     [
       "npm",
-      19943
+      19990
     ],
     [
       "pypi",
-      5372
+      5396
     ],
     [
       "mcpb",
-      1983
+      1997
     ],
     [
       "oci",
-      1272
+      1278
     ],
     [
       "cargo",
-      175
+      176
     ],
     [
       "nuget",
-      171
+      173
     ]
   ],
   "byTransport": [
     [
       "streamable-http",
-      46079
+      46375
     ],
     [
       "stdio",
-      28490
+      28584
     ],
     [
       "sse",
-      1167
+      1169
     ],
     [
       "(none)",
-      728
+      729
     ]
   ],
   "shape": {
-    "remoteOnly": 46820,
-    "packageOnly": 23806,
-    "both": 5110,
-    "neither": 728
+    "remoteOnly": 47118,
+    "packageOnly": 23879,
+    "both": 5131,
+    "neither": 729
   },
   "topVendors": [
     [
@@ -109,7 +109,7 @@
     ],
     [
       "cotlet",
-      462
+      483
     ],
     [
       "github.theluckystrike",
@@ -129,7 +129,7 @@
     ],
     [
       "mambabuilt",
-      173
+      178
     ],
     [
       "github.cyanheads",
@@ -177,7 +177,7 @@
     ],
     [
       "github.Nero-Engine",
-      104
+      106
     ],
     [
       "github.Br0ski777",
@@ -231,7 +231,7 @@
     ],
     [
       "dev.cotlet",
-      462
+      483
     ],
     [
       "io.github.theluckystrike",
@@ -251,7 +251,7 @@
     ],
     [
       "com.mambabuilt",
-      173
+      178
     ],
     [
       "io.github.cyanheads",
