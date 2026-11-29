@@ -1,57 +1,57 @@
 {
-  "generatedAt": "2026-11-29T06:05:51.533Z",
+  "generatedAt": "2026-11-29T20:03:32.420Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 301128,
-  "uniqueServers": 77174,
-  "activeServers": 76018,
+  "rawRows": 302835,
+  "uniqueServers": 77654,
+  "activeServers": 76494,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 223954
+    "superseded": 225181
   },
   "fields": {
-    "withDescription": 77174,
-    "withTitleBesidesName": 57560,
-    "withRepository": 48585,
-    "withWebsite": 51331,
-    "withIcon": 16097,
-    "requiresSecrets": 18765
+    "withDescription": 77654,
+    "withTitleBesidesName": 58008,
+    "withRepository": 48829,
+    "withWebsite": 51756,
+    "withIcon": 16302,
+    "requiresSecrets": 18861
   },
   "byStatus": [
     [
       "active",
-      76018
+      76494
     ],
     [
       "deprecated",
-      1156
+      1160
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      48060
+      48435
     ],
     [
       "npm",
-      20074
+      20118
     ],
     [
       "pypi",
-      5402
+      5431
     ],
     [
       "mcpb",
-      2005
+      2021
     ],
     [
       "oci",
-      1283
+      1296
     ],
     [
       "cargo",
-      177
+      180
     ],
     [
       "nuget",
@@ -61,11 +61,11 @@
   "byTransport": [
     [
       "streamable-http",
-      46588
+      46962
     ],
     [
       "stdio",
-      28686
+      28789
     ],
     [
       "sse",
@@ -73,14 +73,14 @@
     ],
     [
       "(none)",
-      732
+      735
     ]
   ],
   "shape": {
-    "remoteOnly": 47328,
-    "packageOnly": 23976,
-    "both": 5138,
-    "neither": 732
+    "remoteOnly": 47700,
+    "packageOnly": 24066,
+    "both": 5153,
+    "neither": 735
   },
   "topVendors": [
     [
@@ -97,7 +97,7 @@
     ],
     [
       "usefulapi",
-      1506
+      1547
     ],
     [
       "github.mcp-dir",
@@ -129,7 +129,7 @@
     ],
     [
       "mambabuilt",
-      178
+      180
     ],
     [
       "github.cyanheads",
@@ -219,7 +219,7 @@
     ],
     [
       "io.usefulapi",
-      1506
+      1547
     ],
     [
       "io.github.mcp-dir",
@@ -251,7 +251,7 @@
     ],
     [
       "com.mambabuilt",
-      178
+      180
     ],
     [
       "io.github.cyanheads",
