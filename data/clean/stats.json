@@ -1,57 +1,57 @@
 {
-  "generatedAt": "2026-11-28T19:41:32.711Z",
+  "generatedAt": "2026-11-29T06:05:51.533Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 300106,
-  "uniqueServers": 76857,
-  "activeServers": 75704,
+  "rawRows": 301128,
+  "uniqueServers": 77174,
+  "activeServers": 76018,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 223249
+    "superseded": 223954
   },
   "fields": {
-    "withDescription": 76857,
-    "withTitleBesidesName": 57272,
-    "withRepository": 48418,
-    "withWebsite": 51036,
-    "withIcon": 16011,
-    "requiresSecrets": 18704
+    "withDescription": 77174,
+    "withTitleBesidesName": 57560,
+    "withRepository": 48585,
+    "withWebsite": 51331,
+    "withIcon": 16097,
+    "requiresSecrets": 18765
   },
   "byStatus": [
     [
       "active",
-      75704
+      76018
     ],
     [
       "deprecated",
-      1153
+      1156
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      47847
+      48060
     ],
     [
       "npm",
-      19990
+      20074
     ],
     [
       "pypi",
-      5396
+      5402
     ],
     [
       "mcpb",
-      1997
+      2005
     ],
     [
       "oci",
-      1278
+      1283
     ],
     [
       "cargo",
-      176
+      177
     ],
     [
       "nuget",
@@ -61,26 +61,26 @@
   "byTransport": [
     [
       "streamable-http",
-      46375
+      46588
     ],
     [
       "stdio",
-      28584
+      28686
     ],
     [
       "sse",
-      1169
+      1168
     ],
     [
       "(none)",
-      729
+      732
     ]
   ],
   "shape": {
-    "remoteOnly": 47118,
-    "packageOnly": 23879,
-    "both": 5131,
-    "neither": 729
+    "remoteOnly": 47328,
+    "packageOnly": 23976,
+    "both": 5138,
+    "neither": 732
   },
   "topVendors": [
     [
@@ -109,7 +109,7 @@
     ],
     [
       "cotlet",
-      483
+      493
     ],
     [
       "github.theluckystrike",
@@ -168,6 +168,10 @@
       125
     ],
     [
+      "github.Nero-Engine",
+      108
+    ],
+    [
       "github.Servosity",
       108
     ],
@@ -176,16 +180,12 @@
       107
     ],
     [
-      "github.Nero-Engine",
-      106
-    ],
-    [
       "github.Br0ski777",
       101
     ],
     [
       "github.GeminiGeorge22",
-      100
+      101
     ],
     [
       "github.sepehr071",
@@ -231,7 +231,7 @@
     ],
     [
       "dev.cotlet",
-      483
+      493
     ],
     [
       "io.github.theluckystrike",
