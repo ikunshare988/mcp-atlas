@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-11-29T20:03:32.420Z",
+  "generatedAt": "2026-11-30T06:47:48.436Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 302835,
-  "uniqueServers": 77654,
-  "activeServers": 76494,
+  "rawRows": 304094,
+  "uniqueServers": 78047,
+  "activeServers": 76876,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 225181
+    "superseded": 226047
   },
   "fields": {
-    "withDescription": 77654,
-    "withTitleBesidesName": 58008,
-    "withRepository": 48829,
-    "withWebsite": 51756,
-    "withIcon": 16302,
-    "requiresSecrets": 18861
+    "withDescription": 78047,
+    "withTitleBesidesName": 58377,
+    "withRepository": 49043,
+    "withWebsite": 52077,
+    "withIcon": 16484,
+    "requiresSecrets": 18936
   },
   "byStatus": [
     [
       "active",
-      76494
+      76876
     ],
     [
       "deprecated",
-      1160
+      1171
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      48435
+      48769
     ],
     [
       "npm",
-      20118
+      20156
     ],
     [
       "pypi",
-      5431
+      5445
     ],
     [
       "mcpb",
-      2021
+      2025
     ],
     [
       "oci",
-      1296
+      1299
     ],
     [
       "cargo",
@@ -61,15 +61,15 @@
   "byTransport": [
     [
       "streamable-http",
-      46962
+      47297
     ],
     [
       "stdio",
-      28789
+      28848
     ],
     [
       "sse",
-      1168
+      1167
     ],
     [
       "(none)",
@@ -77,9 +77,9 @@
     ]
   ],
   "shape": {
-    "remoteOnly": 47700,
-    "packageOnly": 24066,
-    "both": 5153,
+    "remoteOnly": 48034,
+    "packageOnly": 24111,
+    "both": 5167,
     "neither": 735
   },
   "topVendors": [
@@ -97,7 +97,7 @@
     ],
     [
       "usefulapi",
-      1547
+      1592
     ],
     [
       "github.mcp-dir",
@@ -153,7 +153,7 @@
     ],
     [
       "a2awire",
-      136
+      138
     ],
     [
       "textforagents",
@@ -168,16 +168,16 @@
       125
     ],
     [
+      "eliteaiempire",
+      118
+    ],
+    [
       "github.Nero-Engine",
       108
     ],
     [
       "github.Servosity",
       108
-    ],
-    [
-      "eliteaiempire",
-      107
     ],
     [
       "github.Br0ski777",
@@ -219,7 +219,7 @@
     ],
     [
       "io.usefulapi",
-      1547
+      1592
     ],
     [
       "io.github.mcp-dir",
@@ -275,7 +275,7 @@
     ],
     [
       "com.a2awire",
-      136
+      138
     ],
     [
       "com.textforagents",
