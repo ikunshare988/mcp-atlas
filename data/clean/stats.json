@@ -1,86 +1,86 @@
 {
-  "generatedAt": "2026-11-30T06:47:48.436Z",
+  "generatedAt": "2026-12-01T01:22:34.656Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 304094,
-  "uniqueServers": 78047,
-  "activeServers": 76876,
+  "rawRows": 307015,
+  "uniqueServers": 78946,
+  "activeServers": 77769,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 226047
+    "superseded": 228069
   },
   "fields": {
-    "withDescription": 78047,
-    "withTitleBesidesName": 58377,
-    "withRepository": 49043,
-    "withWebsite": 52077,
-    "withIcon": 16484,
-    "requiresSecrets": 18936
+    "withDescription": 78946,
+    "withTitleBesidesName": 59187,
+    "withRepository": 49484,
+    "withWebsite": 52896,
+    "withIcon": 16845,
+    "requiresSecrets": 19147
   },
   "byStatus": [
     [
       "active",
-      76876
+      77769
     ],
     [
       "deprecated",
-      1171
+      1177
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      48769
+      49535
     ],
     [
       "npm",
-      20156
+      20238
     ],
     [
       "pypi",
-      5445
+      5472
     ],
     [
       "mcpb",
-      2025
+      2038
     ],
     [
       "oci",
-      1299
+      1307
     ],
     [
       "cargo",
-      180
+      182
     ],
     [
       "nuget",
-      173
+      174
     ]
   ],
   "byTransport": [
     [
       "streamable-http",
-      47297
+      48060
     ],
     [
       "stdio",
-      28848
+      28979
     ],
     [
       "sse",
-      1167
+      1170
     ],
     [
       "(none)",
-      735
+      737
     ]
   ],
   "shape": {
-    "remoteOnly": 48034,
-    "packageOnly": 24111,
-    "both": 5167,
-    "neither": 735
+    "remoteOnly": 48798,
+    "packageOnly": 24215,
+    "both": 5196,
+    "neither": 737
   },
   "topVendors": [
     [
@@ -97,7 +97,7 @@
     ],
     [
       "usefulapi",
-      1592
+      1672
     ],
     [
       "github.mcp-dir",
@@ -128,12 +128,16 @@
       213
     ],
     [
+      "a2awire",
+      204
+    ],
+    [
       "mambabuilt",
-      180
+      188
     ],
     [
       "github.cyanheads",
-      160
+      165
     ],
     [
       "github.jmshinhwa",
@@ -152,10 +156,6 @@
       143
     ],
     [
-      "a2awire",
-      138
-    ],
-    [
       "textforagents",
       135
     ],
@@ -169,11 +169,11 @@
     ],
     [
       "eliteaiempire",
-      118
+      121
     ],
     [
       "github.Nero-Engine",
-      108
+      114
     ],
     [
       "github.Servosity",
@@ -219,7 +219,7 @@
     ],
     [
       "io.usefulapi",
-      1592
+      1672
     ],
     [
       "io.github.mcp-dir",
@@ -250,12 +250,16 @@
       213
     ],
     [
+      "com.a2awire",
+      204
+    ],
+    [
       "com.mambabuilt",
-      180
+      188
     ],
     [
       "io.github.cyanheads",
-      160
+      165
     ],
     [
       "io.github.jmshinhwa",
@@ -272,10 +276,6 @@
     [
       "io.github.CYAN-ECLIPSE-TECHNOLOGIES-LLC",
       143
-    ],
-    [
-      "com.a2awire",
-      138
     ],
     [
       "com.textforagents",
