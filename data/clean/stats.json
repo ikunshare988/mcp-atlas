@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-01T01:22:34.656Z",
+  "generatedAt": "2026-12-02T01:32:36.354Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 307015,
-  "uniqueServers": 78946,
-  "activeServers": 77769,
+  "rawRows": 310040,
+  "uniqueServers": 79816,
+  "activeServers": 78620,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 228069
+    "superseded": 230224
   },
   "fields": {
-    "withDescription": 78946,
-    "withTitleBesidesName": 59187,
-    "withRepository": 49484,
-    "withWebsite": 52896,
-    "withIcon": 16845,
-    "requiresSecrets": 19147
+    "withDescription": 79816,
+    "withTitleBesidesName": 60013,
+    "withRepository": 49929,
+    "withWebsite": 53654,
+    "withIcon": 17231,
+    "requiresSecrets": 19335
   },
   "byStatus": [
     [
       "active",
-      77769
+      78620
     ],
     [
       "deprecated",
-      1177
+      1196
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      49535
+      50226
     ],
     [
       "npm",
-      20238
+      20342
     ],
     [
       "pypi",
-      5472
+      5507
     ],
     [
       "mcpb",
-      2038
+      2065
     ],
     [
       "oci",
-      1307
+      1315
     ],
     [
       "cargo",
-      182
+      185
     ],
     [
       "nuget",
-      174
+      176
     ]
   ],
   "byTransport": [
     [
       "streamable-http",
-      48060
+      48744
     ],
     [
       "stdio",
-      28979
+      29155
     ],
     [
       "sse",
@@ -73,14 +73,14 @@
     ],
     [
       "(none)",
-      737
+      747
     ]
   ],
   "shape": {
-    "remoteOnly": 48798,
-    "packageOnly": 24215,
-    "both": 5196,
-    "neither": 737
+    "remoteOnly": 49479,
+    "packageOnly": 24342,
+    "both": 5248,
+    "neither": 747
   },
   "topVendors": [
     [
@@ -97,7 +97,7 @@
     ],
     [
       "usefulapi",
-      1672
+      1736
     ],
     [
       "github.mcp-dir",
@@ -113,7 +113,7 @@
     ],
     [
       "github.theluckystrike",
-      433
+      435
     ],
     [
       "github.Evozim",
@@ -133,11 +133,11 @@
     ],
     [
       "mambabuilt",
-      188
+      193
     ],
     [
       "github.cyanheads",
-      165
+      166
     ],
     [
       "github.jmshinhwa",
@@ -180,11 +180,11 @@
       108
     ],
     [
-      "github.Br0ski777",
-      101
+      "github.GeminiGeorge22",
+      102
     ],
     [
-      "github.GeminiGeorge22",
+      "github.Br0ski777",
       101
     ],
     [
@@ -219,7 +219,7 @@
     ],
     [
       "io.usefulapi",
-      1672
+      1736
     ],
     [
       "io.github.mcp-dir",
@@ -235,7 +235,7 @@
     ],
     [
       "io.github.theluckystrike",
-      433
+      435
     ],
     [
       "io.github.Evozim",
@@ -255,11 +255,11 @@
     ],
     [
       "com.mambabuilt",
-      188
+      193
     ],
     [
       "io.github.cyanheads",
-      165
+      166
     ],
     [
       "io.github.jmshinhwa",
