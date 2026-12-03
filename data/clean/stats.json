@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-02T01:32:36.354Z",
+  "generatedAt": "2026-12-03T06:30:58.483Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 310040,
-  "uniqueServers": 79816,
-  "activeServers": 78620,
+  "rawRows": 313596,
+  "uniqueServers": 80863,
+  "activeServers": 79657,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 230224
+    "superseded": 232733
   },
   "fields": {
-    "withDescription": 79816,
-    "withTitleBesidesName": 60013,
-    "withRepository": 49929,
-    "withWebsite": 53654,
-    "withIcon": 17231,
-    "requiresSecrets": 19335
+    "withDescription": 80863,
+    "withTitleBesidesName": 60977,
+    "withRepository": 50531,
+    "withWebsite": 54589,
+    "withIcon": 17614,
+    "requiresSecrets": 19626
   },
   "byStatus": [
     [
       "active",
-      78620
+      79657
     ],
     [
       "deprecated",
-      1196
+      1206
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      50226
+      50995
     ],
     [
       "npm",
-      20342
+      20541
     ],
     [
       "pypi",
-      5507
+      5541
     ],
     [
       "mcpb",
-      2065
+      2091
     ],
     [
       "oci",
-      1315
+      1328
     ],
     [
       "cargo",
-      185
+      190
     ],
     [
       "nuget",
-      176
+      177
     ]
   ],
   "byTransport": [
     [
       "streamable-http",
-      48744
+      49514
     ],
     [
       "stdio",
-      29155
+      29429
     ],
     [
       "sse",
@@ -73,14 +73,14 @@
     ],
     [
       "(none)",
-      747
+      750
     ]
   ],
   "shape": {
-    "remoteOnly": 49479,
-    "packageOnly": 24342,
-    "both": 5248,
-    "neither": 747
+    "remoteOnly": 50245,
+    "packageOnly": 24494,
+    "both": 5374,
+    "neither": 750
   },
   "topVendors": [
     [
@@ -93,11 +93,11 @@
     ],
     [
       "github.pipeworx-io",
-      1936
+      2036
     ],
     [
       "usefulapi",
-      1736
+      1797
     ],
     [
       "github.mcp-dir",
@@ -113,7 +113,7 @@
     ],
     [
       "github.theluckystrike",
-      435
+      464
     ],
     [
       "github.Evozim",
@@ -129,15 +129,15 @@
     ],
     [
       "a2awire",
-      204
+      210
     ],
     [
       "mambabuilt",
-      193
+      198
     ],
     [
       "github.cyanheads",
-      166
+      177
     ],
     [
       "github.jmshinhwa",
@@ -173,7 +173,7 @@
     ],
     [
       "github.Nero-Engine",
-      114
+      115
     ],
     [
       "github.Servosity",
@@ -201,7 +201,7 @@
     ],
     [
       "github.WYRE-AI",
-      90
+      91
     ]
   ],
   "topRegistryBaseNamespaces": [
@@ -215,11 +215,11 @@
     ],
     [
       "io.github.pipeworx-io",
-      1936
+      2036
     ],
     [
       "io.usefulapi",
-      1736
+      1797
     ],
     [
       "io.github.mcp-dir",
@@ -235,7 +235,7 @@
     ],
     [
       "io.github.theluckystrike",
-      435
+      464
     ],
     [
       "io.github.Evozim",
@@ -251,15 +251,15 @@
     ],
     [
       "com.a2awire",
-      204
+      210
     ],
     [
       "com.mambabuilt",
-      193
+      198
     ],
     [
       "io.github.cyanheads",
-      166
+      177
     ],
     [
       "io.github.jmshinhwa",
