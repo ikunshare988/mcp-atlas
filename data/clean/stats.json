@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-04T07:38:08.475Z",
+  "generatedAt": "2026-12-04T20:28:48.172Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 318802,
-  "uniqueServers": 81959,
-  "activeServers": 80733,
+  "rawRows": 322469,
+  "uniqueServers": 82592,
+  "activeServers": 81361,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 236843
+    "superseded": 239877
   },
   "fields": {
-    "withDescription": 81959,
-    "withTitleBesidesName": 62027,
-    "withRepository": 51103,
-    "withWebsite": 55632,
-    "withIcon": 18063,
-    "requiresSecrets": 19928
+    "withDescription": 82592,
+    "withTitleBesidesName": 62624,
+    "withRepository": 51440,
+    "withWebsite": 56220,
+    "withIcon": 18264,
+    "requiresSecrets": 20051
   },
   "byStatus": [
     [
       "active",
-      80733
+      81361
     ],
     [
       "deprecated",
-      1226
+      1231
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      51824
+      52347
     ],
     [
       "npm",
-      20737
+      20793
     ],
     [
       "pypi",
-      5574
+      5601
     ],
     [
       "mcpb",
-      2113
+      2134
     ],
     [
       "oci",
-      1340
+      1344
     ],
     [
       "cargo",
@@ -55,17 +55,17 @@
     ],
     [
       "nuget",
-      177
+      179
     ]
   ],
   "byTransport": [
     [
       "streamable-http",
-      50345
+      50867
     ],
     [
       "stdio",
-      29692
+      29800
     ],
     [
       "sse",
@@ -73,14 +73,14 @@
     ],
     [
       "(none)",
-      750
+      753
     ]
   ],
   "shape": {
-    "remoteOnly": 51074,
-    "packageOnly": 24618,
-    "both": 5517,
-    "neither": 750
+    "remoteOnly": 51594,
+    "packageOnly": 24704,
+    "both": 5541,
+    "neither": 753
   },
   "topVendors": [
     [
@@ -93,7 +93,7 @@
     ],
     [
       "github.pipeworx-io",
-      2136
+      2144
     ],
     [
       "usefulapi",
@@ -109,7 +109,7 @@
     ],
     [
       "github.theluckystrike",
-      524
+      599
     ],
     [
       "cotlet",
@@ -173,7 +173,7 @@
     ],
     [
       "github.Nero-Engine",
-      116
+      119
     ],
     [
       "github.Servosity",
@@ -215,7 +215,7 @@
     ],
     [
       "io.github.pipeworx-io",
-      2136
+      2144
     ],
     [
       "io.usefulapi",
@@ -231,7 +231,7 @@
     ],
     [
       "io.github.theluckystrike",
-      524
+      599
     ],
     [
       "dev.cotlet",
