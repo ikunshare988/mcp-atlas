@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-05T20:02:01.158Z",
+  "generatedAt": "2026-12-06T06:17:42.302Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 325125,
-  "uniqueServers": 83432,
-  "activeServers": 82193,
+  "rawRows": 326380,
+  "uniqueServers": 83893,
+  "activeServers": 82647,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 241693
+    "superseded": 242487
   },
   "fields": {
-    "withDescription": 83432,
-    "withTitleBesidesName": 63344,
-    "withRepository": 51860,
-    "withWebsite": 56905,
-    "withIcon": 18576,
-    "requiresSecrets": 20196
+    "withDescription": 83893,
+    "withTitleBesidesName": 63727,
+    "withRepository": 52187,
+    "withWebsite": 57317,
+    "withIcon": 18690,
+    "requiresSecrets": 20266
   },
   "byStatus": [
     [
       "active",
-      82193
+      82647
     ],
     [
       "deprecated",
-      1239
+      1246
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      52923
+      53299
     ],
     [
       "npm",
-      20958
+      21009
     ],
     [
       "pypi",
-      5644
+      5663
     ],
     [
       "mcpb",
-      2184
+      2197
     ],
     [
       "oci",
-      1349
+      1351
     ],
     [
       "cargo",
@@ -61,15 +61,15 @@
   "byTransport": [
     [
       "streamable-http",
-      51439
+      51817
     ],
     [
       "stdio",
-      30064
+      30148
     ],
     [
       "sse",
-      1175
+      1174
     ],
     [
       "(none)",
@@ -77,9 +77,9 @@
     ]
   ],
   "shape": {
-    "remoteOnly": 52169,
-    "packageOnly": 24919,
-    "both": 5590,
+    "remoteOnly": 52545,
+    "packageOnly": 24993,
+    "both": 5601,
     "neither": 754
   },
   "topVendors": [
@@ -104,12 +104,12 @@
       1120
     ],
     [
-      "github.CloudCorpRecords",
-      607
+      "github.theluckystrike",
+      724
     ],
     [
-      "github.theluckystrike",
-      599
+      "github.CloudCorpRecords",
+      617
     ],
     [
       "cotlet",
@@ -226,12 +226,12 @@
       1120
     ],
     [
-      "io.github.CloudCorpRecords",
-      607
+      "io.github.theluckystrike",
+      724
     ],
     [
-      "io.github.theluckystrike",
-      599
+      "io.github.CloudCorpRecords",
+      617
     ],
     [
       "dev.cotlet",
