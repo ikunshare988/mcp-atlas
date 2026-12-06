@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-06T06:17:42.302Z",
+  "generatedAt": "2026-12-06T20:00:45.867Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 326380,
-  "uniqueServers": 83893,
-  "activeServers": 82647,
+  "rawRows": 327432,
+  "uniqueServers": 84310,
+  "activeServers": 83063,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 242487
+    "superseded": 243122
   },
   "fields": {
-    "withDescription": 83893,
-    "withTitleBesidesName": 63727,
-    "withRepository": 52187,
-    "withWebsite": 57317,
-    "withIcon": 18690,
-    "requiresSecrets": 20266
+    "withDescription": 84310,
+    "withTitleBesidesName": 64247,
+    "withRepository": 52419,
+    "withWebsite": 57899,
+    "withIcon": 18884,
+    "requiresSecrets": 20336
   },
   "byStatus": [
     [
       "active",
-      82647
+      83063
     ],
     [
       "deprecated",
-      1246
+      1247
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      53299
+      53600
     ],
     [
       "npm",
-      21009
+      21092
     ],
     [
       "pypi",
-      5663
+      5677
     ],
     [
       "mcpb",
-      2197
+      2206
     ],
     [
       "oci",
-      1351
+      1358
     ],
     [
       "cargo",
-      194
+      196
     ],
     [
       "nuget",
-      180
+      181
     ]
   ],
   "byTransport": [
     [
       "streamable-http",
-      51817
+      52351
     ],
     [
       "stdio",
-      30148
+      30261
     ],
     [
       "sse",
@@ -73,14 +73,14 @@
     ],
     [
       "(none)",
-      754
+      524
     ]
   ],
   "shape": {
-    "remoteOnly": 52545,
-    "packageOnly": 24993,
-    "both": 5601,
-    "neither": 754
+    "remoteOnly": 53076,
+    "packageOnly": 25092,
+    "both": 5618,
+    "neither": 524
   },
   "topVendors": [
     [
@@ -97,7 +97,7 @@
     ],
     [
       "usefulapi",
-      1896
+      1902
     ],
     [
       "github.mcp-dir",
@@ -105,15 +105,15 @@
     ],
     [
       "github.theluckystrike",
-      724
+      873
     ],
     [
       "github.CloudCorpRecords",
-      617
+      651
     ],
     [
       "cotlet",
-      492
+      491
     ],
     [
       "github.Evozim",
@@ -219,7 +219,7 @@
     ],
     [
       "io.usefulapi",
-      1896
+      1902
     ],
     [
       "io.github.mcp-dir",
@@ -227,15 +227,15 @@
     ],
     [
       "io.github.theluckystrike",
-      724
+      873
     ],
     [
       "io.github.CloudCorpRecords",
-      617
+      651
     ],
     [
       "dev.cotlet",
-      492
+      491
     ],
     [
       "io.github.Evozim",
