@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-06T20:00:45.867Z",
+  "generatedAt": "2026-12-07T06:47:01.347Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 327432,
-  "uniqueServers": 84310,
-  "activeServers": 83063,
+  "rawRows": 328620,
+  "uniqueServers": 84707,
+  "activeServers": 83454,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 243122
+    "superseded": 243913
   },
   "fields": {
-    "withDescription": 84310,
-    "withTitleBesidesName": 64247,
-    "withRepository": 52419,
-    "withWebsite": 57899,
-    "withIcon": 18884,
-    "requiresSecrets": 20336
+    "withDescription": 84707,
+    "withTitleBesidesName": 64572,
+    "withRepository": 52642,
+    "withWebsite": 58221,
+    "withIcon": 18997,
+    "requiresSecrets": 20438
   },
   "byStatus": [
     [
       "active",
-      83063
+      83454
     ],
     [
       "deprecated",
-      1247
+      1253
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      53600
+      53885
     ],
     [
       "npm",
-      21092
+      21164
     ],
     [
       "pypi",
-      5677
+      5698
     ],
     [
       "mcpb",
-      2206
+      2221
     ],
     [
       "oci",
-      1358
+      1361
     ],
     [
       "cargo",
@@ -55,32 +55,32 @@
     ],
     [
       "nuget",
-      181
+      182
     ]
   ],
   "byTransport": [
     [
       "streamable-http",
-      52351
+      52630
     ],
     [
       "stdio",
-      30261
+      30373
     ],
     [
       "sse",
-      1174
+      1177
     ],
     [
       "(none)",
-      524
+      527
     ]
   ],
   "shape": {
-    "remoteOnly": 53076,
-    "packageOnly": 25092,
-    "both": 5618,
-    "neither": 524
+    "remoteOnly": 53358,
+    "packageOnly": 25195,
+    "both": 5627,
+    "neither": 527
   },
   "topVendors": [
     [
@@ -109,7 +109,7 @@
     ],
     [
       "github.CloudCorpRecords",
-      651
+      688
     ],
     [
       "cotlet",
@@ -231,7 +231,7 @@
     ],
     [
       "io.github.CloudCorpRecords",
-      651
+      688
     ],
     [
       "dev.cotlet",
