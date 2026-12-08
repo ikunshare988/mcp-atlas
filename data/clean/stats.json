@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-07T06:47:01.347Z",
+  "generatedAt": "2026-12-08T01:32:10.423Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 328620,
-  "uniqueServers": 84707,
-  "activeServers": 83454,
+  "rawRows": 331159,
+  "uniqueServers": 85499,
+  "activeServers": 84233,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 243913
+    "superseded": 245660
   },
   "fields": {
-    "withDescription": 84707,
-    "withTitleBesidesName": 64572,
-    "withRepository": 52642,
-    "withWebsite": 58221,
-    "withIcon": 18997,
-    "requiresSecrets": 20438
+    "withDescription": 85499,
+    "withTitleBesidesName": 65274,
+    "withRepository": 53060,
+    "withWebsite": 58899,
+    "withIcon": 19281,
+    "requiresSecrets": 20625
   },
   "byStatus": [
     [
       "active",
-      83454
+      84233
     ],
     [
       "deprecated",
-      1253
+      1266
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      53885
+      54475
     ],
     [
       "npm",
-      21164
+      21298
     ],
     [
       "pypi",
-      5698
+      5731
     ],
     [
       "mcpb",
-      2221
+      2235
     ],
     [
       "oci",
-      1361
+      1381
     ],
     [
       "cargo",
@@ -55,32 +55,32 @@
     ],
     [
       "nuget",
-      182
+      183
     ]
   ],
   "byTransport": [
     [
       "streamable-http",
-      52630
+      53224
     ],
     [
       "stdio",
-      30373
+      30568
     ],
     [
       "sse",
-      1177
+      1176
     ],
     [
       "(none)",
-      527
+      531
     ]
   ],
   "shape": {
-    "remoteOnly": 53358,
-    "packageOnly": 25195,
-    "both": 5627,
-    "neither": 527
+    "remoteOnly": 53944,
+    "packageOnly": 25346,
+    "both": 5678,
+    "neither": 531
   },
   "topVendors": [
     [
@@ -97,7 +97,7 @@
     ],
     [
       "usefulapi",
-      1902
+      1909
     ],
     [
       "github.mcp-dir",
@@ -109,7 +109,7 @@
     ],
     [
       "github.CloudCorpRecords",
-      688
+      739
     ],
     [
       "cotlet",
@@ -129,7 +129,7 @@
     ],
     [
       "a2awire",
-      210
+      211
     ],
     [
       "mambabuilt",
@@ -180,6 +180,10 @@
       108
     ],
     [
+      "apick",
+      104
+    ],
+    [
       "github.GeminiGeorge22",
       102
     ],
@@ -198,10 +202,6 @@
     [
       "github.donniertf-hub",
       95
-    ],
-    [
-      "github.WYRE-AI",
-      91
     ]
   ],
   "topRegistryBaseNamespaces": [
@@ -219,7 +219,7 @@
     ],
     [
       "io.usefulapi",
-      1902
+      1909
     ],
     [
       "io.github.mcp-dir",
@@ -231,7 +231,7 @@
     ],
     [
       "io.github.CloudCorpRecords",
-      688
+      739
     ],
     [
       "dev.cotlet",
@@ -251,7 +251,7 @@
     ],
     [
       "com.a2awire",
-      210
+      211
     ],
     [
       "com.mambabuilt",
