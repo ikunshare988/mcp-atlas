@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-09T03:26:09.967Z",
+  "generatedAt": "2026-12-09T20:11:47.458Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 334651,
-  "uniqueServers": 86581,
-  "activeServers": 85297,
+  "rawRows": 336865,
+  "uniqueServers": 87209,
+  "activeServers": 85917,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 248070
+    "superseded": 249656
   },
   "fields": {
-    "withDescription": 86581,
-    "withTitleBesidesName": 66215,
-    "withRepository": 53648,
-    "withWebsite": 59794,
-    "withIcon": 19596,
-    "requiresSecrets": 20838
+    "withDescription": 87209,
+    "withTitleBesidesName": 66790,
+    "withRepository": 53938,
+    "withWebsite": 60368,
+    "withIcon": 19876,
+    "requiresSecrets": 20945
   },
   "byStatus": [
     [
       "active",
-      85297
+      85917
     ],
     [
       "deprecated",
-      1284
+      1292
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      55183
+      55697
     ],
     [
       "npm",
-      21578
+      21653
     ],
     [
       "pypi",
-      5792
+      5813
     ],
     [
       "mcpb",
-      2256
+      2266
     ],
     [
       "oci",
-      1391
+      1395
     ],
     [
       "cargo",
-      198
+      201
     ],
     [
       "nuget",
-      183
+      184
     ]
   ],
   "byTransport": [
     [
       "streamable-http",
-      53933
+      54439
     ],
     [
       "stdio",
-      30937
+      31052
     ],
     [
       "sse",
@@ -73,14 +73,14 @@
     ],
     [
       "(none)",
-      532
+      539
     ]
   ],
   "shape": {
-    "remoteOnly": 54651,
-    "packageOnly": 25677,
-    "both": 5721,
-    "neither": 532
+    "remoteOnly": 55158,
+    "packageOnly": 25756,
+    "both": 5756,
+    "neither": 539
   },
   "topVendors": [
     [
@@ -97,7 +97,7 @@
     ],
     [
       "usefulapi",
-      1912
+      1927
     ],
     [
       "github.mcp-dir",
@@ -109,7 +109,7 @@
     ],
     [
       "github.CloudCorpRecords",
-      813
+      827
     ],
     [
       "cotlet",
@@ -185,7 +185,7 @@
     ],
     [
       "github.GeminiGeorge22",
-      102
+      103
     ],
     [
       "github.Br0ski777",
@@ -219,7 +219,7 @@
     ],
     [
       "io.usefulapi",
-      1912
+      1927
     ],
     [
       "io.github.mcp-dir",
@@ -231,7 +231,7 @@
     ],
     [
       "io.github.CloudCorpRecords",
-      813
+      827
     ],
     [
       "dev.cotlet",
