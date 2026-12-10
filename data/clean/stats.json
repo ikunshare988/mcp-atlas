@@ -1,57 +1,57 @@
 {
-  "generatedAt": "2026-12-09T20:11:47.458Z",
+  "generatedAt": "2026-12-10T13:28:33.789Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 336865,
-  "uniqueServers": 87209,
-  "activeServers": 85917,
+  "rawRows": 339053,
+  "uniqueServers": 87858,
+  "activeServers": 86556,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 249656
+    "superseded": 251195
   },
   "fields": {
-    "withDescription": 87209,
-    "withTitleBesidesName": 66790,
-    "withRepository": 53938,
-    "withWebsite": 60368,
-    "withIcon": 19876,
-    "requiresSecrets": 20945
+    "withDescription": 87858,
+    "withTitleBesidesName": 67406,
+    "withRepository": 54251,
+    "withWebsite": 60963,
+    "withIcon": 20114,
+    "requiresSecrets": 21103
   },
   "byStatus": [
     [
       "active",
-      85917
+      86556
     ],
     [
       "deprecated",
-      1292
+      1302
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      55697
+      56201
     ],
     [
       "npm",
-      21653
+      21746
     ],
     [
       "pypi",
-      5813
+      5841
     ],
     [
       "mcpb",
-      2266
+      2279
     ],
     [
       "oci",
-      1395
+      1405
     ],
     [
       "cargo",
-      201
+      202
     ],
     [
       "nuget",
@@ -61,26 +61,26 @@
   "byTransport": [
     [
       "streamable-http",
-      54439
+      54939
     ],
     [
       "stdio",
-      31052
+      31194
     ],
     [
       "sse",
-      1179
+      1183
     ],
     [
       "(none)",
-      539
+      542
     ]
   ],
   "shape": {
-    "remoteOnly": 55158,
-    "packageOnly": 25756,
-    "both": 5756,
-    "neither": 539
+    "remoteOnly": 55659,
+    "packageOnly": 25835,
+    "both": 5822,
+    "neither": 542
   },
   "topVendors": [
     [
@@ -93,11 +93,11 @@
     ],
     [
       "github.pipeworx-io",
-      2144
+      2176
     ],
     [
       "usefulapi",
-      1927
+      1941
     ],
     [
       "github.mcp-dir",
@@ -215,11 +215,11 @@
     ],
     [
       "io.github.pipeworx-io",
-      2144
+      2176
     ],
     [
       "io.usefulapi",
-      1927
+      1941
     ],
     [
       "io.github.mcp-dir",
