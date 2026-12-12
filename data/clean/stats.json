@@ -1,57 +1,57 @@
 {
-  "generatedAt": "2026-12-11T09:00:20.439Z",
+  "generatedAt": "2026-12-12T05:23:43.484Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 341956,
-  "uniqueServers": 88926,
-  "activeServers": 87615,
+  "rawRows": 344947,
+  "uniqueServers": 89947,
+  "activeServers": 88623,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 253030
+    "superseded": 255000
   },
   "fields": {
-    "withDescription": 88926,
-    "withTitleBesidesName": 68192,
-    "withRepository": 54928,
-    "withWebsite": 61791,
-    "withIcon": 20561,
-    "requiresSecrets": 21236
+    "withDescription": 89947,
+    "withTitleBesidesName": 69121,
+    "withRepository": 55229,
+    "withWebsite": 62582,
+    "withIcon": 20876,
+    "requiresSecrets": 21390
   },
   "byStatus": [
     [
       "active",
-      87615
+      88623
     ],
     [
       "deprecated",
-      1311
+      1324
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      56953
+      57856
     ],
     [
       "npm",
-      22015
+      22072
     ],
     [
       "pypi",
-      5864
+      5888
     ],
     [
       "mcpb",
-      2288
+      2310
     ],
     [
       "oci",
-      1416
+      1425
     ],
     [
       "cargo",
-      202
+      208
     ],
     [
       "nuget",
@@ -61,11 +61,11 @@
   "byTransport": [
     [
       "streamable-http",
-      55685
+      56580
     ],
     [
       "stdio",
-      31508
+      31624
     ],
     [
       "sse",
@@ -73,14 +73,14 @@
     ],
     [
       "(none)",
-      550
+      560
     ]
   ],
   "shape": {
-    "remoteOnly": 56403,
-    "packageOnly": 26131,
-    "both": 5842,
-    "neither": 550
+    "remoteOnly": 57296,
+    "packageOnly": 26029,
+    "both": 6062,
+    "neither": 560
   },
   "topVendors": [
     [
@@ -97,7 +97,7 @@
     ],
     [
       "usefulapi",
-      2031
+      2039
     ],
     [
       "github.mcp-dir",
@@ -130,6 +130,10 @@
     [
       "a2awire",
       211
+    ],
+    [
+      "github.J0401",
+      210
     ],
     [
       "mambabuilt",
@@ -198,10 +202,6 @@
     [
       "github.sepehr071",
       96
-    ],
-    [
-      "getvda",
-      95
     ]
   ],
   "topRegistryBaseNamespaces": [
@@ -219,7 +219,7 @@
     ],
     [
       "io.usefulapi",
-      2031
+      2039
     ],
     [
       "io.github.mcp-dir",
@@ -254,6 +254,10 @@
       211
     ],
     [
+      "io.github.J0401",
+      210
+    ],
+    [
       "com.mambabuilt",
       200
     ],
@@ -280,10 +284,6 @@
     [
       "com.textforagents",
       135
-    ],
-    [
-      "io.github.codespar",
-      127
     ]
   ]
 }
