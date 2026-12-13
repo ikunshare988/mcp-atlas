@@ -1,57 +1,57 @@
 {
-  "generatedAt": "2026-12-12T21:45:32.687Z",
+  "generatedAt": "2026-12-13T12:06:22.526Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 347113,
-  "uniqueServers": 90581,
-  "activeServers": 89250,
+  "rawRows": 348750,
+  "uniqueServers": 91123,
+  "activeServers": 89787,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 256532
+    "superseded": 257627
   },
   "fields": {
-    "withDescription": 90581,
-    "withTitleBesidesName": 69709,
-    "withRepository": 55559,
-    "withWebsite": 63163,
-    "withIcon": 21183,
-    "requiresSecrets": 21486
+    "withDescription": 91123,
+    "withTitleBesidesName": 70215,
+    "withRepository": 55817,
+    "withWebsite": 63638,
+    "withIcon": 21343,
+    "requiresSecrets": 21640
   },
   "byStatus": [
     [
       "active",
-      89250
+      89787
     ],
     [
       "deprecated",
-      1331
+      1336
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      58392
+      58790
     ],
     [
       "npm",
-      22121
+      22215
     ],
     [
       "pypi",
-      5916
+      5950
     ],
     [
       "mcpb",
-      2324
+      2332
     ],
     [
       "oci",
-      1430
+      1437
     ],
     [
       "cargo",
-      209
+      210
     ],
     [
       "nuget",
@@ -61,26 +61,26 @@
   "byTransport": [
     [
       "streamable-http",
-      57115
+      57509
     ],
     [
       "stdio",
-      31721
+      31866
     ],
     [
       "sse",
-      1183
+      1184
     ],
     [
       "(none)",
-      562
+      564
     ]
   ],
   "shape": {
-    "remoteOnly": 57830,
-    "packageOnly": 26107,
-    "both": 6082,
-    "neither": 562
+    "remoteOnly": 58226,
+    "packageOnly": 26179,
+    "both": 6154,
+    "neither": 564
   },
   "topVendors": [
     [
@@ -93,7 +93,7 @@
     ],
     [
       "github.pipeworx-io",
-      2176
+      2223
     ],
     [
       "usefulapi",
@@ -192,16 +192,16 @@
       104
     ],
     [
-      "universalmcp",
-      104
-    ],
-    [
       "github.GeminiGeorge22",
       103
     ],
     [
       "github.Br0ski777",
       101
+    ],
+    [
+      "github.sepehr071",
+      96
     ]
   ],
   "topRegistryBaseNamespaces": [
@@ -215,7 +215,7 @@
     ],
     [
       "io.github.pipeworx-io",
-      2176
+      2223
     ],
     [
       "io.usefulapi",
