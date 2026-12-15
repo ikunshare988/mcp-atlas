@@ -1,91 +1,91 @@
 {
-  "generatedAt": "2026-12-14T07:28:33.946Z",
+  "generatedAt": "2026-12-15T09:42:15.322Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 351670,
-  "uniqueServers": 91980,
-  "activeServers": 90638,
+  "rawRows": 355537,
+  "uniqueServers": 93097,
+  "activeServers": 91682,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 259690
+    "superseded": 262440
   },
   "fields": {
-    "withDescription": 91980,
-    "withTitleBesidesName": 71017,
-    "withRepository": 56168,
-    "withWebsite": 64416,
-    "withIcon": 21580,
-    "requiresSecrets": 21778
+    "withDescription": 93097,
+    "withTitleBesidesName": 72063,
+    "withRepository": 56683,
+    "withWebsite": 65410,
+    "withIcon": 21997,
+    "requiresSecrets": 22022
   },
   "byStatus": [
     [
       "active",
-      90638
+      91682
     ],
     [
       "deprecated",
-      1342
+      1415
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      59490
+      60363
     ],
     [
       "npm",
-      22298
+      22436
     ],
     [
       "pypi",
-      5992
+      6046
     ],
     [
       "mcpb",
-      2352
+      2381
     ],
     [
       "oci",
-      1448
+      1465
     ],
     [
       "cargo",
-      211
+      213
     ],
     [
       "nuget",
-      189
+      193
     ]
   ],
   "byTransport": [
     [
       "streamable-http",
-      58209
+      59073
     ],
     [
       "stdio",
-      32020
+      32259
     ],
     [
       "sse",
-      1184
+      1187
     ],
     [
       "(none)",
-      567
+      578
     ]
   ],
   "shape": {
-    "remoteOnly": 58923,
-    "packageOnly": 26301,
-    "both": 6189,
-    "neither": 567
+    "remoteOnly": 59785,
+    "packageOnly": 26509,
+    "both": 6225,
+    "neither": 578
   },
   "topVendors": [
     [
       "github.mrfentmen",
-      4383
+      4398
     ],
     [
       "github.sadri-dridi",
@@ -97,7 +97,7 @@
     ],
     [
       "usefulapi",
-      2050
+      2052
     ],
     [
       "github.mcp-dir",
@@ -129,7 +129,7 @@
     ],
     [
       "a2awire",
-      211
+      212
     ],
     [
       "github.J0401",
@@ -184,12 +184,12 @@
       108
     ],
     [
-      "github.siopenany",
+      "apick",
       105
     ],
     [
-      "apick",
-      104
+      "github.siopenany",
+      105
     ],
     [
       "github.GeminiGeorge22",
@@ -207,7 +207,7 @@
   "topRegistryBaseNamespaces": [
     [
       "io.github.mrfentmen",
-      4383
+      4398
     ],
     [
       "io.github.sadri-dridi",
@@ -219,7 +219,7 @@
     ],
     [
       "io.usefulapi",
-      2050
+      2052
     ],
     [
       "io.github.mcp-dir",
@@ -251,7 +251,7 @@
     ],
     [
       "com.a2awire",
-      211
+      212
     ],
     [
       "io.github.J0401",
