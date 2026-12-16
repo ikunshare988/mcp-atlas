@@ -1,86 +1,86 @@
 {
-  "generatedAt": "2026-12-15T09:42:15.322Z",
+  "generatedAt": "2026-12-16T05:41:05.471Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 355537,
-  "uniqueServers": 93097,
-  "activeServers": 91682,
+  "rawRows": 359127,
+  "uniqueServers": 94545,
+  "activeServers": 93116,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 262440
+    "superseded": 264582
   },
   "fields": {
-    "withDescription": 93097,
-    "withTitleBesidesName": 72063,
-    "withRepository": 56683,
-    "withWebsite": 65410,
-    "withIcon": 21997,
-    "requiresSecrets": 22022
+    "withDescription": 94545,
+    "withTitleBesidesName": 73447,
+    "withRepository": 57623,
+    "withWebsite": 66766,
+    "withIcon": 22339,
+    "requiresSecrets": 22673
   },
   "byStatus": [
     [
       "active",
-      91682
+      93116
     ],
     [
       "deprecated",
-      1415
+      1429
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      60363
+      61592
     ],
     [
       "npm",
-      22436
+      22533
     ],
     [
       "pypi",
-      6046
+      6120
     ],
     [
       "mcpb",
-      2381
+      2404
     ],
     [
       "oci",
-      1465
+      1486
     ],
     [
       "cargo",
-      213
+      216
     ],
     [
       "nuget",
-      193
+      194
     ]
   ],
   "byTransport": [
     [
       "streamable-http",
-      59073
+      60296
     ],
     [
       "stdio",
-      32259
+      32477
     ],
     [
       "sse",
-      1187
+      1188
     ],
     [
       "(none)",
-      578
+      584
     ]
   ],
   "shape": {
-    "remoteOnly": 59785,
-    "packageOnly": 26509,
-    "both": 6225,
-    "neither": 578
+    "remoteOnly": 61008,
+    "packageOnly": 26698,
+    "both": 6255,
+    "neither": 584
   },
   "topVendors": [
     [
@@ -97,19 +97,23 @@
     ],
     [
       "usefulapi",
-      2052
+      2060
     ],
     [
       "github.mcp-dir",
-      1120
+      1121
     ],
     [
       "github.CloudCorpRecords",
-      1014
+      1047
     ],
     [
       "github.theluckystrike",
       873
+    ],
+    [
+      "apick",
+      626
     ],
     [
       "cotlet",
@@ -156,12 +160,20 @@
       147
     ],
     [
+      "github.sepehr071",
+      146
+    ],
+    [
       "github.CYAN-ECLIPSE-TECHNOLOGIES-LLC",
       143
     ],
     [
       "textforagents",
       135
+    ],
+    [
+      "universalmcp",
+      130
     ],
     [
       "github.codespar",
@@ -184,24 +196,12 @@
       108
     ],
     [
-      "apick",
-      105
-    ],
-    [
       "github.siopenany",
       105
     ],
     [
       "github.GeminiGeorge22",
       103
-    ],
-    [
-      "github.Br0ski777",
-      101
-    ],
-    [
-      "github.sepehr071",
-      96
     ]
   ],
   "topRegistryBaseNamespaces": [
@@ -219,19 +219,23 @@
     ],
     [
       "io.usefulapi",
-      2052
+      2060
     ],
     [
       "io.github.mcp-dir",
-      1120
+      1121
     ],
     [
       "io.github.CloudCorpRecords",
-      1014
+      1047
     ],
     [
       "io.github.theluckystrike",
       873
+    ],
+    [
+      "app.apick",
+      626
     ],
     [
       "dev.cotlet",
@@ -278,12 +282,8 @@
       147
     ],
     [
-      "io.github.CYAN-ECLIPSE-TECHNOLOGIES-LLC",
-      143
-    ],
-    [
-      "com.textforagents",
-      135
+      "io.github.sepehr071",
+      146
     ]
   ]
 }
