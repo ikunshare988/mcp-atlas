@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-16T05:41:05.471Z",
+  "generatedAt": "2026-12-16T16:51:11.123Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 359127,
-  "uniqueServers": 94545,
-  "activeServers": 93116,
+  "rawRows": 360356,
+  "uniqueServers": 95059,
+  "activeServers": 93630,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 264582
+    "superseded": 265297
   },
   "fields": {
-    "withDescription": 94545,
-    "withTitleBesidesName": 73447,
-    "withRepository": 57623,
-    "withWebsite": 66766,
-    "withIcon": 22339,
-    "requiresSecrets": 22673
+    "withDescription": 95059,
+    "withTitleBesidesName": 73935,
+    "withRepository": 57898,
+    "withWebsite": 67232,
+    "withIcon": 22556,
+    "requiresSecrets": 22772
   },
   "byStatus": [
     [
       "active",
-      93116
+      93630
     ],
     [
       "deprecated",
@@ -31,23 +31,23 @@
   "byRegistryType": [
     [
       "(none)",
-      61592
+      62013
     ],
     [
       "npm",
-      22533
+      22590
     ],
     [
       "pypi",
-      6120
+      6133
     ],
     [
       "mcpb",
-      2404
+      2423
     ],
     [
       "oci",
-      1486
+      1490
     ],
     [
       "cargo",
@@ -61,11 +61,11 @@
   "byTransport": [
     [
       "streamable-http",
-      60296
+      60715
     ],
     [
       "stdio",
-      32477
+      32570
     ],
     [
       "sse",
@@ -73,14 +73,14 @@
     ],
     [
       "(none)",
-      584
+      586
     ]
   ],
   "shape": {
-    "remoteOnly": 61008,
-    "packageOnly": 26698,
-    "both": 6255,
-    "neither": 584
+    "remoteOnly": 61427,
+    "packageOnly": 26768,
+    "both": 6278,
+    "neither": 586
   },
   "topVendors": [
     [
@@ -101,7 +101,7 @@
     ],
     [
       "github.mcp-dir",
-      1121
+      1123
     ],
     [
       "github.CloudCorpRecords",
@@ -128,12 +128,12 @@
       354
     ],
     [
-      "smithery",
-      213
+      "a2awire",
+      218
     ],
     [
-      "a2awire",
-      212
+      "smithery",
+      213
     ],
     [
       "github.J0401",
@@ -223,7 +223,7 @@
     ],
     [
       "io.github.mcp-dir",
-      1121
+      1123
     ],
     [
       "io.github.CloudCorpRecords",
@@ -250,12 +250,12 @@
       354
     ],
     [
-      "ai.smithery",
-      213
+      "com.a2awire",
+      218
     ],
     [
-      "com.a2awire",
-      212
+      "ai.smithery",
+      213
     ],
     [
       "io.github.J0401",
