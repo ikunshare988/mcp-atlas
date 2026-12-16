@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-16T16:51:11.123Z",
+  "generatedAt": "2026-12-16T23:51:47.777Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 360356,
-  "uniqueServers": 95059,
-  "activeServers": 93630,
+  "rawRows": 361460,
+  "uniqueServers": 95436,
+  "activeServers": 93999,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 265297
+    "superseded": 266024
   },
   "fields": {
-    "withDescription": 95059,
-    "withTitleBesidesName": 73935,
-    "withRepository": 57898,
-    "withWebsite": 67232,
-    "withIcon": 22556,
-    "requiresSecrets": 22772
+    "withDescription": 95436,
+    "withTitleBesidesName": 74293,
+    "withRepository": 58080,
+    "withWebsite": 67584,
+    "withIcon": 22695,
+    "requiresSecrets": 22839
   },
   "byStatus": [
     [
       "active",
-      93630
+      93999
     ],
     [
       "deprecated",
-      1429
+      1437
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      62013
+      62341
     ],
     [
       "npm",
-      22590
+      22617
     ],
     [
       "pypi",
-      6133
+      6139
     ],
     [
       "mcpb",
-      2423
+      2431
     ],
     [
       "oci",
-      1490
+      1494
     ],
     [
       "cargo",
-      216
+      219
     ],
     [
       "nuget",
-      194
+      195
     ]
   ],
   "byTransport": [
     [
       "streamable-http",
-      60715
+      61042
     ],
     [
       "stdio",
-      32570
+      32618
     ],
     [
       "sse",
@@ -73,14 +73,14 @@
     ],
     [
       "(none)",
-      586
+      588
     ]
   ],
   "shape": {
-    "remoteOnly": 61427,
-    "packageOnly": 26768,
-    "both": 6278,
-    "neither": 586
+    "remoteOnly": 61753,
+    "packageOnly": 26804,
+    "both": 6291,
+    "neither": 588
   },
   "topVendors": [
     [
@@ -97,7 +97,7 @@
     ],
     [
       "usefulapi",
-      2060
+      2061
     ],
     [
       "github.mcp-dir",
@@ -129,7 +129,7 @@
     ],
     [
       "a2awire",
-      218
+      228
     ],
     [
       "smithery",
@@ -219,7 +219,7 @@
     ],
     [
       "io.usefulapi",
-      2060
+      2061
     ],
     [
       "io.github.mcp-dir",
@@ -251,7 +251,7 @@
     ],
     [
       "com.a2awire",
-      218
+      228
     ],
     [
       "ai.smithery",
