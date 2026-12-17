@@ -1,57 +1,57 @@
 {
-  "generatedAt": "2026-12-17T04:58:57.308Z",
+  "generatedAt": "2026-12-17T12:35:06.818Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 362160,
-  "uniqueServers": 95731,
-  "activeServers": 94290,
+  "rawRows": 363397,
+  "uniqueServers": 96217,
+  "activeServers": 94771,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 266429
+    "superseded": 267180
   },
   "fields": {
-    "withDescription": 95731,
-    "withTitleBesidesName": 74573,
-    "withRepository": 58218,
-    "withWebsite": 67854,
-    "withIcon": 22740,
-    "requiresSecrets": 22884
+    "withDescription": 96217,
+    "withTitleBesidesName": 75034,
+    "withRepository": 58376,
+    "withWebsite": 68304,
+    "withIcon": 22873,
+    "requiresSecrets": 22963
   },
   "byStatus": [
     [
       "active",
-      94290
+      94771
     ],
     [
       "deprecated",
-      1441
+      1446
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      62598
+      63014
     ],
     [
       "npm",
-      22630
+      22664
     ],
     [
       "pypi",
-      6151
+      6168
     ],
     [
       "mcpb",
-      2436
+      2449
     ],
     [
       "oci",
-      1502
+      1507
     ],
     [
       "cargo",
-      219
+      220
     ],
     [
       "nuget",
@@ -61,11 +61,11 @@
   "byTransport": [
     [
       "streamable-http",
-      61299
+      61714
     ],
     [
       "stdio",
-      32656
+      32726
     ],
     [
       "sse",
@@ -73,14 +73,14 @@
     ],
     [
       "(none)",
-      588
+      589
     ]
   ],
   "shape": {
-    "remoteOnly": 62010,
-    "packageOnly": 26833,
-    "both": 6300,
-    "neither": 588
+    "remoteOnly": 62425,
+    "packageOnly": 26898,
+    "both": 6305,
+    "neither": 589
   },
   "topVendors": [
     [
@@ -132,6 +132,10 @@
       228
     ],
     [
+      "mcpstamp.www",
+      225
+    ],
+    [
       "smithery",
       213
     ],
@@ -173,7 +177,7 @@
     ],
     [
       "universalmcp",
-      130
+      129
     ],
     [
       "github.codespar",
@@ -198,10 +202,6 @@
     [
       "github.siopenany",
       105
-    ],
-    [
-      "github.GeminiGeorge22",
-      103
     ]
   ],
   "topRegistryBaseNamespaces": [
@@ -254,6 +254,10 @@
       228
     ],
     [
+      "com.mcpstamp.www",
+      225
+    ],
+    [
       "ai.smithery",
       213
     ],
@@ -280,10 +284,6 @@
     [
       "software.brainiac",
       147
-    ],
-    [
-      "io.github.sepehr071",
-      146
     ]
   ]
 }
