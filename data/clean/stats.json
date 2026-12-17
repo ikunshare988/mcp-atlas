@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-17T12:35:06.818Z",
+  "generatedAt": "2026-12-17T21:56:13.876Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 363397,
-  "uniqueServers": 96217,
-  "activeServers": 94771,
+  "rawRows": 365041,
+  "uniqueServers": 96686,
+  "activeServers": 95235,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 267180
+    "superseded": 268355
   },
   "fields": {
-    "withDescription": 96217,
-    "withTitleBesidesName": 75034,
-    "withRepository": 58376,
-    "withWebsite": 68304,
-    "withIcon": 22873,
-    "requiresSecrets": 22963
+    "withDescription": 96686,
+    "withTitleBesidesName": 75487,
+    "withRepository": 58595,
+    "withWebsite": 68732,
+    "withIcon": 23043,
+    "requiresSecrets": 23036
   },
   "byStatus": [
     [
       "active",
-      94771
+      95235
     ],
     [
       "deprecated",
-      1446
+      1451
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      63014
+      63410
     ],
     [
       "npm",
-      22664
+      22700
     ],
     [
       "pypi",
-      6168
+      6179
     ],
     [
       "mcpb",
-      2449
+      2463
     ],
     [
       "oci",
-      1507
+      1519
     ],
     [
       "cargo",
@@ -61,26 +61,26 @@
   "byTransport": [
     [
       "streamable-http",
-      61714
+      62106
     ],
     [
       "stdio",
-      32726
+      32796
     ],
     [
       "sse",
-      1188
+      1190
     ],
     [
       "(none)",
-      589
+      594
     ]
   ],
   "shape": {
-    "remoteOnly": 62425,
-    "packageOnly": 26898,
-    "both": 6305,
-    "neither": 589
+    "remoteOnly": 62816,
+    "packageOnly": 26964,
+    "both": 6312,
+    "neither": 594
   },
   "topVendors": [
     [
@@ -97,11 +97,11 @@
     ],
     [
       "usefulapi",
-      2061
+      2069
     ],
     [
       "github.mcp-dir",
-      1123
+      1124
     ],
     [
       "github.CloudCorpRecords",
@@ -219,11 +219,11 @@
     ],
     [
       "io.usefulapi",
-      2061
+      2069
     ],
     [
       "io.github.mcp-dir",
-      1123
+      1124
     ],
     [
       "io.github.CloudCorpRecords",
