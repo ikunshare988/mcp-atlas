@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-17T21:56:13.876Z",
+  "generatedAt": "2026-12-18T04:22:09.997Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 365041,
-  "uniqueServers": 96686,
-  "activeServers": 95235,
+  "rawRows": 365962,
+  "uniqueServers": 97037,
+  "activeServers": 95582,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 268355
+    "superseded": 268925
   },
   "fields": {
-    "withDescription": 96686,
-    "withTitleBesidesName": 75487,
-    "withRepository": 58595,
-    "withWebsite": 68732,
-    "withIcon": 23043,
-    "requiresSecrets": 23036
+    "withDescription": 97037,
+    "withTitleBesidesName": 75825,
+    "withRepository": 58796,
+    "withWebsite": 69051,
+    "withIcon": 23180,
+    "requiresSecrets": 23103
   },
   "byStatus": [
     [
       "active",
-      95235
+      95582
     ],
     [
       "deprecated",
-      1451
+      1455
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      63410
+      63677
     ],
     [
       "npm",
-      22700
+      22723
     ],
     [
       "pypi",
-      6179
+      6195
     ],
     [
       "mcpb",
-      2463
+      2500
     ],
     [
       "oci",
-      1519
+      1527
     ],
     [
       "cargo",
@@ -61,11 +61,11 @@
   "byTransport": [
     [
       "streamable-http",
-      62106
+      62371
     ],
     [
       "stdio",
-      32796
+      32877
     ],
     [
       "sse",
@@ -73,14 +73,14 @@
     ],
     [
       "(none)",
-      594
+      599
     ]
   ],
   "shape": {
-    "remoteOnly": 62816,
-    "packageOnly": 26964,
-    "both": 6312,
-    "neither": 594
+    "remoteOnly": 63078,
+    "packageOnly": 27039,
+    "both": 6321,
+    "neither": 599
   },
   "topVendors": [
     [
@@ -101,7 +101,7 @@
     ],
     [
       "github.mcp-dir",
-      1124
+      1129
     ],
     [
       "github.CloudCorpRecords",
@@ -156,6 +156,10 @@
       155
     ],
     [
+      "github.Radarbg",
+      150
+    ],
+    [
       "aimlds",
       147
     ],
@@ -198,10 +202,6 @@
     [
       "github.Servosity",
       108
-    ],
-    [
-      "github.siopenany",
-      105
     ]
   ],
   "topRegistryBaseNamespaces": [
@@ -223,7 +223,7 @@
     ],
     [
       "io.github.mcp-dir",
-      1124
+      1129
     ],
     [
       "io.github.CloudCorpRecords",
@@ -278,11 +278,11 @@
       155
     ],
     [
-      "org.aimlds",
-      147
+      "io.github.Radarbg",
+      150
     ],
     [
-      "software.brainiac",
+      "org.aimlds",
       147
     ]
   ]
