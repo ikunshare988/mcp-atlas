@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-18T04:22:09.997Z",
+  "generatedAt": "2026-12-18T12:09:24.477Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 365962,
-  "uniqueServers": 97037,
-  "activeServers": 95582,
+  "rawRows": 367002,
+  "uniqueServers": 97342,
+  "activeServers": 95882,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 268925
+    "superseded": 269660
   },
   "fields": {
-    "withDescription": 97037,
-    "withTitleBesidesName": 75825,
-    "withRepository": 58796,
-    "withWebsite": 69051,
-    "withIcon": 23180,
-    "requiresSecrets": 23103
+    "withDescription": 97342,
+    "withTitleBesidesName": 76122,
+    "withRepository": 58966,
+    "withWebsite": 69325,
+    "withIcon": 23274,
+    "requiresSecrets": 23166
   },
   "byStatus": [
     [
       "active",
-      95582
+      95882
     ],
     [
       "deprecated",
-      1455
+      1460
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      63677
+      63925
     ],
     [
       "npm",
-      22723
+      22759
     ],
     [
       "pypi",
-      6195
+      6208
     ],
     [
       "mcpb",
-      2500
+      2505
     ],
     [
       "oci",
-      1527
+      1530
     ],
     [
       "cargo",
@@ -61,11 +61,11 @@
   "byTransport": [
     [
       "streamable-http",
-      62371
+      62617
     ],
     [
       "stdio",
-      32877
+      32933
     ],
     [
       "sse",
@@ -73,14 +73,14 @@
     ],
     [
       "(none)",
-      599
+      602
     ]
   ],
   "shape": {
-    "remoteOnly": 63078,
-    "packageOnly": 27039,
-    "both": 6321,
-    "neither": 599
+    "remoteOnly": 63323,
+    "packageOnly": 27084,
+    "both": 6333,
+    "neither": 602
   },
   "topVendors": [
     [
@@ -152,12 +152,12 @@
       177
     ],
     [
-      "github.jmshinhwa",
-      155
+      "github.Radarbg",
+      160
     ],
     [
-      "github.Radarbg",
-      150
+      "github.jmshinhwa",
+      155
     ],
     [
       "aimlds",
@@ -274,12 +274,12 @@
       177
     ],
     [
-      "io.github.jmshinhwa",
-      155
+      "io.github.Radarbg",
+      160
     ],
     [
-      "io.github.Radarbg",
-      150
+      "io.github.jmshinhwa",
+      155
     ],
     [
       "org.aimlds",
