@@ -1,57 +1,57 @@
 {
-  "generatedAt": "2026-12-19T16:41:27.377Z",
+  "generatedAt": "2026-12-19T20:59:39.365Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 371174,
-  "uniqueServers": 98763,
-  "activeServers": 97278,
+  "rawRows": 371788,
+  "uniqueServers": 98971,
+  "activeServers": 97482,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 272411
+    "superseded": 272817
   },
   "fields": {
-    "withDescription": 98763,
-    "withTitleBesidesName": 77388,
-    "withRepository": 59664,
-    "withWebsite": 70472,
-    "withIcon": 23759,
-    "requiresSecrets": 23461
+    "withDescription": 98971,
+    "withTitleBesidesName": 77586,
+    "withRepository": 59746,
+    "withWebsite": 70659,
+    "withIcon": 23838,
+    "requiresSecrets": 23502
   },
   "byStatus": [
     [
       "active",
-      97278
+      97482
     ],
     [
       "deprecated",
-      1485
+      1489
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      65006
+      65173
     ],
     [
       "npm",
-      22915
+      22933
     ],
     [
       "pypi",
-      6260
+      6271
     ],
     [
       "mcpb",
-      2626
+      2633
     ],
     [
       "oci",
-      1538
+      1542
     ],
     [
       "cargo",
-      220
+      221
     ],
     [
       "nuget",
@@ -61,11 +61,11 @@
   "byTransport": [
     [
       "streamable-http",
-      63693
+      63862
     ],
     [
       "stdio",
-      33268
+      33308
     ],
     [
       "sse",
@@ -73,14 +73,14 @@
     ],
     [
       "(none)",
-      612
+      611
     ]
   ],
   "shape": {
-    "remoteOnly": 64394,
-    "packageOnly": 27370,
-    "both": 6387,
-    "neither": 612
+    "remoteOnly": 64562,
+    "packageOnly": 27406,
+    "both": 6392,
+    "neither": 611
   },
   "topVendors": [
     [
@@ -192,11 +192,11 @@
       125
     ],
     [
-      "eliteaiempire",
-      121
+      "github.Nero-Engine",
+      122
     ],
     [
-      "github.Nero-Engine",
+      "eliteaiempire",
       121
     ],
     [
