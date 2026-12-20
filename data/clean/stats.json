@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-20T11:47:33.355Z",
+  "generatedAt": "2026-12-20T16:59:45.237Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 373578,
-  "uniqueServers": 99534,
-  "activeServers": 98029,
+  "rawRows": 374568,
+  "uniqueServers": 99902,
+  "activeServers": 98367,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 274044
+    "superseded": 274666
   },
   "fields": {
-    "withDescription": 99534,
-    "withTitleBesidesName": 78123,
-    "withRepository": 59996,
-    "withWebsite": 71184,
-    "withIcon": 24022,
-    "requiresSecrets": 23641
+    "withDescription": 99902,
+    "withTitleBesidesName": 78476,
+    "withRepository": 60144,
+    "withWebsite": 71531,
+    "withIcon": 24153,
+    "requiresSecrets": 23741
   },
   "byStatus": [
     [
       "active",
-      98029
+      98367
     ],
     [
       "deprecated",
-      1505
+      1535
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      65657
+      65970
     ],
     [
       "npm",
-      22973
+      22995
     ],
     [
       "pypi",
-      6287
+      6297
     ],
     [
       "mcpb",
-      2648
+      2667
     ],
     [
       "oci",
-      1548
+      1552
     ],
     [
       "cargo",
@@ -61,26 +61,26 @@
   "byTransport": [
     [
       "streamable-http",
-      64349
+      64662
     ],
     [
       "stdio",
-      33384
+      33438
     ],
     [
       "sse",
-      1190
+      1187
     ],
     [
       "(none)",
-      611
+      615
     ]
   ],
   "shape": {
-    "remoteOnly": 65046,
-    "packageOnly": 27475,
-    "both": 6402,
-    "neither": 611
+    "remoteOnly": 65355,
+    "packageOnly": 27522,
+    "both": 6410,
+    "neither": 615
   },
   "topVendors": [
     [
