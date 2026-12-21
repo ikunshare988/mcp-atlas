@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-20T21:14:42.533Z",
+  "generatedAt": "2026-12-21T04:30:31.702Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 375250,
-  "uniqueServers": 100156,
-  "activeServers": 98620,
+  "rawRows": 376200,
+  "uniqueServers": 100431,
+  "activeServers": 98895,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 275094
+    "superseded": 275769
   },
   "fields": {
-    "withDescription": 100156,
-    "withTitleBesidesName": 78717,
-    "withRepository": 60256,
-    "withWebsite": 71734,
-    "withIcon": 24227,
-    "requiresSecrets": 23768
+    "withDescription": 100431,
+    "withTitleBesidesName": 78977,
+    "withRepository": 60405,
+    "withWebsite": 71980,
+    "withIcon": 24293,
+    "requiresSecrets": 23812
   },
   "byStatus": [
     [
       "active",
-      98620
+      98895
     ],
     [
       "deprecated",
@@ -31,23 +31,23 @@
   "byRegistryType": [
     [
       "(none)",
-      66186
+      66406
     ],
     [
       "npm",
-      23009
+      23034
     ],
     [
       "pypi",
-      6309
+      6326
     ],
     [
       "mcpb",
-      2675
+      2686
     ],
     [
       "oci",
-      1554
+      1555
     ],
     [
       "cargo",
@@ -55,32 +55,32 @@
     ],
     [
       "nuget",
-      200
+      201
     ]
   ],
   "byTransport": [
     [
       "streamable-http",
-      64842
+      65061
     ],
     [
       "stdio",
-      33476
+      33530
     ],
     [
       "sse",
-      1187
+      1188
     ],
     [
       "(none)",
-      651
+      652
     ]
   ],
   "shape": {
-    "remoteOnly": 65535,
-    "packageOnly": 27552,
-    "both": 6418,
-    "neither": 651
+    "remoteOnly": 65754,
+    "packageOnly": 27599,
+    "both": 6426,
+    "neither": 652
   },
   "topVendors": [
     [
@@ -129,7 +129,7 @@
     ],
     [
       "a2awire",
-      228
+      234
     ],
     [
       "mcpstamp.www",
@@ -251,7 +251,7 @@
     ],
     [
       "com.a2awire",
-      228
+      234
     ],
     [
       "com.mcpstamp.www",
