@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-21T04:30:31.702Z",
+  "generatedAt": "2026-12-21T14:32:33.009Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 376200,
-  "uniqueServers": 100431,
-  "activeServers": 98895,
+  "rawRows": 377982,
+  "uniqueServers": 101115,
+  "activeServers": 99575,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 275769
+    "superseded": 276867
   },
   "fields": {
-    "withDescription": 100431,
-    "withTitleBesidesName": 78977,
-    "withRepository": 60405,
-    "withWebsite": 71980,
-    "withIcon": 24293,
-    "requiresSecrets": 23812
+    "withDescription": 101115,
+    "withTitleBesidesName": 79598,
+    "withRepository": 60804,
+    "withWebsite": 72572,
+    "withIcon": 24417,
+    "requiresSecrets": 23871
   },
   "byStatus": [
     [
       "active",
-      98895
+      99575
     ],
     [
       "deprecated",
-      1536
+      1540
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      66406
+      67010
     ],
     [
       "npm",
-      23034
+      23084
     ],
     [
       "pypi",
-      6326
+      6341
     ],
     [
       "mcpb",
-      2686
+      2694
     ],
     [
       "oci",
-      1555
+      1561
     ],
     [
       "cargo",
@@ -55,17 +55,17 @@
     ],
     [
       "nuget",
-      201
+      202
     ]
   ],
   "byTransport": [
     [
       "streamable-http",
-      65061
+      65615
     ],
     [
       "stdio",
-      33530
+      33610
     ],
     [
       "sse",
@@ -73,14 +73,14 @@
     ],
     [
       "(none)",
-      652
+      702
     ]
   ],
   "shape": {
-    "remoteOnly": 65754,
-    "packageOnly": 27599,
-    "both": 6426,
-    "neither": 652
+    "remoteOnly": 66308,
+    "packageOnly": 27660,
+    "both": 6445,
+    "neither": 702
   },
   "topVendors": [
     [
@@ -129,7 +129,7 @@
     ],
     [
       "a2awire",
-      234
+      235
     ],
     [
       "mcpstamp.www",
@@ -154,6 +154,10 @@
     [
       "github.Radarbg",
       160
+    ],
+    [
+      "radarbg",
+      158
     ],
     [
       "github.jmshinhwa",
@@ -198,10 +202,6 @@
     [
       "eliteaiempire",
       121
-    ],
-    [
-      "github.Servosity",
-      108
     ]
   ],
   "topRegistryBaseNamespaces": [
@@ -251,7 +251,7 @@
     ],
     [
       "com.a2awire",
-      234
+      235
     ],
     [
       "com.mcpstamp.www",
@@ -278,12 +278,12 @@
       160
     ],
     [
-      "io.github.jmshinhwa",
-      155
+      "com.radarbg",
+      158
     ],
     [
-      "org.aimlds",
-      147
+      "io.github.jmshinhwa",
+      155
     ]
   ]
 }
