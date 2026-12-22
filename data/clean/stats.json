@@ -1,91 +1,91 @@
 {
-  "generatedAt": "2026-12-22T00:12:19.190Z",
+  "generatedAt": "2026-12-22T13:39:53.202Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 379841,
-  "uniqueServers": 101650,
-  "activeServers": 100095,
+  "rawRows": 381980,
+  "uniqueServers": 102302,
+  "activeServers": 100740,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 278191
+    "superseded": 279678
   },
   "fields": {
-    "withDescription": 101650,
-    "withTitleBesidesName": 80027,
-    "withRepository": 61142,
-    "withWebsite": 72976,
-    "withIcon": 24581,
-    "requiresSecrets": 23952
+    "withDescription": 102302,
+    "withTitleBesidesName": 80625,
+    "withRepository": 61429,
+    "withWebsite": 73545,
+    "withIcon": 24783,
+    "requiresSecrets": 24087
   },
   "byStatus": [
     [
       "active",
-      100095
+      100740
     ],
     [
       "deprecated",
-      1555
+      1562
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      67459
+      68002
     ],
     [
       "npm",
-      23117
+      23172
     ],
     [
       "pypi",
-      6370
+      6390
     ],
     [
       "mcpb",
-      2707
+      2735
     ],
     [
       "oci",
-      1567
+      1574
     ],
     [
       "cargo",
-      227
+      230
     ],
     [
       "nuget",
-      203
+      199
     ]
   ],
   "byTransport": [
     [
       "streamable-http",
-      66059
+      66593
     ],
     [
       "stdio",
-      33695
+      33801
     ],
     [
       "sse",
-      1187
+      1186
     ],
     [
       "(none)",
-      709
+      722
     ]
   ],
   "shape": {
-    "remoteOnly": 66750,
-    "packageOnly": 27734,
-    "both": 6457,
-    "neither": 709
+    "remoteOnly": 67280,
+    "packageOnly": 27824,
+    "both": 6476,
+    "neither": 722
   },
   "topVendors": [
     [
       "github.mrfentmen",
-      4398
+      4400
     ],
     [
       "github.sadri-dridi",
@@ -188,6 +188,10 @@
       135
     ],
     [
+      "unitcostlab.api",
+      135
+    ],
+    [
       "universalmcp",
       129
     ],
@@ -198,16 +202,12 @@
     [
       "wishpool",
       125
-    ],
-    [
-      "github.Nero-Engine",
-      122
     ]
   ],
   "topRegistryBaseNamespaces": [
     [
       "io.github.mrfentmen",
-      4398
+      4400
     ],
     [
       "io.github.sadri-dridi",
