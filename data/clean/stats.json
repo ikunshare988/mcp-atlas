@@ -1,86 +1,86 @@
 {
-  "generatedAt": "2026-12-21T14:32:33.009Z",
+  "generatedAt": "2026-12-22T00:12:19.190Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 377982,
-  "uniqueServers": 101115,
-  "activeServers": 99575,
+  "rawRows": 379841,
+  "uniqueServers": 101650,
+  "activeServers": 100095,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 276867
+    "superseded": 278191
   },
   "fields": {
-    "withDescription": 101115,
-    "withTitleBesidesName": 79598,
-    "withRepository": 60804,
-    "withWebsite": 72572,
-    "withIcon": 24417,
-    "requiresSecrets": 23871
+    "withDescription": 101650,
+    "withTitleBesidesName": 80027,
+    "withRepository": 61142,
+    "withWebsite": 72976,
+    "withIcon": 24581,
+    "requiresSecrets": 23952
   },
   "byStatus": [
     [
       "active",
-      99575
+      100095
     ],
     [
       "deprecated",
-      1540
+      1555
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      67010
+      67459
     ],
     [
       "npm",
-      23084
+      23117
     ],
     [
       "pypi",
-      6341
+      6370
     ],
     [
       "mcpb",
-      2694
+      2707
     ],
     [
       "oci",
-      1561
+      1567
     ],
     [
       "cargo",
-      223
+      227
     ],
     [
       "nuget",
-      202
+      203
     ]
   ],
   "byTransport": [
     [
       "streamable-http",
-      65615
+      66059
     ],
     [
       "stdio",
-      33610
+      33695
     ],
     [
       "sse",
-      1188
+      1187
     ],
     [
       "(none)",
-      702
+      709
     ]
   ],
   "shape": {
-    "remoteOnly": 66308,
-    "packageOnly": 27660,
-    "both": 6445,
-    "neither": 702
+    "remoteOnly": 66750,
+    "packageOnly": 27734,
+    "both": 6457,
+    "neither": 709
   },
   "topVendors": [
     [
@@ -148,6 +148,10 @@
       200
     ],
     [
+      "mayleaf",
+      188
+    ],
+    [
       "github.cyanheads",
       177
     ],
@@ -198,10 +202,6 @@
     [
       "github.Nero-Engine",
       122
-    ],
-    [
-      "eliteaiempire",
-      121
     ]
   ],
   "topRegistryBaseNamespaces": [
@@ -270,6 +270,10 @@
       200
     ],
     [
+      "dev.mayleaf",
+      188
+    ],
+    [
       "io.github.cyanheads",
       177
     ],
@@ -280,10 +284,6 @@
     [
       "com.radarbg",
       158
-    ],
-    [
-      "io.github.jmshinhwa",
-      155
     ]
   ]
 }
