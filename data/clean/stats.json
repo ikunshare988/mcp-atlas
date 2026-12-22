@@ -1,86 +1,86 @@
 {
-  "generatedAt": "2026-12-22T13:39:53.202Z",
+  "generatedAt": "2026-12-22T22:51:22.840Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 381980,
-  "uniqueServers": 102302,
-  "activeServers": 100740,
+  "rawRows": 383804,
+  "uniqueServers": 102824,
+  "activeServers": 101256,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 279678
+    "superseded": 280980
   },
   "fields": {
-    "withDescription": 102302,
-    "withTitleBesidesName": 80625,
-    "withRepository": 61429,
-    "withWebsite": 73545,
-    "withIcon": 24783,
-    "requiresSecrets": 24087
+    "withDescription": 102824,
+    "withTitleBesidesName": 81104,
+    "withRepository": 61682,
+    "withWebsite": 73998,
+    "withIcon": 24986,
+    "requiresSecrets": 24164
   },
   "byStatus": [
     [
       "active",
-      100740
+      101256
     ],
     [
       "deprecated",
-      1562
+      1568
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      68002
+      68423
     ],
     [
       "npm",
-      23172
+      23229
     ],
     [
       "pypi",
-      6390
+      6408
     ],
     [
       "mcpb",
-      2735
+      2753
     ],
     [
       "oci",
-      1574
+      1580
     ],
     [
       "cargo",
-      230
+      231
     ],
     [
       "nuget",
-      199
+      200
     ]
   ],
   "byTransport": [
     [
       "streamable-http",
-      66593
+      67007
     ],
     [
       "stdio",
-      33801
+      33902
     ],
     [
       "sse",
-      1186
+      1188
     ],
     [
       "(none)",
-      722
+      727
     ]
   ],
   "shape": {
-    "remoteOnly": 67280,
-    "packageOnly": 27824,
-    "both": 6476,
-    "neither": 722
+    "remoteOnly": 67696,
+    "packageOnly": 27908,
+    "both": 6493,
+    "neither": 727
   },
   "topVendors": [
     [
@@ -153,7 +153,11 @@
     ],
     [
       "github.cyanheads",
-      177
+      187
+    ],
+    [
+      "universalmcp",
+      164
     ],
     [
       "github.Radarbg",
@@ -165,7 +169,7 @@
     ],
     [
       "github.jmshinhwa",
-      155
+      157
     ],
     [
       "aimlds",
@@ -190,10 +194,6 @@
     [
       "unitcostlab.api",
       135
-    ],
-    [
-      "universalmcp",
-      129
     ],
     [
       "github.codespar",
@@ -275,15 +275,15 @@
     ],
     [
       "io.github.cyanheads",
-      177
+      187
+    ],
+    [
+      "app.universalmcp",
+      164
     ],
     [
       "io.github.Radarbg",
       160
-    ],
-    [
-      "com.radarbg",
-      158
     ]
   ]
 }
