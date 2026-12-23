@@ -1,57 +1,57 @@
 {
-  "generatedAt": "2026-12-22T22:51:22.840Z",
+  "generatedAt": "2026-12-23T05:07:58.052Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 383804,
-  "uniqueServers": 102824,
-  "activeServers": 101256,
+  "rawRows": 387020,
+  "uniqueServers": 103119,
+  "activeServers": 101545,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 280980
+    "superseded": 283901
   },
   "fields": {
-    "withDescription": 102824,
-    "withTitleBesidesName": 81104,
-    "withRepository": 61682,
-    "withWebsite": 73998,
-    "withIcon": 24986,
-    "requiresSecrets": 24164
+    "withDescription": 103119,
+    "withTitleBesidesName": 81386,
+    "withRepository": 61809,
+    "withWebsite": 74270,
+    "withIcon": 25062,
+    "requiresSecrets": 24237
   },
   "byStatus": [
     [
       "active",
-      101256
+      101545
     ],
     [
       "deprecated",
-      1568
+      1574
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      68423
+      68645
     ],
     [
       "npm",
-      23229
+      23270
     ],
     [
       "pypi",
-      6408
+      6419
     ],
     [
       "mcpb",
-      2753
+      2766
     ],
     [
       "oci",
-      1580
+      1586
     ],
     [
       "cargo",
-      231
+      233
     ],
     [
       "nuget",
@@ -61,11 +61,11 @@
   "byTransport": [
     [
       "streamable-http",
-      67007
+      67229
     ],
     [
       "stdio",
-      33902
+      33974
     ],
     [
       "sse",
@@ -73,14 +73,14 @@
     ],
     [
       "(none)",
-      727
+      728
     ]
   ],
   "shape": {
-    "remoteOnly": 67696,
-    "packageOnly": 27908,
-    "both": 6493,
-    "neither": 727
+    "remoteOnly": 67917,
+    "packageOnly": 27934,
+    "both": 6540,
+    "neither": 728
   },
   "topVendors": [
     [
@@ -93,7 +93,7 @@
     ],
     [
       "github.pipeworx-io",
-      2223
+      2254
     ],
     [
       "usefulapi",
@@ -128,12 +128,12 @@
       354
     ],
     [
-      "a2awire",
-      235
+      "mcpstamp.www",
+      247
     ],
     [
-      "mcpstamp.www",
-      225
+      "a2awire",
+      235
     ],
     [
       "smithery",
@@ -215,7 +215,7 @@
     ],
     [
       "io.github.pipeworx-io",
-      2223
+      2254
     ],
     [
       "io.usefulapi",
@@ -250,12 +250,12 @@
       354
     ],
     [
-      "com.a2awire",
-      235
+      "com.mcpstamp.www",
+      247
     ],
     [
-      "com.mcpstamp.www",
-      225
+      "com.a2awire",
+      235
     ],
     [
       "ai.smithery",
