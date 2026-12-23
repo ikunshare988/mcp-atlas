@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-23T05:07:58.052Z",
+  "generatedAt": "2026-12-23T13:19:17.029Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 387020,
-  "uniqueServers": 103119,
-  "activeServers": 101545,
+  "rawRows": 388576,
+  "uniqueServers": 103454,
+  "activeServers": 101874,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 283901
+    "superseded": 285122
   },
   "fields": {
-    "withDescription": 103119,
-    "withTitleBesidesName": 81386,
-    "withRepository": 61809,
-    "withWebsite": 74270,
-    "withIcon": 25062,
-    "requiresSecrets": 24237
+    "withDescription": 103454,
+    "withTitleBesidesName": 81702,
+    "withRepository": 61937,
+    "withWebsite": 74572,
+    "withIcon": 25171,
+    "requiresSecrets": 24305
   },
   "byStatus": [
     [
       "active",
-      101545
+      101874
     ],
     [
       "deprecated",
-      1574
+      1580
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      68645
+      68915
     ],
     [
       "npm",
-      23270
+      23307
     ],
     [
       "pypi",
-      6419
+      6436
     ],
     [
       "mcpb",
-      2766
+      2773
     ],
     [
       "oci",
-      1586
+      1590
     ],
     [
       "cargo",
@@ -61,11 +61,11 @@
   "byTransport": [
     [
       "streamable-http",
-      67229
+      67494
     ],
     [
       "stdio",
-      33974
+      34039
     ],
     [
       "sse",
@@ -73,14 +73,14 @@
     ],
     [
       "(none)",
-      728
+      733
     ]
   ],
   "shape": {
-    "remoteOnly": 67917,
-    "packageOnly": 27934,
-    "both": 6540,
-    "neither": 728
+    "remoteOnly": 68182,
+    "packageOnly": 27987,
+    "both": 6552,
+    "neither": 733
   },
   "topVendors": [
     [
@@ -129,7 +129,7 @@
     ],
     [
       "mcpstamp.www",
-      247
+      256
     ],
     [
       "a2awire",
@@ -251,7 +251,7 @@
     ],
     [
       "com.mcpstamp.www",
-      247
+      256
     ],
     [
       "com.a2awire",
