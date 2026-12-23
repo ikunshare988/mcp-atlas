@@ -1,86 +1,86 @@
 {
-  "generatedAt": "2026-12-23T13:19:17.029Z",
+  "generatedAt": "2026-12-23T22:41:10.518Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 388576,
-  "uniqueServers": 103454,
-  "activeServers": 101874,
+  "rawRows": 390515,
+  "uniqueServers": 103951,
+  "activeServers": 102359,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 285122
+    "superseded": 286564
   },
   "fields": {
-    "withDescription": 103454,
-    "withTitleBesidesName": 81702,
-    "withRepository": 61937,
-    "withWebsite": 74572,
-    "withIcon": 25171,
-    "requiresSecrets": 24305
+    "withDescription": 103951,
+    "withTitleBesidesName": 82183,
+    "withRepository": 62119,
+    "withWebsite": 75034,
+    "withIcon": 25350,
+    "requiresSecrets": 24373
   },
   "byStatus": [
     [
       "active",
-      101874
+      102359
     ],
     [
       "deprecated",
-      1580
+      1592
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      68915
+      69349
     ],
     [
       "npm",
-      23307
+      23341
     ],
     [
       "pypi",
-      6436
+      6449
     ],
     [
       "mcpb",
-      2773
+      2782
     ],
     [
       "oci",
-      1590
+      1595
     ],
     [
       "cargo",
-      233
+      234
     ],
     [
       "nuget",
-      200
+      201
     ]
   ],
   "byTransport": [
     [
       "streamable-http",
-      67494
+      67916
     ],
     [
       "stdio",
-      34039
+      34101
     ],
     [
       "sse",
-      1188
+      1189
     ],
     [
       "(none)",
-      733
+      745
     ]
   ],
   "shape": {
-    "remoteOnly": 68182,
-    "packageOnly": 27987,
-    "both": 6552,
-    "neither": 733
+    "remoteOnly": 68604,
+    "packageOnly": 28039,
+    "both": 6563,
+    "neither": 745
   },
   "topVendors": [
     [
@@ -97,7 +97,7 @@
     ],
     [
       "usefulapi",
-      2069
+      2082
     ],
     [
       "github.mcp-dir",
@@ -219,7 +219,7 @@
     ],
     [
       "io.usefulapi",
-      2069
+      2082
     ],
     [
       "io.github.mcp-dir",
