@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-24T13:27:10.014Z",
+  "generatedAt": "2026-12-24T22:36:45.595Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 393139,
-  "uniqueServers": 104663,
-  "activeServers": 103062,
+  "rawRows": 394698,
+  "uniqueServers": 105177,
+  "activeServers": 103570,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 288476
+    "superseded": 289521
   },
   "fields": {
-    "withDescription": 104663,
-    "withTitleBesidesName": 82847,
-    "withRepository": 62408,
-    "withWebsite": 75692,
-    "withIcon": 25581,
-    "requiresSecrets": 24498
+    "withDescription": 105177,
+    "withTitleBesidesName": 83342,
+    "withRepository": 62591,
+    "withWebsite": 76178,
+    "withIcon": 25766,
+    "requiresSecrets": 24606
   },
   "byStatus": [
     [
       "active",
-      103062
+      103570
     ],
     [
       "deprecated",
-      1601
+      1607
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      69933
+      70356
     ],
     [
       "npm",
-      23401
+      23441
     ],
     [
       "pypi",
-      6475
+      6494
     ],
     [
       "mcpb",
-      2816
+      2834
     ],
     [
       "oci",
-      1603
+      1617
     ],
     [
       "cargo",
@@ -61,11 +61,11 @@
   "byTransport": [
     [
       "streamable-http",
-      68491
+      68909
     ],
     [
       "stdio",
-      34230
+      34320
     ],
     [
       "sse",
@@ -73,14 +73,14 @@
     ],
     [
       "(none)",
-      752
+      758
     ]
   ],
   "shape": {
-    "remoteOnly": 69181,
-    "packageOnly": 28144,
-    "both": 6586,
-    "neither": 752
+    "remoteOnly": 69598,
+    "packageOnly": 28213,
+    "both": 6608,
+    "neither": 758
   },
   "topVendors": [
     [
@@ -149,7 +149,7 @@
     ],
     [
       "github.cyanheads",
-      193
+      197
     ],
     [
       "mayleaf",
@@ -271,7 +271,7 @@
     ],
     [
       "io.github.cyanheads",
-      193
+      197
     ],
     [
       "dev.mayleaf",
