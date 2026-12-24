@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-23T22:41:10.518Z",
+  "generatedAt": "2026-12-24T05:16:24.600Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 390515,
-  "uniqueServers": 103951,
-  "activeServers": 102359,
+  "rawRows": 391607,
+  "uniqueServers": 104262,
+  "activeServers": 102668,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 286564
+    "superseded": 287345
   },
   "fields": {
-    "withDescription": 103951,
-    "withTitleBesidesName": 82183,
-    "withRepository": 62119,
-    "withWebsite": 75034,
-    "withIcon": 25350,
-    "requiresSecrets": 24373
+    "withDescription": 104262,
+    "withTitleBesidesName": 82478,
+    "withRepository": 62238,
+    "withWebsite": 75322,
+    "withIcon": 25465,
+    "requiresSecrets": 24432
   },
   "byStatus": [
     [
       "active",
-      102359
+      102668
     ],
     [
       "deprecated",
-      1592
+      1594
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      69349
+      69601
     ],
     [
       "npm",
-      23341
+      23361
     ],
     [
       "pypi",
-      6449
+      6465
     ],
     [
       "mcpb",
-      2782
+      2800
     ],
     [
       "oci",
-      1595
+      1600
     ],
     [
       "cargo",
@@ -61,11 +61,11 @@
   "byTransport": [
     [
       "streamable-http",
-      67916
+      68168
     ],
     [
       "stdio",
-      34101
+      34160
     ],
     [
       "sse",
@@ -77,9 +77,9 @@
     ]
   ],
   "shape": {
-    "remoteOnly": 68604,
-    "packageOnly": 28039,
-    "both": 6563,
+    "remoteOnly": 68856,
+    "packageOnly": 28086,
+    "both": 6575,
     "neither": 745
   },
   "topVendors": [
@@ -101,7 +101,7 @@
     ],
     [
       "github.mcp-dir",
-      1129
+      1130
     ],
     [
       "github.CloudCorpRecords",
@@ -223,7 +223,7 @@
     ],
     [
       "io.github.mcp-dir",
-      1129
+      1130
     ],
     [
       "io.github.CloudCorpRecords",
