@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-24T05:16:24.600Z",
+  "generatedAt": "2026-12-24T13:27:10.014Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 391607,
-  "uniqueServers": 104262,
-  "activeServers": 102668,
+  "rawRows": 393139,
+  "uniqueServers": 104663,
+  "activeServers": 103062,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 287345
+    "superseded": 288476
   },
   "fields": {
-    "withDescription": 104262,
-    "withTitleBesidesName": 82478,
-    "withRepository": 62238,
-    "withWebsite": 75322,
-    "withIcon": 25465,
-    "requiresSecrets": 24432
+    "withDescription": 104663,
+    "withTitleBesidesName": 82847,
+    "withRepository": 62408,
+    "withWebsite": 75692,
+    "withIcon": 25581,
+    "requiresSecrets": 24498
   },
   "byStatus": [
     [
       "active",
-      102668
+      103062
     ],
     [
       "deprecated",
-      1594
+      1601
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      69601
+      69933
     ],
     [
       "npm",
-      23361
+      23401
     ],
     [
       "pypi",
-      6465
+      6475
     ],
     [
       "mcpb",
-      2800
+      2816
     ],
     [
       "oci",
-      1600
+      1603
     ],
     [
       "cargo",
@@ -61,26 +61,26 @@
   "byTransport": [
     [
       "streamable-http",
-      68168
+      68491
     ],
     [
       "stdio",
-      34160
+      34230
     ],
     [
       "sse",
-      1189
+      1190
     ],
     [
       "(none)",
-      745
+      752
     ]
   ],
   "shape": {
-    "remoteOnly": 68856,
-    "packageOnly": 28086,
-    "both": 6575,
-    "neither": 745
+    "remoteOnly": 69181,
+    "packageOnly": 28144,
+    "both": 6586,
+    "neither": 752
   },
   "topVendors": [
     [
@@ -113,7 +113,7 @@
     ],
     [
       "apick",
-      626
+      632
     ],
     [
       "cotlet",
@@ -129,7 +129,7 @@
     ],
     [
       "mcpstamp.www",
-      256
+      268
     ],
     [
       "a2awire",
@@ -148,12 +148,12 @@
       200
     ],
     [
-      "mayleaf",
-      188
+      "github.cyanheads",
+      193
     ],
     [
-      "github.cyanheads",
-      187
+      "mayleaf",
+      188
     ],
     [
       "universalmcp",
@@ -235,7 +235,7 @@
     ],
     [
       "app.apick",
-      626
+      632
     ],
     [
       "dev.cotlet",
@@ -251,7 +251,7 @@
     ],
     [
       "com.mcpstamp.www",
-      256
+      268
     ],
     [
       "com.a2awire",
@@ -270,12 +270,12 @@
       200
     ],
     [
-      "dev.mayleaf",
-      188
+      "io.github.cyanheads",
+      193
     ],
     [
-      "io.github.cyanheads",
-      187
+      "dev.mayleaf",
+      188
     ],
     [
       "app.universalmcp",

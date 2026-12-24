@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-24T05:16:30.108Z",
-  "total": 104262,
-  "unclassified": 46744,
+  "generatedAt": "2026-12-24T13:27:14.539Z",
+  "total": 104663,
+  "unclassified": 46923,
   "byTier": {
-    "remote-nosecret": 56998,
-    "needs-cred": 24432,
-    "pkg-nosecret": 22087,
-    "meta-only": 745
+    "remote-nosecret": 57284,
+    "needs-cred": 24498,
+    "pkg-nosecret": 22129,
+    "meta-only": 752
   },
   "domains": [
     {
       "id": "web-search",
       "name": "联网搜索",
       "family": "网页与信息获取",
-      "count": 10867,
+      "count": 10907,
       "tierMix": {
-        "remote-nosecret": 6453,
-        "needs-cred": 2322,
-        "pkg-nosecret": 2048,
+        "remote-nosecret": 6483,
+        "needs-cred": 2326,
+        "pkg-nosecret": 2054,
         "meta-only": 44
       },
       "topVendors": [
@@ -67,10 +67,10 @@
       "id": "utility-general",
       "name": "通用工具",
       "family": "工具平台",
-      "count": 6817,
+      "count": 6836,
       "tierMix": {
-        "pkg-nosecret": 3199,
-        "remote-nosecret": 2644,
+        "pkg-nosecret": 3201,
+        "remote-nosecret": 2661,
         "needs-cred": 938,
         "meta-only": 36
       },
@@ -121,11 +121,11 @@
       "id": "media-av",
       "name": "音视频与多媒体",
       "family": "内容创作",
-      "count": 4373,
+      "count": 4400,
       "tierMix": {
-        "remote-nosecret": 2188,
-        "needs-cred": 1532,
-        "pkg-nosecret": 616,
+        "remote-nosecret": 2198,
+        "needs-cred": 1543,
+        "pkg-nosecret": 622,
         "meta-only": 37
       },
       "topVendors": [
@@ -175,12 +175,12 @@
       "id": "ai-ml",
       "name": "AI 与模型服务",
       "family": "AI 与知识",
-      "count": 4350,
+      "count": 4371,
       "tierMix": {
-        "remote-nosecret": 2026,
-        "pkg-nosecret": 1186,
-        "needs-cred": 1083,
-        "meta-only": 55
+        "remote-nosecret": 2042,
+        "pkg-nosecret": 1188,
+        "needs-cred": 1085,
+        "meta-only": 56
       },
       "topVendors": [
         [
@@ -229,11 +229,11 @@
       "id": "finance-payment",
       "name": "金融与支付",
       "family": "业务行业",
-      "count": 4303,
+      "count": 4318,
       "tierMix": {
-        "remote-nosecret": 2664,
-        "needs-cred": 1149,
-        "pkg-nosecret": 466,
+        "remote-nosecret": 2675,
+        "needs-cred": 1154,
+        "pkg-nosecret": 465,
         "meta-only": 24
       },
       "topVendors": [
@@ -283,10 +283,10 @@
       "id": "maps-location",
       "name": "地图与位置",
       "family": "业务行业",
-      "count": 2892,
+      "count": 2904,
       "tierMix": {
-        "remote-nosecret": 1732,
-        "needs-cred": 689,
+        "remote-nosecret": 1743,
+        "needs-cred": 690,
         "pkg-nosecret": 462,
         "meta-only": 9
       },
@@ -337,10 +337,10 @@
       "id": "regulated-domain",
       "name": "医疗法律政务",
       "family": "AI 与知识",
-      "count": 2837,
+      "count": 2844,
       "tierMix": {
-        "remote-nosecret": 1647,
-        "needs-cred": 720,
+        "remote-nosecret": 1651,
+        "needs-cred": 723,
         "pkg-nosecret": 455,
         "meta-only": 15
       },
@@ -391,11 +391,11 @@
       "id": "mcp-platform",
       "name": "MCP 平台与聚合",
       "family": "工具平台",
-      "count": 2644,
+      "count": 2659,
       "tierMix": {
-        "remote-nosecret": 1450,
+        "remote-nosecret": 1461,
         "needs-cred": 685,
-        "pkg-nosecret": 480,
+        "pkg-nosecret": 484,
         "meta-only": 29
       },
       "topVendors": [
@@ -445,11 +445,11 @@
       "id": "security",
       "name": "安全与合规",
       "family": "云与运维",
-      "count": 2502,
+      "count": 2516,
       "tierMix": {
-        "remote-nosecret": 1261,
-        "needs-cred": 615,
-        "pkg-nosecret": 608,
+        "remote-nosecret": 1274,
+        "needs-cred": 614,
+        "pkg-nosecret": 610,
         "meta-only": 18
       },
       "topVendors": [
@@ -460,6 +460,10 @@
         [
           "github.theluckystrike",
           40
+        ],
+        [
+          "mcpstamp.www",
+          24
         ],
         [
           "a2awire",
@@ -482,10 +486,6 @@
           19
         ],
         [
-          "mcpstamp.www",
-          18
-        ],
-        [
           "github.WYRE-AI",
           17
         ],
@@ -499,11 +499,11 @@
       "id": "email",
       "name": "邮件",
       "family": "协作办公",
-      "count": 2414,
+      "count": 2427,
       "tierMix": {
-        "remote-nosecret": 1292,
+        "remote-nosecret": 1304,
         "needs-cred": 894,
-        "pkg-nosecret": 219,
+        "pkg-nosecret": 220,
         "meta-only": 9
       },
       "topVendors": [
@@ -553,10 +553,10 @@
       "id": "blockchain-web3",
       "name": "区块链与 Web3",
       "family": "系统与设备",
-      "count": 1998,
+      "count": 2004,
       "tierMix": {
-        "remote-nosecret": 1179,
-        "needs-cred": 491,
+        "remote-nosecret": 1183,
+        "needs-cred": 493,
         "pkg-nosecret": 318,
         "meta-only": 10
       },
@@ -607,11 +607,11 @@
       "id": "commerce-crm",
       "name": "电商与 CRM",
       "family": "业务行业",
-      "count": 1978,
+      "count": 1989,
       "tierMix": {
-        "remote-nosecret": 1287,
-        "needs-cred": 540,
-        "pkg-nosecret": 139,
+        "remote-nosecret": 1294,
+        "needs-cred": 543,
+        "pkg-nosecret": 140,
         "meta-only": 12
       },
       "topVendors": [
@@ -661,10 +661,10 @@
       "id": "calendar-time",
       "name": "日历与时间",
       "family": "协作办公",
-      "count": 1610,
+      "count": 1616,
       "tierMix": {
-        "remote-nosecret": 1058,
-        "needs-cred": 320,
+        "remote-nosecret": 1065,
+        "needs-cred": 319,
         "pkg-nosecret": 226,
         "meta-only": 6
       },
@@ -715,12 +715,12 @@
       "id": "docs-knowledge",
       "name": "文档与知识库",
       "family": "协作办公",
-      "count": 1589,
+      "count": 1594,
       "tierMix": {
-        "remote-nosecret": 719,
+        "remote-nosecret": 721,
         "pkg-nosecret": 457,
-        "needs-cred": 398,
-        "meta-only": 15
+        "needs-cred": 400,
+        "meta-only": 16
       },
       "topVendors": [
         [
@@ -769,10 +769,10 @@
       "id": "office-files",
       "name": "办公文件",
       "family": "协作办公",
-      "count": 1573,
+      "count": 1576,
       "tierMix": {
-        "remote-nosecret": 689,
-        "needs-cred": 502,
+        "remote-nosecret": 690,
+        "needs-cred": 504,
         "pkg-nosecret": 378,
         "meta-only": 4
       },
@@ -783,7 +783,7 @@
         ],
         [
           "apick",
-          23
+          24
         ],
         [
           "github.CloudCorpRecords",
@@ -823,11 +823,11 @@
       "id": "observability",
       "name": "监控日志与可观测",
       "family": "云与运维",
-      "count": 1542,
+      "count": 1549,
       "tierMix": {
-        "remote-nosecret": 794,
-        "needs-cred": 461,
-        "pkg-nosecret": 274,
+        "remote-nosecret": 797,
+        "needs-cred": 464,
+        "pkg-nosecret": 275,
         "meta-only": 13
       },
       "topVendors": [
@@ -877,11 +877,11 @@
       "id": "memory-knowledge",
       "name": "记忆与知识图谱",
       "family": "AI 与知识",
-      "count": 1425,
+      "count": 1428,
       "tierMix": {
-        "remote-nosecret": 625,
-        "pkg-nosecret": 394,
-        "needs-cred": 392,
+        "remote-nosecret": 628,
+        "pkg-nosecret": 395,
+        "needs-cred": 391,
         "meta-only": 14
       },
       "topVendors": [
@@ -931,17 +931,17 @@
       "id": "web-scraping",
       "name": "网页抓取解析",
       "family": "网页与信息获取",
-      "count": 1416,
+      "count": 1422,
       "tierMix": {
-        "needs-cred": 809,
-        "remote-nosecret": 468,
+        "needs-cred": 813,
+        "remote-nosecret": 470,
         "pkg-nosecret": 134,
         "meta-only": 5
       },
       "topVendors": [
         [
           "github.benthepythondev00",
-          65
+          66
         ],
         [
           "workers.pomlabs.pom-data-api",
@@ -987,10 +987,10 @@
       "family": "数据与存储",
       "count": 1404,
       "tierMix": {
-        "remote-nosecret": 768,
-        "needs-cred": 450,
-        "pkg-nosecret": 184,
-        "meta-only": 2
+        "remote-nosecret": 769,
+        "needs-cred": 449,
+        "pkg-nosecret": 183,
+        "meta-only": 3
       },
       "topVendors": [
         [
@@ -1039,10 +1039,10 @@
       "id": "code-analysis",
       "name": "代码分析与质量",
       "family": "代码与研发",
-      "count": 1400,
+      "count": 1402,
       "tierMix": {
         "pkg-nosecret": 1053,
-        "remote-nosecret": 237,
+        "remote-nosecret": 239,
         "needs-cred": 103,
         "meta-only": 7
       },
@@ -1093,10 +1093,10 @@
       "id": "vcs-code",
       "name": "代码托管与版本控制",
       "family": "代码与研发",
-      "count": 1143,
+      "count": 1146,
       "tierMix": {
-        "pkg-nosecret": 432,
-        "remote-nosecret": 395,
+        "pkg-nosecret": 433,
+        "remote-nosecret": 397,
         "needs-cred": 299,
         "meta-only": 17
       },
@@ -1147,11 +1147,11 @@
       "id": "browser-automation",
       "name": "浏览器自动化",
       "family": "网页与信息获取",
-      "count": 1111,
+      "count": 1121,
       "tierMix": {
-        "pkg-nosecret": 469,
-        "remote-nosecret": 374,
-        "needs-cred": 242,
+        "pkg-nosecret": 473,
+        "remote-nosecret": 378,
+        "needs-cred": 244,
         "meta-only": 26
       },
       "topVendors": [
@@ -1201,10 +1201,10 @@
       "id": "communication-im",
       "name": "即时通讯",
       "family": "协作办公",
-      "count": 1050,
+      "count": 1053,
       "tierMix": {
-        "remote-nosecret": 537,
-        "needs-cred": 355,
+        "remote-nosecret": 538,
+        "needs-cred": 357,
         "pkg-nosecret": 143,
         "meta-only": 15
       },
@@ -1257,8 +1257,8 @@
       "family": "代码与研发",
       "count": 1042,
       "tierMix": {
-        "remote-nosecret": 533,
-        "needs-cred": 315,
+        "remote-nosecret": 534,
+        "needs-cred": 314,
         "pkg-nosecret": 183,
         "meta-only": 11
       },
@@ -1309,11 +1309,11 @@
       "id": "database-relational",
       "name": "关系型数据库",
       "family": "数据与存储",
-      "count": 1013,
+      "count": 1018,
       "tierMix": {
-        "pkg-nosecret": 415,
-        "needs-cred": 335,
-        "remote-nosecret": 252,
+        "pkg-nosecret": 418,
+        "needs-cred": 336,
+        "remote-nosecret": 253,
         "meta-only": 11
       },
       "topVendors": [
@@ -1363,9 +1363,9 @@
       "id": "research-academic",
       "name": "学术与科研",
       "family": "AI 与知识",
-      "count": 969,
+      "count": 975,
       "tierMix": {
-        "remote-nosecret": 469,
+        "remote-nosecret": 475,
         "needs-cred": 300,
         "pkg-nosecret": 191,
         "meta-only": 9
@@ -1417,12 +1417,12 @@
       "id": "terminal-shell",
       "name": "终端与系统命令",
       "family": "系统与设备",
-      "count": 874,
+      "count": 879,
       "tierMix": {
-        "remote-nosecret": 353,
-        "pkg-nosecret": 337,
-        "needs-cred": 170,
-        "meta-only": 14
+        "remote-nosecret": 354,
+        "pkg-nosecret": 339,
+        "needs-cred": 171,
+        "meta-only": 15
       },
       "topVendors": [
         [
@@ -1471,9 +1471,9 @@
       "id": "education",
       "name": "教育",
       "family": "AI 与知识",
-      "count": 860,
+      "count": 861,
       "tierMix": {
-        "remote-nosecret": 599,
+        "remote-nosecret": 600,
         "pkg-nosecret": 162,
         "needs-cred": 86,
         "meta-only": 13
@@ -1579,11 +1579,11 @@
       "id": "cloud-infra",
       "name": "云平台与基础设施",
       "family": "云与运维",
-      "count": 725,
+      "count": 731,
       "tierMix": {
-        "remote-nosecret": 269,
+        "remote-nosecret": 272,
         "pkg-nosecret": 249,
-        "needs-cred": 194,
+        "needs-cred": 197,
         "meta-only": 13
       },
       "topVendors": [
@@ -1593,7 +1593,7 @@
         ],
         [
           "mcpstamp.www",
-          16
+          18
         ],
         [
           "github.CloudCorpRecords",
@@ -1633,11 +1633,11 @@
       "id": "screen-desktop",
       "name": "屏幕与桌面控制",
       "family": "系统与设备",
-      "count": 677,
+      "count": 678,
       "tierMix": {
         "pkg-nosecret": 255,
         "needs-cred": 219,
-        "remote-nosecret": 188,
+        "remote-nosecret": 189,
         "meta-only": 15
       },
       "topVendors": [
@@ -1687,11 +1687,11 @@
       "id": "package-registry",
       "name": "包管理",
       "family": "代码与研发",
-      "count": 672,
+      "count": 676,
       "tierMix": {
         "pkg-nosecret": 274,
-        "remote-nosecret": 249,
-        "needs-cred": 141,
+        "remote-nosecret": 252,
+        "needs-cred": 142,
         "meta-only": 8
       },
       "topVendors": [
@@ -1741,11 +1741,11 @@
       "id": "iot-hardware",
       "name": "IoT 与硬件",
       "family": "系统与设备",
-      "count": 496,
+      "count": 498,
       "tierMix": {
-        "remote-nosecret": 257,
+        "remote-nosecret": 260,
         "pkg-nosecret": 124,
-        "needs-cred": 112,
+        "needs-cred": 111,
         "meta-only": 3
       },
       "topVendors": [
@@ -1849,10 +1849,10 @@
       "id": "filesystem-storage",
       "name": "文件与对象存储",
       "family": "数据与存储",
-      "count": 244,
+      "count": 243,
       "tierMix": {
-        "pkg-nosecret": 94,
-        "needs-cred": 74,
+        "pkg-nosecret": 92,
+        "needs-cred": 75,
         "remote-nosecret": 73,
         "meta-only": 3
       },
@@ -2006,6 +2006,6 @@
       ]
     }
   ],
-  "cloneGroups": 99,
+  "cloneGroups": 98,
   "emptyDescCount": 555
 }
