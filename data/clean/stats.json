@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-25T05:00:42.811Z",
+  "generatedAt": "2026-12-25T13:17:36.001Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 395550,
-  "uniqueServers": 105354,
-  "activeServers": 103736,
+  "rawRows": 397450,
+  "uniqueServers": 105758,
+  "activeServers": 104137,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 290196
+    "superseded": 291692
   },
   "fields": {
-    "withDescription": 105354,
-    "withTitleBesidesName": 83578,
-    "withRepository": 62634,
-    "withWebsite": 76412,
-    "withIcon": 25843,
-    "requiresSecrets": 24679
+    "withDescription": 105758,
+    "withTitleBesidesName": 83952,
+    "withRepository": 62797,
+    "withWebsite": 76784,
+    "withIcon": 26007,
+    "requiresSecrets": 24756
   },
   "byStatus": [
     [
       "active",
-      103736
+      104137
     ],
     [
       "deprecated",
-      1618
+      1621
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      70458
+      70789
     ],
     [
       "npm",
-      23486
+      23533
     ],
     [
       "pypi",
-      6510
+      6523
     ],
     [
       "mcpb",
-      2838
+      2848
     ],
     [
       "oci",
-      1627
+      1629
     ],
     [
       "cargo",
@@ -55,32 +55,32 @@
     ],
     [
       "nuget",
-      201
+      202
     ]
   ],
   "byTransport": [
     [
       "streamable-http",
-      69007
+      69334
     ],
     [
       "stdio",
-      34396
+      34469
     ],
     [
       "sse",
-      1189
+      1190
     ],
     [
       "(none)",
-      762
+      765
     ]
   ],
   "shape": {
-    "remoteOnly": 69696,
-    "packageOnly": 28259,
-    "both": 6637,
-    "neither": 762
+    "remoteOnly": 70024,
+    "packageOnly": 28322,
+    "both": 6647,
+    "neither": 765
   },
   "topVendors": [
     [
@@ -113,7 +113,7 @@
     ],
     [
       "apick",
-      632
+      637
     ],
     [
       "cotlet",
@@ -188,16 +188,16 @@
       141
     ],
     [
+      "github.benthepythondev00",
+      136
+    ],
+    [
       "textforagents",
       135
     ],
     [
       "unitcostlab.api",
       135
-    ],
-    [
-      "github.benthepythondev00",
-      132
     ],
     [
       "github.codespar",
@@ -235,7 +235,7 @@
     ],
     [
       "app.apick",
-      632
+      637
     ],
     [
       "dev.cotlet",
