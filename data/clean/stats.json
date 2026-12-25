@@ -1,86 +1,86 @@
 {
-  "generatedAt": "2026-12-25T13:17:36.001Z",
+  "generatedAt": "2026-12-25T22:35:48.704Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 397450,
-  "uniqueServers": 105758,
-  "activeServers": 104137,
+  "rawRows": 399185,
+  "uniqueServers": 106200,
+  "activeServers": 104576,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 291692
+    "superseded": 292985
   },
   "fields": {
-    "withDescription": 105758,
-    "withTitleBesidesName": 83952,
-    "withRepository": 62797,
-    "withWebsite": 76784,
-    "withIcon": 26007,
-    "requiresSecrets": 24756
+    "withDescription": 106200,
+    "withTitleBesidesName": 84381,
+    "withRepository": 62895,
+    "withWebsite": 77178,
+    "withIcon": 26260,
+    "requiresSecrets": 24862
   },
   "byStatus": [
     [
       "active",
-      104137
+      104576
     ],
     [
       "deprecated",
-      1621
+      1624
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      70789
+      71106
     ],
     [
       "npm",
-      23533
+      23588
     ],
     [
       "pypi",
-      6523
+      6545
     ],
     [
       "mcpb",
-      2848
+      2876
     ],
     [
       "oci",
-      1629
+      1644
     ],
     [
       "cargo",
-      234
+      238
     ],
     [
       "nuget",
-      202
+      203
     ]
   ],
   "byTransport": [
     [
       "streamable-http",
-      69334
+      69650
     ],
     [
       "stdio",
-      34469
+      34592
     ],
     [
       "sse",
-      1190
+      1185
     ],
     [
       "(none)",
-      765
+      773
     ]
   ],
   "shape": {
-    "remoteOnly": 70024,
-    "packageOnly": 28322,
-    "both": 6647,
-    "neither": 765
+    "remoteOnly": 70333,
+    "packageOnly": 28423,
+    "both": 6671,
+    "neither": 773
   },
   "topVendors": [
     [
@@ -164,12 +164,16 @@
       160
     ],
     [
+      "github.jmshinhwa",
+      159
+    ],
+    [
       "radarbg",
       158
     ],
     [
-      "github.jmshinhwa",
-      157
+      "github.benthepythondev00",
+      149
     ],
     [
       "aimlds",
@@ -186,10 +190,6 @@
     [
       "github.CYAN-ECLIPSE-TECHNOLOGIES-LLC",
       141
-    ],
-    [
-      "github.benthepythondev00",
-      136
     ],
     [
       "textforagents",
