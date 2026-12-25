@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-24T22:36:45.595Z",
+  "generatedAt": "2026-12-25T05:00:42.811Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 394698,
-  "uniqueServers": 105177,
-  "activeServers": 103570,
+  "rawRows": 395550,
+  "uniqueServers": 105354,
+  "activeServers": 103736,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 289521
+    "superseded": 290196
   },
   "fields": {
-    "withDescription": 105177,
-    "withTitleBesidesName": 83342,
-    "withRepository": 62591,
-    "withWebsite": 76178,
-    "withIcon": 25766,
-    "requiresSecrets": 24606
+    "withDescription": 105354,
+    "withTitleBesidesName": 83578,
+    "withRepository": 62634,
+    "withWebsite": 76412,
+    "withIcon": 25843,
+    "requiresSecrets": 24679
   },
   "byStatus": [
     [
       "active",
-      103570
+      103736
     ],
     [
       "deprecated",
-      1607
+      1618
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      70356
+      70458
     ],
     [
       "npm",
-      23441
+      23486
     ],
     [
       "pypi",
-      6494
+      6510
     ],
     [
       "mcpb",
-      2834
+      2838
     ],
     [
       "oci",
-      1617
+      1627
     ],
     [
       "cargo",
@@ -61,31 +61,31 @@
   "byTransport": [
     [
       "streamable-http",
-      68909
+      69007
     ],
     [
       "stdio",
-      34320
+      34396
     ],
     [
       "sse",
-      1190
+      1189
     ],
     [
       "(none)",
-      758
+      762
     ]
   ],
   "shape": {
-    "remoteOnly": 69598,
-    "packageOnly": 28213,
-    "both": 6608,
-    "neither": 758
+    "remoteOnly": 69696,
+    "packageOnly": 28259,
+    "both": 6637,
+    "neither": 762
   },
   "topVendors": [
     [
       "github.mrfentmen",
-      4400
+      4409
     ],
     [
       "github.sadri-dridi",
@@ -93,7 +93,7 @@
     ],
     [
       "github.pipeworx-io",
-      2254
+      2274
     ],
     [
       "usefulapi",
@@ -137,7 +137,7 @@
     ],
     [
       "smithery",
-      213
+      211
     ],
     [
       "github.J0401",
@@ -185,7 +185,7 @@
     ],
     [
       "github.CYAN-ECLIPSE-TECHNOLOGIES-LLC",
-      143
+      141
     ],
     [
       "textforagents",
@@ -196,18 +196,18 @@
       135
     ],
     [
-      "github.codespar",
-      127
+      "github.benthepythondev00",
+      132
     ],
     [
-      "wishpool",
-      125
+      "github.codespar",
+      127
     ]
   ],
   "topRegistryBaseNamespaces": [
     [
       "io.github.mrfentmen",
-      4400
+      4409
     ],
     [
       "io.github.sadri-dridi",
@@ -215,7 +215,7 @@
     ],
     [
       "io.github.pipeworx-io",
-      2254
+      2274
     ],
     [
       "io.usefulapi",
@@ -259,7 +259,7 @@
     ],
     [
       "ai.smithery",
-      213
+      211
     ],
     [
       "io.github.J0401",
