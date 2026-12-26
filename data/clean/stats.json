@@ -1,57 +1,57 @@
 {
-  "generatedAt": "2026-12-26T12:38:17.841Z",
+  "generatedAt": "2026-12-26T21:31:25.489Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 401297,
-  "uniqueServers": 106798,
-  "activeServers": 105165,
+  "rawRows": 402858,
+  "uniqueServers": 107298,
+  "activeServers": 105658,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 294499
+    "superseded": 295560
   },
   "fields": {
-    "withDescription": 106798,
-    "withTitleBesidesName": 84953,
-    "withRepository": 63155,
-    "withWebsite": 77705,
-    "withIcon": 26436,
-    "requiresSecrets": 24969
+    "withDescription": 107298,
+    "withTitleBesidesName": 85427,
+    "withRepository": 63355,
+    "withWebsite": 78152,
+    "withIcon": 26590,
+    "requiresSecrets": 25070
   },
   "byStatus": [
     [
       "active",
-      105165
+      105658
     ],
     [
       "deprecated",
-      1633
+      1640
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      71576
+      71982
     ],
     [
       "npm",
-      23638
+      23681
     ],
     [
       "pypi",
-      6569
+      6584
     ],
     [
       "mcpb",
-      2911
+      2930
     ],
     [
       "oci",
-      1659
+      1675
     ],
     [
       "cargo",
-      241
+      242
     ],
     [
       "nuget",
@@ -61,11 +61,11 @@
   "byTransport": [
     [
       "streamable-http",
-      70109
+      70512
     ],
     [
       "stdio",
-      34719
+      34811
     ],
     [
       "sse",
@@ -73,14 +73,14 @@
     ],
     [
       "(none)",
-      786
+      791
     ]
   ],
   "shape": {
-    "remoteOnly": 70790,
-    "packageOnly": 28531,
-    "both": 6691,
-    "neither": 786
+    "remoteOnly": 71191,
+    "packageOnly": 28610,
+    "both": 6706,
+    "neither": 791
   },
   "topVendors": [
     [
@@ -113,7 +113,7 @@
     ],
     [
       "apick",
-      637
+      651
     ],
     [
       "cotlet",
@@ -160,12 +160,12 @@
       164
     ],
     [
-      "github.Radarbg",
+      "github.jmshinhwa",
       160
     ],
     [
-      "github.jmshinhwa",
-      159
+      "github.Radarbg",
+      160
     ],
     [
       "radarbg",
@@ -235,7 +235,7 @@
     ],
     [
       "app.apick",
-      637
+      651
     ],
     [
       "dev.cotlet",
@@ -282,7 +282,7 @@
       164
     ],
     [
-      "io.github.Radarbg",
+      "io.github.jmshinhwa",
       160
     ]
   ]
