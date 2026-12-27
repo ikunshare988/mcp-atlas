@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-27T12:50:17.501Z",
+  "generatedAt": "2026-12-27T21:59:22.637Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 405108,
-  "uniqueServers": 107921,
-  "activeServers": 106262,
+  "rawRows": 406619,
+  "uniqueServers": 108460,
+  "activeServers": 106796,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 297187
+    "superseded": 298159
   },
   "fields": {
-    "withDescription": 107921,
-    "withTitleBesidesName": 86020,
-    "withRepository": 63582,
-    "withWebsite": 78722,
-    "withIcon": 26779,
-    "requiresSecrets": 25167
+    "withDescription": 108460,
+    "withTitleBesidesName": 86533,
+    "withRepository": 63822,
+    "withWebsite": 79217,
+    "withIcon": 26947,
+    "requiresSecrets": 25238
   },
   "byStatus": [
     [
       "active",
-      106262
+      106796
     ],
     [
       "deprecated",
-      1659
+      1664
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      72489
+      72946
     ],
     [
       "npm",
-      23743
+      23779
     ],
     [
       "pypi",
-      6604
+      6625
     ],
     [
       "mcpb",
-      2951
+      2971
     ],
     [
       "oci",
-      1684
+      1685
     ],
     [
       "cargo",
-      246
+      249
     ],
     [
       "nuget",
-      204
+      205
     ]
   ],
   "byTransport": [
     [
       "streamable-http",
-      71005
+      71405
     ],
     [
       "stdio",
-      34924
+      35005
     ],
     [
       "sse",
@@ -73,14 +73,14 @@
     ],
     [
       "(none)",
-      806
+      864
     ]
   ],
   "shape": {
-    "remoteOnly": 71683,
-    "packageOnly": 28713,
-    "both": 6719,
-    "neither": 806
+    "remoteOnly": 72082,
+    "packageOnly": 28780,
+    "both": 6734,
+    "neither": 864
   },
   "topVendors": [
     [
@@ -117,7 +117,7 @@
     ],
     [
       "cotlet",
-      492
+      491
     ],
     [
       "github.Evozim",
@@ -134,6 +134,10 @@
     [
       "a2awire",
       235
+    ],
+    [
+      "github.benthepythondev00",
+      212
     ],
     [
       "smithery",
@@ -170,10 +174,6 @@
     [
       "radarbg",
       158
-    ],
-    [
-      "github.benthepythondev00",
-      150
     ],
     [
       "aimlds",
@@ -239,7 +239,7 @@
     ],
     [
       "dev.cotlet",
-      492
+      491
     ],
     [
       "io.github.Evozim",
@@ -256,6 +256,10 @@
     [
       "com.a2awire",
       235
+    ],
+    [
+      "io.github.benthepythondev00",
+      212
     ],
     [
       "ai.smithery",
@@ -280,10 +284,6 @@
     [
       "app.universalmcp",
       164
-    ],
-    [
-      "io.github.jmshinhwa",
-      160
     ]
   ]
 }
