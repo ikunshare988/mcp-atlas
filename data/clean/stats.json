@@ -1,57 +1,57 @@
 {
-  "generatedAt": "2026-12-29T01:37:16.634Z",
+  "generatedAt": "2026-12-29T14:44:56.775Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 411750,
-  "uniqueServers": 109914,
-  "activeServers": 108229,
+  "rawRows": 414595,
+  "uniqueServers": 110734,
+  "activeServers": 109028,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 301836
+    "superseded": 303861
   },
   "fields": {
-    "withDescription": 109914,
-    "withTitleBesidesName": 87926,
-    "withRepository": 64397,
-    "withWebsite": 80533,
-    "withIcon": 27437,
-    "requiresSecrets": 25483
+    "withDescription": 110734,
+    "withTitleBesidesName": 88708,
+    "withRepository": 64683,
+    "withWebsite": 81252,
+    "withIcon": 27754,
+    "requiresSecrets": 25588
   },
   "byStatus": [
     [
       "active",
-      108229
+      109028
     ],
     [
       "deprecated",
-      1685
+      1706
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      74155
+      74848
     ],
     [
       "npm",
-      23887
+      23956
     ],
     [
       "pypi",
-      6674
+      6688
     ],
     [
       "mcpb",
-      3024
+      3045
     ],
     [
       "oci",
-      1712
+      1731
     ],
     [
       "cargo",
-      253
+      257
     ],
     [
       "nuget",
@@ -61,26 +61,26 @@
   "byTransport": [
     [
       "streamable-http",
-      72585
+      73275
     ],
     [
       "stdio",
-      35246
+      35370
     ],
     [
       "sse",
-      1185
+      1184
     ],
     [
       "(none)",
-      898
+      905
     ]
   ],
   "shape": {
-    "remoteOnly": 73257,
-    "packageOnly": 28984,
-    "both": 6775,
-    "neither": 898
+    "remoteOnly": 73943,
+    "packageOnly": 29082,
+    "both": 6804,
+    "neither": 905
   },
   "topVendors": [
     [
@@ -137,7 +137,7 @@
     ],
     [
       "github.benthepythondev00",
-      231
+      233
     ],
     [
       "smithery",
@@ -152,16 +152,16 @@
       200
     ],
     [
+      "universalmcp",
+      199
+    ],
+    [
       "github.cyanheads",
       197
     ],
     [
       "mayleaf",
       188
-    ],
-    [
-      "universalmcp",
-      164
     ],
     [
       "github.jmshinhwa",
@@ -259,7 +259,7 @@
     ],
     [
       "io.github.benthepythondev00",
-      231
+      233
     ],
     [
       "ai.smithery",
@@ -274,16 +274,16 @@
       200
     ],
     [
+      "app.universalmcp",
+      199
+    ],
+    [
       "io.github.cyanheads",
       197
     ],
     [
       "dev.mayleaf",
       188
-    ],
-    [
-      "app.universalmcp",
-      164
     ]
   ]
 }
