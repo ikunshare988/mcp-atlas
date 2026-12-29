@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-29T14:44:56.775Z",
+  "generatedAt": "2026-12-29T23:13:21.517Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 414595,
-  "uniqueServers": 110734,
-  "activeServers": 109028,
+  "rawRows": 416214,
+  "uniqueServers": 111217,
+  "activeServers": 109508,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 303861
+    "superseded": 304997
   },
   "fields": {
-    "withDescription": 110734,
-    "withTitleBesidesName": 88708,
-    "withRepository": 64683,
-    "withWebsite": 81252,
-    "withIcon": 27754,
-    "requiresSecrets": 25588
+    "withDescription": 111217,
+    "withTitleBesidesName": 89151,
+    "withRepository": 64872,
+    "withWebsite": 81692,
+    "withIcon": 27937,
+    "requiresSecrets": 25679
   },
   "byStatus": [
     [
       "active",
-      109028
+      109508
     ],
     [
       "deprecated",
-      1706
+      1709
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      74848
+      75250
     ],
     [
       "npm",
-      23956
+      24006
     ],
     [
       "pypi",
-      6688
+      6702
     ],
     [
       "mcpb",
-      3045
+      3057
     ],
     [
       "oci",
-      1731
+      1736
     ],
     [
       "cargo",
@@ -61,26 +61,26 @@
   "byTransport": [
     [
       "streamable-http",
-      73275
+      73672
     ],
     [
       "stdio",
-      35370
+      35447
     ],
     [
       "sse",
-      1184
+      1186
     ],
     [
       "(none)",
-      905
+      912
     ]
   ],
   "shape": {
-    "remoteOnly": 73943,
-    "packageOnly": 29082,
-    "both": 6804,
-    "neither": 905
+    "remoteOnly": 74338,
+    "packageOnly": 29140,
+    "both": 6827,
+    "neither": 912
   },
   "topVendors": [
     [
@@ -132,12 +132,12 @@
       268
     ],
     [
-      "a2awire",
-      242
+      "github.benthepythondev00",
+      260
     ],
     [
-      "github.benthepythondev00",
-      233
+      "a2awire",
+      242
     ],
     [
       "smithery",
@@ -254,12 +254,12 @@
       268
     ],
     [
-      "com.a2awire",
-      242
+      "io.github.benthepythondev00",
+      260
     ],
     [
-      "io.github.benthepythondev00",
-      233
+      "com.a2awire",
+      242
     ],
     [
       "ai.smithery",
