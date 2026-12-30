@@ -1,57 +1,57 @@
 {
-  "generatedAt": "2026-12-30T13:49:21.639Z",
+  "generatedAt": "2026-12-30T23:23:32.721Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 418779,
-  "uniqueServers": 111890,
-  "activeServers": 110171,
+  "rawRows": 420564,
+  "uniqueServers": 112444,
+  "activeServers": 110721,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 306889
+    "superseded": 308120
   },
   "fields": {
-    "withDescription": 111890,
-    "withTitleBesidesName": 89733,
-    "withRepository": 65152,
-    "withWebsite": 82320,
-    "withIcon": 28157,
-    "requiresSecrets": 25796
+    "withDescription": 112444,
+    "withTitleBesidesName": 90201,
+    "withRepository": 65423,
+    "withWebsite": 82809,
+    "withIcon": 28321,
+    "requiresSecrets": 25887
   },
   "byStatus": [
     [
       "active",
-      110171
+      110721
     ],
     [
       "deprecated",
-      1719
+      1723
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      75824
+      76294
     ],
     [
       "npm",
-      24066
+      24110
     ],
     [
       "pypi",
-      6721
+      6741
     ],
     [
       "mcpb",
-      3069
+      3083
     ],
     [
       "oci",
-      1740
+      1745
     ],
     [
       "cargo",
-      260
+      261
     ],
     [
       "nuget",
@@ -61,11 +61,11 @@
   "byTransport": [
     [
       "streamable-http",
-      74241
+      74706
     ],
     [
       "stdio",
-      35545
+      35626
     ],
     [
       "sse",
@@ -73,14 +73,14 @@
     ],
     [
       "(none)",
-      919
+      927
     ]
   ],
   "shape": {
-    "remoteOnly": 74905,
-    "packageOnly": 29222,
-    "both": 6844,
-    "neither": 919
+    "remoteOnly": 75367,
+    "packageOnly": 29310,
+    "both": 6840,
+    "neither": 927
   },
   "topVendors": [
     [
@@ -133,7 +133,7 @@
     ],
     [
       "github.benthepythondev00",
-      260
+      262
     ],
     [
       "a2awire",
@@ -192,16 +192,16 @@
       141
     ],
     [
+      "github.Stason1985",
+      141
+    ],
+    [
       "textforagents",
       135
     ],
     [
       "unitcostlab.api",
       135
-    ],
-    [
-      "github.codespar",
-      127
     ]
   ],
   "topRegistryBaseNamespaces": [
@@ -255,7 +255,7 @@
     ],
     [
       "io.github.benthepythondev00",
-      260
+      262
     ],
     [
       "com.a2awire",
