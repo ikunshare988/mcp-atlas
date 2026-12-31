@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-30T23:23:32.721Z",
+  "generatedAt": "2026-12-31T05:26:32.187Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 420564,
-  "uniqueServers": 112444,
-  "activeServers": 110721,
+  "rawRows": 421786,
+  "uniqueServers": 112828,
+  "activeServers": 111103,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 308120
+    "superseded": 308958
   },
   "fields": {
-    "withDescription": 112444,
-    "withTitleBesidesName": 90201,
-    "withRepository": 65423,
-    "withWebsite": 82809,
-    "withIcon": 28321,
-    "requiresSecrets": 25887
+    "withDescription": 112828,
+    "withTitleBesidesName": 90574,
+    "withRepository": 65509,
+    "withWebsite": 83166,
+    "withIcon": 28562,
+    "requiresSecrets": 26021
   },
   "byStatus": [
     [
       "active",
-      110721
+      111103
     ],
     [
       "deprecated",
-      1723
+      1725
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      76294
+      76638
     ],
     [
       "npm",
-      24110
+      24118
     ],
     [
       "pypi",
-      6741
+      6755
     ],
     [
       "mcpb",
-      3083
+      3090
     ],
     [
       "oci",
-      1745
+      1752
     ],
     [
       "cargo",
-      261
+      263
     ],
     [
       "nuget",
-      210
+      212
     ]
   ],
   "byTransport": [
     [
       "streamable-http",
-      74706
+      75047
     ],
     [
       "stdio",
-      35626
+      35666
     ],
     [
       "sse",
@@ -73,14 +73,14 @@
     ],
     [
       "(none)",
-      927
+      930
     ]
   ],
   "shape": {
-    "remoteOnly": 75367,
-    "packageOnly": 29310,
-    "both": 6840,
-    "neither": 927
+    "remoteOnly": 75708,
+    "packageOnly": 29346,
+    "both": 6844,
+    "neither": 930
   },
   "topVendors": [
     [
@@ -133,7 +133,7 @@
     ],
     [
       "github.benthepythondev00",
-      262
+      263
     ],
     [
       "a2awire",
@@ -156,6 +156,10 @@
       199
     ],
     [
+      "quantumatlas",
+      199
+    ],
+    [
       "github.cyanheads",
       197
     ],
@@ -165,7 +169,7 @@
     ],
     [
       "github.jmshinhwa",
-      161
+      162
     ],
     [
       "github.Radarbg",
@@ -197,10 +201,6 @@
     ],
     [
       "textforagents",
-      135
-    ],
-    [
-      "unitcostlab.api",
       135
     ]
   ],
@@ -255,7 +255,7 @@
     ],
     [
       "io.github.benthepythondev00",
-      262
+      263
     ],
     [
       "com.a2awire",
@@ -278,12 +278,12 @@
       199
     ],
     [
-      "io.github.cyanheads",
-      197
+      "xyz.quantumatlas",
+      199
     ],
     [
-      "dev.mayleaf",
-      188
+      "io.github.cyanheads",
+      197
     ]
   ]
 }
