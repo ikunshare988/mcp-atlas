@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-31T14:02:34.136Z",
+  "generatedAt": "2026-12-31T23:17:02.586Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 423297,
-  "uniqueServers": 113143,
-  "activeServers": 111411,
+  "rawRows": 425647,
+  "uniqueServers": 113496,
+  "activeServers": 111755,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 310154
+    "superseded": 312151
   },
   "fields": {
-    "withDescription": 113143,
-    "withTitleBesidesName": 90872,
-    "withRepository": 65665,
-    "withWebsite": 83449,
-    "withIcon": 28684,
-    "requiresSecrets": 26070
+    "withDescription": 113496,
+    "withTitleBesidesName": 91206,
+    "withRepository": 65781,
+    "withWebsite": 83779,
+    "withIcon": 28848,
+    "requiresSecrets": 26129
   },
   "byStatus": [
     [
       "active",
-      111411
+      111755
     ],
     [
       "deprecated",
-      1732
+      1741
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      76886
+      77184
     ],
     [
       "npm",
-      24143
+      24168
     ],
     [
       "pypi",
-      6778
+      6789
     ],
     [
       "mcpb",
-      3103
+      3113
     ],
     [
       "oci",
-      1757
+      1766
     ],
     [
       "cargo",
@@ -61,11 +61,11 @@
   "byTransport": [
     [
       "streamable-http",
-      75289
+      75586
     ],
     [
       "stdio",
-      35733
+      35785
     ],
     [
       "sse",
@@ -73,14 +73,14 @@
     ],
     [
       "(none)",
-      936
+      940
     ]
   ],
   "shape": {
-    "remoteOnly": 75950,
-    "packageOnly": 29405,
-    "both": 6852,
-    "neither": 936
+    "remoteOnly": 76244,
+    "packageOnly": 29453,
+    "both": 6859,
+    "neither": 940
   },
   "topVendors": [
     [
@@ -97,7 +97,7 @@
     ],
     [
       "usefulapi",
-      2082
+      2087
     ],
     [
       "github.mcp-dir",
@@ -169,7 +169,7 @@
     ],
     [
       "github.jmshinhwa",
-      162
+      163
     ],
     [
       "github.Radarbg",
@@ -219,7 +219,7 @@
     ],
     [
       "io.usefulapi",
-      2082
+      2087
     ],
     [
       "io.github.mcp-dir",
