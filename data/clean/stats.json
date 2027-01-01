@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2027-01-01T05:47:25.682Z",
+  "generatedAt": "2027-01-01T14:42:57.495Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 426414,
-  "uniqueServers": 113649,
-  "activeServers": 111901,
+  "rawRows": 427642,
+  "uniqueServers": 113984,
+  "activeServers": 112227,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 312765
+    "superseded": 313658
   },
   "fields": {
-    "withDescription": 113649,
-    "withTitleBesidesName": 91352,
-    "withRepository": 65839,
-    "withWebsite": 83916,
-    "withIcon": 28909,
-    "requiresSecrets": 26139
+    "withDescription": 113984,
+    "withTitleBesidesName": 91650,
+    "withRepository": 65990,
+    "withWebsite": 84205,
+    "withIcon": 29043,
+    "requiresSecrets": 26222
   },
   "byStatus": [
     [
       "active",
-      111901
+      112227
     ],
     [
       "deprecated",
-      1748
+      1757
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      77302
+      77559
     ],
     [
       "npm",
-      24187
+      24214
     ],
     [
       "pypi",
-      6793
+      6826
     ],
     [
       "mcpb",
-      3121
+      3132
     ],
     [
       "oci",
-      1770
+      1777
     ],
     [
       "cargo",
@@ -61,11 +61,11 @@
   "byTransport": [
     [
       "streamable-http",
-      75702
+      75947
     ],
     [
       "stdio",
-      35820
+      35898
     ],
     [
       "sse",
@@ -73,14 +73,14 @@
     ],
     [
       "(none)",
-      942
+      954
     ]
   ],
   "shape": {
-    "remoteOnly": 76360,
-    "packageOnly": 29481,
-    "both": 6866,
-    "neither": 942
+    "remoteOnly": 76605,
+    "packageOnly": 29551,
+    "both": 6874,
+    "neither": 954
   },
   "topVendors": [
     [
@@ -140,6 +140,10 @@
       242
     ],
     [
+      "quantumatlas",
+      217
+    ],
+    [
       "smithery",
       211
     ],
@@ -153,10 +157,6 @@
     ],
     [
       "universalmcp",
-      199
-    ],
-    [
-      "quantumatlas",
       199
     ],
     [
@@ -262,6 +262,10 @@
       242
     ],
     [
+      "xyz.quantumatlas",
+      217
+    ],
+    [
       "ai.smithery",
       211
     ],
@@ -275,10 +279,6 @@
     ],
     [
       "app.universalmcp",
-      199
-    ],
-    [
-      "xyz.quantumatlas",
       199
     ],
     [
