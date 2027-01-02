@@ -1,57 +1,57 @@
 {
-  "generatedAt": "2027-01-02T05:14:34.534Z",
+  "generatedAt": "2027-01-02T13:14:23.797Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 432083,
-  "uniqueServers": 114583,
-  "activeServers": 112812,
+  "rawRows": 433450,
+  "uniqueServers": 114971,
+  "activeServers": 113197,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 317500
+    "superseded": 318479
   },
   "fields": {
-    "withDescription": 114583,
-    "withTitleBesidesName": 92212,
-    "withRepository": 66244,
-    "withWebsite": 84748,
-    "withIcon": 29215,
-    "requiresSecrets": 26311
+    "withDescription": 114971,
+    "withTitleBesidesName": 92570,
+    "withRepository": 66432,
+    "withWebsite": 85037,
+    "withIcon": 29318,
+    "requiresSecrets": 26373
   },
   "byStatus": [
     [
       "active",
-      112812
+      113197
     ],
     [
       "deprecated",
-      1771
+      1774
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      78056
+      78349
     ],
     [
       "npm",
-      24255
+      24270
     ],
     [
       "pypi",
-      6863
+      6930
     ],
     [
       "mcpb",
-      3144
+      3155
     ],
     [
       "oci",
-      1789
+      1790
     ],
     [
       "cargo",
-      264
+      265
     ],
     [
       "nuget",
@@ -61,26 +61,26 @@
   "byTransport": [
     [
       "streamable-http",
-      76446
+      76734
     ],
     [
       "stdio",
-      35996
+      36090
     ],
     [
       "sse",
-      1185
+      1184
     ],
     [
       "(none)",
-      956
+      963
     ]
   ],
   "shape": {
-    "remoteOnly": 77100,
-    "packageOnly": 29630,
-    "both": 6897,
-    "neither": 956
+    "remoteOnly": 77386,
+    "packageOnly": 29721,
+    "both": 6901,
+    "neither": 963
   },
   "topVendors": [
     [
@@ -128,11 +128,11 @@
       354
     ],
     [
-      "mcpstamp.www",
-      268
+      "github.benthepythondev00",
+      269
     ],
     [
-      "github.benthepythondev00",
+      "mcpstamp.www",
       268
     ],
     [
@@ -200,8 +200,8 @@
       141
     ],
     [
-      "textforagents",
-      135
+      "github.gewenbo01-debug",
+      138
     ]
   ],
   "topRegistryBaseNamespaces": [
@@ -250,11 +250,11 @@
       354
     ],
     [
-      "com.mcpstamp.www",
-      268
+      "io.github.benthepythondev00",
+      269
     ],
     [
-      "io.github.benthepythondev00",
+      "com.mcpstamp.www",
       268
     ],
     [
