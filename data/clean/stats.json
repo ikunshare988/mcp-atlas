@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2027-01-01T23:23:10.627Z",
+  "generatedAt": "2027-01-02T05:14:34.534Z",
   "source": "registry.modelcontextprotocol.io /v0.1/servers (snapshot)",
-  "rawRows": 431198,
-  "uniqueServers": 114355,
-  "activeServers": 112585,
+  "rawRows": 432083,
+  "uniqueServers": 114583,
+  "activeServers": 112812,
   "rejects": {
     "noName": 0,
     "badJson": 0,
     "deleted": 0,
-    "superseded": 316843
+    "superseded": 317500
   },
   "fields": {
-    "withDescription": 114355,
-    "withTitleBesidesName": 92001,
-    "withRepository": 66155,
-    "withWebsite": 84542,
-    "withIcon": 29160,
-    "requiresSecrets": 26272
+    "withDescription": 114583,
+    "withTitleBesidesName": 92212,
+    "withRepository": 66244,
+    "withWebsite": 84748,
+    "withIcon": 29215,
+    "requiresSecrets": 26311
   },
   "byStatus": [
     [
       "active",
-      112585
+      112812
     ],
     [
       "deprecated",
-      1770
+      1771
     ]
   ],
   "byRegistryType": [
     [
       "(none)",
-      77858
+      78056
     ],
     [
       "npm",
-      24247
+      24255
     ],
     [
       "pypi",
-      6853
+      6863
     ],
     [
       "mcpb",
-      3135
+      3144
     ],
     [
       "oci",
-      1786
+      1789
     ],
     [
       "cargo",
@@ -61,11 +61,11 @@
   "byTransport": [
     [
       "streamable-http",
-      76249
+      76446
     ],
     [
       "stdio",
-      35966
+      35996
     ],
     [
       "sse",
@@ -73,14 +73,14 @@
     ],
     [
       "(none)",
-      955
+      956
     ]
   ],
   "shape": {
-    "remoteOnly": 76903,
-    "packageOnly": 29611,
-    "both": 6886,
-    "neither": 955
+    "remoteOnly": 77100,
+    "packageOnly": 29630,
+    "both": 6897,
+    "neither": 956
   },
   "topVendors": [
     [
@@ -133,7 +133,7 @@
     ],
     [
       "github.benthepythondev00",
-      263
+      268
     ],
     [
       "a2awire",
@@ -255,7 +255,7 @@
     ],
     [
       "io.github.benthepythondev00",
-      263
+      268
     ],
     [
       "com.a2awire",
